@@ -1,0 +1,12 @@
+# Staff-confirmed given-name rules (2026-11-24). Surname stays last word.
+rule	value	notes
+chinna_telugu	చిన	Keep on roll (not చిన్న)
+chinna_english	China	Not Chinna
+pedda_telugu	పెద	Use పెద prefix (not always పెద్ద)
+venkata_english	Venkata	Full spelling in compounds
+sri_english	Sri	Not Shri; Telugu శ్రీ
+female_amma	…amma	English Ramamma, Narayanamma, etc.
+male_ayya	…aiah	English Ramanaiah, Ankaiah, Tirupathaiah
+warlu_english	Venkateswarlu	Standard warlu transliteration
+relation_names	As on roll	No forced surname on relation field
+verify_scope	266 frequent	MCQ all given names with 2+ voters

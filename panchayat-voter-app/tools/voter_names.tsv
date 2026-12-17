@@ -1,0 +1,1819 @@
+# Full roll: edit names here, then npm run apply:corrections && npm run build:apk:local
+id	ward	epic	name_te	name_en	relation_name_te	relation_name_en	alive	phone
+1	1	TZE1545367	శ్రీరాములు పరిమి	Sriramulu Parimi	నాగయ్య పరిమి	Nagaiah Parimi		
+2	1	TZE1697168	రత్నమ్మ నాదెండ్ల	Rathnamma Nadendla	చంద్రయ్య నాదెండ్ల	Chandraiah Nadendla		
+3	1	TZE1702919	సురేశ్ కొండ	Suresh Konda	శ్రీనివాసులు కొండ	Srinivasulu Konda		
+4	1	TZE1702901	వెంకట శ్రీ లక్ష్మి కొండ	Venkata Sri Lakshmi Konda	సురేశ్ కొండ	Suresh Konda		
+5	1	TZE1597707	రబ్బాని పటాన్	Rabbani Patan	నాగూర్ పటాన్	Nagur Patan		
+6	1	TZE1540509	రమదేవి వేముల	Ramadevi Vemula	చిన్న గురుస్వామి వేముల	Chinna Guruswamy Vemula		
+7	1	TZE2325272	ప్రసాద్ తుపాకుల	Prasad Tupakula	నూకఅంబరం తుపాకుల	Nukambaram Tupakula		
+8	1	TZE2325264	మాధవి తుపాకుల	Madhavi Tupakula	ప్రసాద్ తుపాకుల	Prasad Tupakula		
+9	1	TZE1553403	రితీష్ కుమార్ శేషం	Ritish Kumar Shesham	రాజ శేషం	Raja Shesham		
+10	1	TZE1543289	నాగ ప్రసన్న జంపాల	Naga Prasanna Jampala	నాగేశ్వర రావు జంపాల	Nageswara Rao Jampala		
+11	1	TZE1685551	అడుసుమల్లి వెంకటేశ్వర్లు	Adusumalli Venkateswarlu	రత్నయ్య అడుసుమల్లి	Ratnaiah Adusumalli		
+12	1	TZE2252096	సోని బత్తుల	Soni Battula	సుధకర్ బత్తుల	Sudhakar Battula		
+13	1	TZE1685544	హైమవతి అడుసుమల్లి	Haimavathi Adusumalli	వెంకటేశ్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli		
+14	1	TZE2325280	అశ్విని తుపాకుల	Ashwini Tupakula	ప్రసాద్ తుపాకుల	Prasad Tupakula		
+15	1	TZE1575398	నారాయణమ్మ దేవరకొండ	Narayanamma Devarakonda	రమేష్ దేవరకొండ	Ramesh Devarakonda		
+16	1	TZE1543628	నవత మల్లెబోయిన	Navatha Malleboyina	నాగేశ్వర రావు మల్లెబోయిన	Nageswara Rao Malleboyina		
+17	1	TZE1546258	శ్రీనివాసులు ఆవులమంద	Srinivasulu Avulamanda	వెంకటేశ్వర్లు ఆవులమంద	Venkateswarlu Avulamanda		
+18	1	TZE1700590	పార్వతి దానం	Parvathi Danam	రామకోటేశ్వర రావు దానం	Ramakoteswara Rao Danam		
+19	1	TZE0618090	వేంకటరత్నం బొల్లా	Venkatarathnam Bolla	పుల్లయ్య బొల్లా	Pullaiah Bolla		
+20	1	TZE0213744	రామలక్ష్మి బొల్లా	Ramalakshmi Bolla	మురళి బొల్లా	Murali Bolla		
+21	1	TZE0213678	మురళి బొల్లా	Murali Bolla	వెంకట రత్నంం బొల్లా	Venkata Ratnam Bolla		
+22	1	TZE1479138	మనస బొరిగొర్ల	Manasa Borigorla	అయ్యన్న బొరిగొర్ల	Ayyanna Borigorla		
+23	1	TZE0196220	శ్రీలత పోక	Srilatha Poka	నాగేశ్వర రావు పోక	Nageswara Rao Poka		
+24	1	TZE1635408	మాల్యాద్రి పులివర్తి	Malyadri Pulivarthi	చిన మాలకొండయ్య పులివర్తి	China Malakondaiah Pulivarthi		
+25	1	TZE1635366	సౌభాగ్య పులివర్తి	Soubhagya Pulivarthi	మాల్యాద్రి పులివర్తి	Malyadri Pulivarthi		
+26	1	TZE1249227	శాంతి గుర్రం	Santhi Gurram	చెంచు నాగయ్య గుర్రం	Chenchu Nagaiah Gurram		
+27	1	JNB2281798	సుబ్బారావు గుర్రం	Subbarao Gurram	నాగయ్య గుర్రం	Nagaiah Gurram		
+28	1	JNB2281780	రాజేశ్వరి గుర్రం	Rajeswari Gurram	సుబ్బారావు గుర్రం	Subbarao Gurram		
+29	1	JNB2281772	చెంచునాగయ్య గుర్రం	Chenchunagaiah Gurram	నాగయ్య గుర్రం	Nagaiah Gurram		
+30	1	TZE0197392	రవి గుర్రం	Ravi Gurram	నాగయ్య గుర్రం	Nagaiah Gurram		
+31	1	TZE1496751	దీపిక దంపనబొయన	Deepika Dampanaboyina	రవి గుర్రం	Ravi Gurram		
+32	1	TZE2384618	మానష్ చౌదరి గుర్రం	Manas Chowdary Gurram	సుబ్బ రావు గుర్రం	Subba Rao Gurram		
+33	1	TZE1589829	వెంకట మౌర్య బొల్లా	Venkata Mourya Bolla	వెంకటేశ్వర్లు బొల్లా	Venkateswarlu Bolla		
+34	1	TZE2061653	తిరుపతయ్య బొల్లా	Tirupathaiah Bolla	పుల్లయ్య బొల్లా	Pullaiah Bolla		
+35	1	TZE2061646	తిరుపతమ్మ బొల్లా	Tirupathamma Bolla	తిరుపతయ్య బొల్లా	Tirupathaiah Bolla		
+36	1	JNB0860783	అరుణమ్మ అనమనేని	Arunamma Anamaneni	రమేశ అనమనేని	Ramesha Anamaneni		
+37	1	TZE1671270	నారాయణమ్మ చీప్ఠీ	Narayanamma Chipthi	చిన్న చీప్ఠీ	Chinna Chipthi		
+38	1	TZE1380674	వెంకటేస్వర్లు బొల్లా	Venkateswarlu Bolla	వెంకటేస్వర్లు బొల్లా	Venkateswarlu Bolla		
+39	1	TZE0862284	వెంకట నారాయణ బొల్లా	Venkata Narayana Bolla	పుల్లయ్య బొల్లా	Pullaiah Bolla		
+40	1	TZE0618124	లింగమ్మ బొల్లా	Lingamma Bolla	పల్లయ్య	Pallaiah		
+41	1	JNB0860775	ఆదిలక్ష్మమ్మ బొల్లా	Adilakshmamma Bolla	వెంకట రత్నంం	Venkata Ratnam		
+42	1	TZE2061703	నాగేశ్వరరావు బొల్లా	Nageswararao Bolla	పుల్లయ్య	Pullaiah		
+43	1	TZE2061687	తిరుపాలమ్మ బొల్లా	Tirupalamma Bolla	నాగేశ్వరవు	Nageswararao		
+44	1	TZE2061695	వెంకటేశ్వర్లు బొల్లా	Venkateswarlu Bolla	పుల్లయ్య	Pullaiah		
+45	1	TZE2061679	భాగ్యమ్మ బొల్లా	Bhagyamma Bolla	వెంకటేశ్వర్లు	Venkateswarlu		
+46	1	TZE2061661	కాంతమ్మ బొల్లా	Kantamma Bolla	వెంకట్ నారాయాణ	Venkat Narayana		
+47	1	TZE1671262	రుహిత శేషం	Ruhita Shesham	రాజు శేషం	Raju Shesham		
+48	1	TZE1667922	రమణయ్య పూనాటి	Ramanaiah Punati	పాపయ్య పూనాటి	Papaiah Punati		
+49	1	TZE1670363	సుబ్బయ్య జంపాల	Subbaiah Jampala	నాగయ్య జంపాల	Nagaiah Jampala		
+50	1	TZE1690213	వెంకట మహేశ్వరి రాయవరపు	Venkata Maheswari Rayavarapu	శేషయ్య రాయవరపు	Sheshaiah Rayavarapu		
+51	1	TZE1671148	కార్తిక్ అనమనేని	Kartik Anamaneni	రమణయ్య అనమనేని	Ramanaiah Anamaneni		
+52	1	TZE1671155	లోకేశ్ జంపాల	Lokesh Jampala	వెంకటస్వామి జంపాల	Venkataswami Jampala		
+53	1	TZE1690999	రాధకృష్ణ మూర్తి వేముల	Radhakrishna Murti Vemula	పెద్ద గురవయ్య వేముల	Pedda Guravaiah Vemula		
+54	1	TZE2401297	వెంగళ రావు తెల్లగొర్ల	Vengala Rao Tellagorla	వెంగయ్య్ తెల్లగొర్ల	Vengayy Tellagorla		
+55	1	TZE0196337	లక్ష్మమ్మ పాతర్ల	Lakshmamma Patarla	నర్సయ్య పాతర్ల	Narsaiah Patarla		
+56	1	JNB1728328	వెంకటేశ్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli	రామయ్య	Ramaiah		
+57	1	TZE1693456	కమాల్ బాష సయ్యద్	Kamal Basha Syed	మౌలాలి సయ్యద్	Moulali Syed		
+58	1	JNB2282234	ఆదిలక్ష్మి అడుసుమల్లి	Adilakshmi Adusumalli	వెంకటేశ్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli		
+59	1	TZE1380716	రవి చడమల	Ravi Chadamala	మహా లక్ష్మయ్య చడమల	Maha Lakshmaiah Chadamala		
+60	1	TZE0213736	వెంకట భాస్కర్ అడుసుమల్లి	Venkata Bhaskar Adusumalli	వెంకటేశ్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli		
+61	1	TZE1585751	మానస బత్తుల	Manasa Battula	వర లక్ష్మయ్య బత్తుల	Vara Lakshmaiah Battula		
+62	1	TZE1380906	మీనా కుమార్ నాదెళ్ల	Meena Kumar Nadella	రమణయ్య నాదెళ్ల	Ramanaiah Nadella		
+63	1	TZE1589803	హరి కృష్ణ ఇండ్ల	Hari Krushna Indla	బ్రహ్మనాయుడు ఇండ్ల	Brahmanayudu Indla		
+64	1	TZE2377539	వెంకటెష్ అరవ	Venkatesh Arava	తిరుపతయ్య్ అరవ	Tirupatayy Arava		
+65	1	TZE2338010	రోహిత్ కుమార్ అనామనేని వెంకట	Rohit Kumar Anamaneni Venkata	అనమనేని రమేశ్	Anamaneni Ramesh		
+66	1	TZE1691070	వెంకటేశ్వర్లు బత్తుల	Venkateswarlu Battula	వెంకటరామయ్య బత్తుల	Venkataramaiah Battula		
+67	1	TZE1703081	రవి బత్తుల	Ravi Battula	నాగలక్ష్మేన రావు బత్తుల	Nagalakshmena Rao Battula		
+68	1	TZE2153450	ప్రదీప్ బత్తుల	Pradeep Battula	రమణయ్య బత్తుల	Ramanaiah Battula		
+69	1	TZE1553346	సత్యనారాయణ బత్తుల	Satyanarayana Battula	సుబ్బ లక్ష్మయ్య బత్తుల	Subba Lakshmaiah Battula		
+70	1	TZE2279511	నవీన్ వల్లెపు	Naveen Vallepu	వెంకట రవణయ్య్ వల్లెపు	Venkata Ravanayy Vallepu		
+71	1	TZE1380740	మహలక్ష్మమ్మ చడమల	Mahalakshmamma Chadamala	రవి చడమల	Ravi Chadamala		
+72	1	TZE1380864	వెంకట మౌళిక ప్రియా నాదెళ్ల	Venkata Moulika Priya Nadella	రమణయ్య నాదెళ్ల	Ramanaiah Nadella		
+73	1	TZE2424158	సురేంద్ర అడుసుమల్లి	Surendra Adusumalli	రత్తయ్య	Rathaiah		
+74	1	TZE1055814	లక్ష్మి నారాయణ రావిళ్ల	Lakshmi Narayana Ravilla	చిన నాగయ్య రావిళ్ల	China Nagaiah Ravilla		
+75	1	TZE1072537	చెంచు రావు రావిళ్ల	Chenchu Rao Ravilla	చిన్న నాగయ్య రావిళ్ల	China Nagaiah Ravilla		
+76	1	TZE1341015	లక్ష్మీకుమారి రావిళ్ల	Lakshmikumari Ravilla	లక్ష్మీనారాయణ రావిళ్ల	Lakshminarayana Ravilla		
+77	1	TZE2375913	వేణు గోపాల్ అడుసుమల్లి	Venu Gopal Adusumalli	వెంకట రామయ్య అడుసుమల్లి	Venkata Ramaiah Adusumalli		
+78	1	TZE0949448	వెంకట రమణమ్మ కామినేని	Venkata Ramanamma Kamineni	యేరుకాలయ్య కామినేని	Yerukalaiah Kamineni		
+79	1	TZE1156356	యసతి కామినేని	Yasati Kamineni	రమణయ్య కామినేని	Ramanaiah Kamineni		
+80	1	TZE1380922	రాధ కృష్ణ కామినేని	Radha Krushna Kamineni	యేరుకలయ్య కామినేని	Yerukalaiah Kamineni		
+81	1	TZE2377521	శ్రావణి గుర్రం	Sravani Gurram	అబద్దాలు గుర్రం	Abaddalu Gurram		
+82	1	TZE2377992	థేలాగొర్లా సాయి థేలాగొర్లా	Thelagorla Sayi Thelagorla	థేలాగొర్లా బాలవెంగయ్య	Thelagorla Balavengaiah		
+83	1	TZE1551936	సుశీల పువాడీ	Susila Puvadi	ఉమమహేశ్వరరావు పువాడీ	Umamaheswararao Puvadi		
+84	1	TZE2424125	తరుణ్ అడుసుమల్లి	Tarun Adusumalli	రత్తయ్య	Rathaiah		
+85	1	TZE2413243	పుల్లారావు అడుసుమల్లి	Pullarao Adusumalli	వెంకయ్య	venkaiah		
+86	1	JNB1728351	అంకయ్య బిల్లా	Ankaiah Billa	అంకయ్య బిల్లా	Ankaiah Billa		
+87	1	TZE0877118	అంకయ్య బిల్లా	Ankaiah Billa	చినఅంకయ్య బిల్లా	Chinankaiah Billa		
+88	1	TZE0925339	అరుణ బిళ్ళ	Aruna Billa	పేద్దఅంకబాబు	Peddankababu		
+89	1	JNB1728369	అంకయ్య బిల్లా	Ankaiah Billa	చినఅంకయ్య	Chinankaiah		
+90	1	JNB0861104	రమణమ్మ బిల్లా	Ramanamma Billa	అంకయ్య బిల్లా	Ankaiah Billa		
+91	1	JNB1728377	పెదఅంకబాబు బిల్లా	Pedaankababu Billa	అంకయ్య బిల్లా	Ankaiah Billa		
+92	1	JNB1727478	చినఅంకబాబు బిల్లా	Chinaankababu Billa	అంకయ్య బిల్లా	Ankaiah Billa		
+93	1	TZE0213694	మల్లేశ్వరి బిల్లా	Malleswari Billa	చిన అంకయ్య బిల్లా	China Ankaiah Billa		
+94	1	TZE1072545	ప్రసాద్ అడుసుమల్లి	Prasad Adusumalli	వెంకట రామయ్య అడుసుమల్లి	Venkata Ramaiah Adusumalli		
+95	1	TZE2446243	ధన లక్ష్మి గుంటుపల్లి	Dhana Lakshmi Guntupalli	ప్రసాద్ అడుసుమల్లి	Prasad Adusumalli		
+96	1	TZE0949513	రమణయ్య అడుసుమల్లి	Ramanaiah Adusumalli	వెంకటేస్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli		
+97	1	TZE0213751	రమణమ్మ అడుసుమల్లి	Ramanamma Adusumalli	రమణయ్య అడుచుమల్లి	Ramanaiah Aduchumalli		
+98	1	TZE2413235	భావదీప్ అడుసుమల్లి	Bhavadeep Adusumalli	రమేశ్	Ramesh		
+99	1	TZE1703396	కుమారి పులివర్తి	Kumari Pulivarthi	లక్ష్మి నారాయణ పులివర్తి	Lakshmi Narayana Pulivarthi		
+100	1	TZE2061711	తిరుపఠమ్మ పులివర్తి	Tirupathamma Pulivarthi	రామయ్య	Ramaiah		
+101	1	TZE0193425	రవి పులివర్తి	Ravi Pulivarthi	రామయ్య పులివర్తి	Ramaiah Pulivarthi		
+102	1	TZE0192872	సునీత పులివర్తి	Sunita Pulivarthi	వెంకట నరసయ్య పులివర్తి	Venkata Narasaiah Pulivarthi		
+103	1	TZE2377562	వెంకట నిఖిల్ పులివర్తి	Venkata Nikhil Pulivarthi	రవి చంద్ర పులివర్తి	Ravi Chandra Pulivarthi		
+104	1	TZE0192898	సుబ్బ రత్తమ్మ పులివర్తి	Subba Rattamma Pulivarthi	రవి పులివర్తి	Ravi Pulivarthi		
+105	1	TZE2417236	వెంకట కొండయ్య్ అరవ	Venkata Kondayy Arava	నరసయ్య్ అరవ	Narasayy Arava		
+106	1	TZE0646315	ప్రసన్న కోమటి	Prasanna Komati	వెంకట రమణయ్య	Venkata Ramanaiah		
+107	1	TZE2422129	సౌజన్య కోడూరు	Soujanya Koduru	వెంకట రమణ కోడూరు	Venkata Ramana Koduru		
+108	1	TZE2160562	హరిబాబు దారపనేని	Haribabu Darapaneni	కృష్ణయ్య	Krushnaiah		
+109	1	TZE0949729	వెంగయ్య తెల్లగొర్ల	Vengaiah Tellagorla	రోశయ్య తెల్లగొర్ల	Roshaiah Tellagorla		
+110	1	TZE0949810	కొండమ్మ తెల్లగొర్ల	Kondamma Tellagorla	వెంగయ్య తెల్లగొర్ల	Vengaiah Tellagorla		
+111	1	TZE0949356	మహలక్ష్మమ్మ తెల్లగొర్ల	Mahalakshmamma Tellagorla	పెద వెంగయ్య తెల్లగొర్ల	Peda Vengaiah Tellagorla		
+112	1	TZE2061729	తిరుపాలు తెల్లగొర్ల	Tirupalu Tellagorla	వెంకటసుబ్బయ్య తెల్లగొర్ల	Venkatasubbaiah Tellagorla	0	
+113	1	JNB1727494	బాల వెంగయ్య తెల్లగొర్ల	Bala Vengaiah Tellagorla	తిరిపాలు తెల్లగొర్ల	Tiripalu Tellagorla		
+114	1	JNB1728435	లక్ష్మయ్య తెల్లగొర్ల	Lakshmaiah Tellagorla	తిరిపాలు తెల్లగొర్ల	Tiripalu Tellagorla		
+115	1	TZE1276303	గురుస్వామి తెల్లగొర్ల	Guruswamy Tellagorla	పెద వెంగయ్య	Peda Vengaiah		
+116	1	TZE2277879	నాగార్జున తెల్లగొర్ల	Nagarjuna Tellagorla	పెద వెంగయ్య్ తెల్లగొర్ల	Peda Vengayy Tellagorla		
+117	1	TZE0862482	రవి నాదెండ్ల	Ravi Nadendla	నాగేశ్వర రావు నాదెండ్ల	Nageswara Rao Nadendla		
+118	1	TZE0192740	సావిత్రి పిన్నబోయిన	Savitri Pinnaboyina	ఓబయ్య పిన్నబోయిన	Obaiah Pinnaboyina		
+119	1	TZE1496413	శ్రీదేవి అడుసుమల్లి	Sridevi Adusumalli	తిరుపతయ్య అడుసుమల్లి	Tirupathaiah Adusumalli		
+120	1	TZE1419282	మాదాల మధు	Madala Madhu	మాధవ	Madhava		
+121	1	TZE1249268	నారాయణమ్మ అడుసుమల్లి	Narayanamma Adusumalli	రమణయ్య అడుసుమల్లి	Ramanaiah Adusumalli		
+122	1	TZE1419290	మాదాల మహేష్	Madala Mahesh	గురవమ్మ	Guravamma		
+123	1	JNB1731405	వెంకట సుబ్బమ్మ అడుసుమల్లి	Venkata Subbamma Adusumalli	వెంకటేస్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli		
+124	1	JNB1727502	రాఘవేంద్ర అడుసుమల్లి	Raghavendra Adusumalli	వెంకటేశ్వర్లు అదుసూమాలీ	Venkateswarlu Adusumali		
+125	1	JNB1728443	రమేష్ అడుసుమల్లి	Ramesh Adusumalli	వెంకటేశ్వర్లు	Venkateswarlu		
+126	1	TZE0192773	నాగలక్ష్మి అడుసుమల్లి	Nagalakshmi Adusumalli	వెంకట రత్నంం అడుసుమల్లి	Venkata Ratnam Adusumalli		
+127	1	TZE0949554	రమణయ్య అడుసుమల్లి	Ramanaiah Adusumalli	చిన్న రాఘవయ్య అడుసుమల్లి	Chinna Raghavaiah Adusumalli		
+128	1	TZE1703156	మేఘన అడుసుమల్లి	Meghana Adusumalli	వెంకట నారాయణ అడుసుమల్లి	Venkata Narayana Adusumalli		
+129	1	TZE2061745	తిరుపతయ్య అడుసుమల్లి	Tirupathaiah Adusumalli	చినరాఘవయ్య అడుసుమల్లి	Chinaraghavaiah Adusumalli		
+130	1	TZE2061737	తిరుపతమ్మ అడుసుమల్లి	Tirupathamma Adusumalli	తిరుపాతయ్య అడుసుమల్లి	Tirupathaiah Adusumalli		
+131	1	TZE0550418	రాజేంద్ర అడుసుమల్లి	Rajendra Adusumalli	చిన నాగయ్య	China Nagaiah		
+132	1	TZE0395079	హైమావతి బొల్లా	Haimavati Bolla	తిరుపతయ్య బొల్లా	Tirupathaiah Bolla		
+133	1	TZE2153807	వెంకట శ్రీనాథ్ అడుసుమల్లి	Venkata Srinath Adusumalli	వెంకటేశ్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli		
+134	1	TZE1009712	వెంకటరావు అడుసుమల్లి	Venkatarao Adusumalli	తిరుపతయ్య అడుసుమల్లి	Tirupathaiah Adusumalli		
+135	1	TZE1155960	అనుశా అనమనేని	Anusha Anamaneni	నారాయణ అనమనేని	Narayana Anamaneni		
+136	1	TZE1419258	మాదాల ప్రశాంతి	Madala Prashanthi	మాధవ	Madhava		
+137	1	TZE1485895	రావిళ్ల యోగీత	Ravilla Yogita	రాజ నారాయణ	Raja Narayana		
+138	1	JNB0861146	చిన అంకమ్మ నాదెండ్ల	China Ankamma Nadendla	చినచలమయ్య	Chinachalamaiah	0	
+139	1	JNB0860676	చిన అంకయ్య నాదెండ్ల	China Ankaiah Nadendla	చినచలమయ్య	Chinachalamaiah		
+140	1	JNB0861070	బుజ్జమ్మ నాదెండ్ల	Bujjamma Nadendla	చినఅంకయ్య	Chinankaiah		
+141	1	TZE1487693	హైమ బండారు	Haima Bandaru	వెంకట లక్ష్మయ్య బండారు	Venkata Lakshmaiah Bandaru		
+142	1	TZE1487578	జ్యోతి బండారు	Jyothi Bandaru	లక్ష్మయ్య బండారు	Lakshmaiah Bandaru		
+143	1	TZE2061752	చంద్రమ్మ పువ్వాడి	Chandramma Puvvadi	నాగయ్య	Nagaiah		
+144	1	TZE0395004	శిరీష వేమూరి	Sirisha Vemuri	వెంకటేశ్వర్లు వేమూరి	Venkateswarlu Vemuri		
+145	1	JNB0860908	ఉమామహేశ్వర రావు పూవ్వడి	Umamaheswara Rao Puvvadi	నాగయ్య	Nagaiah		
+146	1	TZE0862292	శ్రీలక్ష్మీ బిల్లు	Srilakshmi Billu	కృష్ణ మూర్తి బిల్లు	Krushna Murti Billu		
+147	1	TZE1456516	నవీన్ కుమార్ రావిళ్ల	Naveen Kumar Ravilla	మల్లికార్జున రావిళ్ల	Mallikarjuna Ravilla		
+148	1	TZE2061778	కృష్ణమూర్తి బిల్లా	Krushnamurti Billa	పెద్దయ్య	Peddaiah		
+149	1	TZE2061760	రాజేశ్వరీ బిల్లా	Rajeswari Billa	కృష్ణమూర్తి బిల్లా	Krushnamurti Billa		
+150	1	TZE1561620	రామకృష్ణ బిల్లా	Ramakrishna Billa	కృష్ణయ్య చౌదరి బిల్లా	Krushnaiah Choudari Billa		
+151	1	TZE1589365	లక్ష్మిదుర్గ అడుసుమల్లి	Lakshmidurga Adusumalli	రాజేంద్రబాబు అడుసుమల్లి	Rajendrababu Adusumalli		
+152	1	TZE0862276	మలకొండయ్య అరవ	Malakondaiah Arava	నరసయ్య అరవ	Narasaiah Arava		
+153	1	TZE0192674	రత్తమ్మ అరవ	Rathamma Arava	వెంకట కొండయ్య	Venkata Kondaiah		
+154	1	TZE0215574	నరసింహులు అరవ	Narasimhulu Arava	వెంకట కొండయ్య అరవ	Venkata Kondaiah Arava		
+155	1	TZE2061786	తిరుపతమ్మ అరవ	Tirupathamma Arava	మాలకొండయ్య అరవ	Malakondaiah Arava		
+156	1	TZE1510981	మల్లికార్జున అరవ	Mallikarjuna Arava	తిరుపాలు అరవ	Tirupalu Arava		
+157	1	TZE2419927	సురేంద్ర డేరంగుల	Surendra Derangula	తిరుపతయ్య డేరంగుల	Tirupathaiah Derangula		
+158	1	TZE1611847	లక్ష్మమ్మ అడుసుమల్లి	Lakshmamma Adusumalli	వెంకట రామయ్య అడుసుమల్లి	Venkata Ramaiah Adusumalli		
+159	1	TZE0194258	బుజ్జమ్మ అరవ	Bujjamma Arava	తిరుపాలు అరవ	Tirupalu Arava		
+160	1	JNB1731413	ఆదిలక్ష్మి అరవ	Adilakshmi Arava	తిరుపాలు అరవ	Tirupalu Arava		
+161	1	TZE0197376	మహేశ్ అరవ	Mahesh Arava	తిరుపాలు అరవ	Tirupalu Arava		
+162	1	TZE1552090	అనుష ఇండ్ల	Anusha Indla	అంకయ్య ఇండ్ల	Ankaiah Indla		
+163	1	TZE2061794	బుజ్జమ్మ వడ్లమూడి	Bujjamma Vadlamudi	అంకయ్య వడ్లమూడి	Ankaiah Vadlamudi		
+164	1	TZE0215590	కిరణ్ నాదెండ్ల	Kiran Nadendla	పెద్ద వెంకటస్వామి నాదెండ్ల	Pedda Venkataswamy Nadendla		
+165	1	TZE1572155	నారాయణమ్మ ఇండ్ల	Narayanamma Indla	కేసవమూర్తి ఇండ్ల	Kesavamurti Indla		
+166	1	TZE1655935	సునీత ఆర్లా	Sunita Arla	ఫ్రాన్సస్ ఆర్లా	Phransas Arla		
+167	1	TZE1088260	రమణయ్య గుర్రం	Ramanaiah Gurram	వెంకటసుబ్బయ్య గుర్రం	Venkatasubbaiah Gurram		
+168	1	TZE2384691	వెంగళరావు తెల్లగొర్ల	Vengalarao Tellagorla	లక్ష్మయ్య తెల్లగొర్ల	Lakshmaiah Tellagorla		
+169	1	TZE2061802	లక్ష్మీ నరసయ్య అరవ	Lakshmi Narasaiah Arava	కొండయ్య	Kondaiah	0	
+170	1	TZE1611854	కేసవమూర్తి ఇండ్ల	Kesavamurti Indla	చెన్నక్రిష్ణయ్య ఇండ్ల	Chennakrishnaiah Indla		
+171	1	TZE2396968	అనిల్ కుమార్ వేముల	Anil Kumar Vemula	శీనయ్య్ వేముల	Shinayy Vemula		
+172	1	TZE1620624	గురవమ్మ ఇండ్ల	Guravamma Indla	చెన్నక్రిష్ణయ్య ఇండ్ల	Chennakrushnaiah Indla		
+173	1	TZE1648161	నాగార్జున ఇండ్ల	Nagarjuna Indla	సుబ్బయ్య ఇండ్ల	Subbaiah Indla		
+174	1	TZE2193944	మాలకొండయ్య అరవ	Malakondaiah Arava	నాగమ్మ అరవ	Nagamma Arava		
+175	1	TZE1497171	లక్ష్మయ్య అరవ	Lakshmaiah Arava	మాలకొండయ్య అరవ	Malakondaiah Arava		
+176	1	TZE2061810	నాగమ్మ అరవ	Nagamma Arava	మాలకొండయ్య అరవ	Malakondaiah Arava		
+177	1	TZE2381796	యామిని బొరిగొర్ల	Yamini Borigorla	అయ్యన్న బొరిగొర్ల	Ayyanna Borigorla		
+178	1	TZE2398980	మధు డేరంగుల	Madhu Derangula	మాల్యాద్రి	Malyadri		
+179	1	TZE1088013	సుజాత అడుసుమల్లి	Sujata Adusumalli	రత్నయ్య అడుసుమల్లి	Ratnaiah Adusumalli		
+180	1	TZE1088021	వెంకటరామయ్య అడుసుమల్లి	Venkataramaiah Adusumalli	వెంకటేస్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli		
+181	1	TZE2260123	వెంగమాంబ శ్రవ్య బత్తిని	Vengamamba Sravya Bathini	ప్రదీప్ కుమార్ బత్తిని	Pradeep Kumar Bathini		
+182	2	TZE2384568	పవన్ కుమార్ అరవ	Pavan Kumar Arava	తిరుపతయ్య అరవ	Tirupathaiah Arava		
+183	2	TZE1381037	తెలగొర్ల వెంకట లక్ష్మి	Telagorla Venkata Lakshmi	బాల వెంగయ్య	Bala Vengaiah		
+184	2	TZE2061828	వెంకాట్రామయ్య అడుసుమల్లి	Venkatramaiah Adusumalli	చలమయ్య అడుసుమల్లి	Chalamaiah Adusumalli		
+185	2	JNB1731447	సాయమ్మ అడుసుమల్లి	Sayamma Adusumalli	వెంకటరామయ్య	Venkataramaiah		
+186	2	TZE1341031	విజయభాస్కర్ అడుసుమల్లి	Vijayabhaskar Adusumalli	వెంకటరామయ్య అడుసుమల్లి	Venkataramaiah Adusumalli		
+187	2	TZE1496447	లావణ్య అడుసుమల్లి	Lavanya Adusumalli	రమేష్ అడుసుమల్లి	Ramesh Adusumalli		
+188	2	TZE1667740	వెంగమ్మ చెంచల	Vengamma Chenchala	రామమూర్తి చెంచల	Ramamurti Chenchala		
+189	2	TZE2252898	రామచంద్రయ్య కారెంగుల	Ramachandraiah Karengula	రామ స్వామి కారెంగుల	Rama swamy Karengula		
+190	2	TZE2252906	మంగమ్మ కారెంగుల	Mangamma Karengula	రామచంద్రయ్య కారెంగుల	Ramachandraiah Karengula		
+191	2	TZE2330751	నితీష్ పులివర్తి	Nitish Pulivarthi	వెంకట నరసయ్య పులివర్తి	Venkata Narasaiah Pulivarthi		
+192	2	TZE2061844	రాజేంద్ర అడుసుమల్లి	Rajendra Adusumalli	రమణయ్య	Ramanaiah		
+193	2	TZE2061836	వేంకటశ్రీనివాసులు అడుసుమల్లి	Venkatashrinivasulu Adusumalli	రమణయ్య	Ramanaiah		
+194	2	JNB1728492	కృష్ణయ్య అడుసుమల్లి	Krishnaiah Adusumalli	రమణయ్య	Ramanaiah		
+195	2	JNB1731470	రత్ణమ్మా అడుసుమల్లి	Ratnamma Adusumalli	రాజేంద్ర	Rajendra		
+196	2	TZE0196063	పద్మశ్రీ అడుసుమల్లి	Padmasri Adusumalli	వెంకట శీనయ్య అడుసుమల్లి	Venkata Shinaiah Adusumalli		
+197	2	TZE0751404	వేంకట నరసయ్య పులివర్తి	Venkata Narasaiah Pulivarthi	రామయ్య	Ramaiah		
+198	2	TZE0949497	మధుసూధన రావు పులివర్తి	Madhusudhana Rao Pulivarthi	చిన మాలకొండయ్య పులివర్తి	China Malakondaiah Pulivarthi		
+199	2	TZE0949489	భాగ్యలక్ష్మి పులివర్తి	Bhagyalakshmi Pulivarthi	మధుసూధన రావు పులివర్తి	Madhusudhana Rao Pulivarthi		
+200	2	JNB0861153	రత్నమ్మ పులివర్తి	Rathnamma Pulivarthi	మాలకొండయ్య	Malakondaiah		
+201	2	TZE2424109	మురళి సాయి నాదెండ్ల	Murali Sai Nadendla	తిరుపతయ్య	Tirupathaiah		
+202	2	TZE2061851	వైదేహీ అడుసుమల్లి	Vaidehi Adusumalli	వెంకటేసు	Venkatesu		
+203	2	JNB1728153	వెంకట రవి అడుసుమల్లి	Venkata Ravi Adusumalli	వెంకటేశ్	Venkatesh		
+204	2	TZE0213637	రమాదేవి అడుసుమల్లి	Ramadevi Adusumalli	వెంకట రవి అడుసుమల్లి	Venkata Ravi Adusumalli		
+205	2	JNB1727551	వెంకటేస్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli	వైదేహి అడుసుమల్లి	Vaidehi Adusumalli		
+206	2	TZE0862201	నడిపయ్య గంగిపోగు	Nadipaiah Gangipogu	పులయ్య గంగిపోగు	Pullaiah Gangipogu		
+207	2	TZE0925446	చిన్నమ్మ గంగిపోగు	Chinnamma Gangipogu	నడిపయ్య	Nadipaiah		
+208	2	TZE0862227	యోహోను గంగిపోగు	Yohonu Gangipogu	యోసోబు గంగిపోగు	Yosobu Gangipogu		
+209	2	TZE0862219	మరియమ్మ గంగిపోగు	Mariyamma Gangipogu	యోహోను గంగిపోగు	Yohonu Gangipogu		
+210	2	JNB1728146	ప్రసాద అడుసుమల్లి	Prasad Adusumalli	వెంకటేశ్వర్లు	Venkateswarlu		
+211	2	TZE1641976	స్వాతి ప్రసన్న వీరేపల్లి	Swathi Prasanna Virepalli	వెంకటేశ్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli		
+212	2	JNB2281830	లక్ష్మీదేవి అడుసుమల్లి	Lakshmi Devi Adusumalli	రాఘవేంద్ర అడుసుమల్లి	Raghavendra Adusumalli		
+213	2	TZE0196535	శ్రీదేవి బొల్లా	Sridevi Bolla	నాగేశ్వరరావు బొల్లా	Nageswararao Bolla		
+214	2	TZE1686617	మనస కొప్పల	Manasa Koppala	వెంకట శ్రీనాథ్	Venkata Shrinath		
+215	2	TZE1575414	నాగమణి అడుసుమల్లి	Nagamani Adusumalli	లక్ష్మీ నారాయణ అడుసుమల్లి	Lakshmi Narayana Adusumalli		
+216	2	TZE1556067	వెంకట లక్ష్మినారాయణ అడుసుమల్లి	Venkata Lakshminarayana Adusumalli	వెంకట నారాయణ అడుసుమల్లి	Venkata Narayana Adusumalli		
+217	2	TZE1670579	సుమతి తురక	Sumati Thuraka	వర లక్షమయ్య తురక	Vara Lakshamaiah Thuraka		
+218	2	TZE2317824	స్వాతి అడుసుమల్లి	Swathi Adusumalli	ప్రసాద్ అడుసుమల్లి	Prasad Adusumalli		
+219	2	TZE0195701	రమాదేవి అడుసుమల్లి	Ramadevi Adusumalli	ప్రసాద్ అడుసుమల్లి	Prasad Adusumalli		
+220	2	TZE1654847	చెన్నయ్య కోమటిగుంట్ల	Chennaiah Komatiguntla	రోశయ కోమటిగుంట్ల	Roshaya Komatiguntla		
+221	2	TZE2061869	నాగమ్మ అడుసుమల్లి	Nagamma Adusumalli	వెంకటేశ్వర్లు	Venkateswarlu		
+222	2	TZE1700491	సరస్వతి వీరపనేని	Saraswati Virapaneni	చేన్నాకేస్వవలూ వీరపనేని	Chennakeswavalu Virapaneni		
+223	2	TZE0862342	శివకృష్ణ అడుసుమల్లి	Sivakrishna Adusumalli	తిరుపతయ్య అడుసుమల్లి	Tirupathaiah Adusumalli		
+224	2	TZE2061885	తిరుపతయ్య అడుసుమల్లి	Tirupathaiah Adusumalli	తిరిపాలు అడుసుమల్లి	Tiripalu Adusumalli		
+225	2	TZE2061877	కాంతమ్మ అడుసుమల్లి	Kantamma Adusumalli	తిరుపతయ్య	Tirupathaiah		
+226	2	JNB0861328	శాంతి అడుసుమల్లి	Santhi Adusumalli	వెంకయ్య	Venkaiah		
+227	2	JNB2281855	వెంకట నారాయాణ అడుసుమల్లి	Venkata Narayana Adusumalli	తిరుపాలు అడుసుమల్లి	Tirupalu Adusumalli		
+228	2	TZE1659242	సిరోమని ముంగర	Siromani Mungara	జాన్ ముంగర	Jan Mungara		
+229	2	TZE1647650	రహీం సయ్యద్	Raheem Syed	వలి సయ్యద్	Vali Syed		
+230	2	TZE0862359	నాగయ్య గోగుల	Nagaiah Gogula	వెంకటయ్య గోగుల	Venkataiah Gogula		
+231	2	TZE1700483	ప్రభావతి నాదెండ్ల	Prabhavati Nadendla	రాజేంద్ర నాదెండ్ల	Rajendra Nadendla		
+232	2	TZE0877100	నాగరత్నమ్మ గోగుల	Nagaratnamma Gogula	నాగయ్య గోగుల	Nagaiah Gogula		
+233	2	TZE1647213	వైష్ణవి గోగుల	Vaishnavi Gogula	నాగయ్య గోగుల	Nagaiah Gogula		
+234	2	TZE2061901	గురవయ్య నాదెండ్ల	Guravaiah Nadendla	పిచ్చయ్య	Pichchaiah		
+235	2	TZE0193649	వెంకటమ్మ నాదెళ్ల	Venkatamma Nadella	గురవయ్య	Guravaiah		
+236	2	TZE1700566	రాజేంద్ర నాదెండ్ల	Rajendra Nadendla	గురవయ్య నాదెండ్ల	Guravaiah Nadendla		
+237	2	TZE1700541	శ్రీ లక్ష్మి నాదెళ్ల	Sri Lakshmi Nadella	రమేష్ నాదెళ్ల	Ramesh Nadella		
+238	2	TZE1599059	అనుష అడుసుమల్లి	Anusha Adusumalli	రత్నయ్య అడుసుమల్లి	Ratnaiah Adusumalli		
+239	2	TZE0476341	నాగమ్మ గంపా	Nagamma Gampa	కాశయ్య	Kashaiah		
+240	2	TZE2382083	సంధ్య జంపాల	Sandhya Jampala	చిరంజీవి జంపాల	Chiranjeevi Jampala		
+241	2	TZE2061919	అంకమ్మ అడుసుమల్లి	Ankamma Adusumalli	వెంకటరామయ్య	Venkataramaiah		
+242	2	TZE2061935	వెంకాటరామయ్య అడుసుమల్లి	Venkataramaiah Adusumalli	వెంకాటరామయ్య	Venkataramaiah		
+243	2	TZE1659267	జీవరత్నం గంగిపోగు	Jeevaratnam Gangipogu	నడిపయ్య గంగిపోగు	Nadipaiah Gangipogu		
+244	2	TZE0393744	పార్వతి అడుసుమల్లి	Parvathi Adusumalli	వెంకటస్వామి	Venkataswamy		
+245	2	JNB0860718	విజయామ్మ అడుసుమల్లి	Vijayamma Adusumalli	వెంకాటరామయ్య	Venkataramaiah		
+246	2	TZE2061927	వేంకటస్వామీ అడుసుమల్లి	Venkataswamy Adusumalli	వెంకాటరామయ్య	Venkataramaiah		
+247	2	TZE1276295	వెంకట కిశోర్ బాబు అడుసుమల్లి	Venkata Kishore Babu Adusumalli	వెంకట రామయ్య	Venkata Ramaiah		
+248	2	TZE2424174	వెంకట నితిన్ కుమార్ నాదెండ్ల	Venkata Nitin Kumar Nadendla	వెంకటరామయ్య్	Venkataramayy		
+249	2	TZE1042738	రామయ్య అడుసుమల్లి	Ramaiah Adusumalli	వెంకట రామయ్య అడుసుమల్లి	Venkata Ramaiah Adusumalli		
+250	2	TZE0877035	సాయి రామ్ అడుసుమల్లి	Sai Ram Adusumalli	చెంచయ్య అడుసుమల్లి	Chenchaiah Adusumalli		
+251	2	TZE0949620	చిన్నమ్మి గుర్రం	Chinnammi Gurram	నాగయ్య గుర్రం	Nagaiah Gurram		
+252	2	TZE1088336	సుభాషిణి గుర్రం	Subhashini Gurram	శ్రీనివాసులు గుర్రం	Srinivasulu Gurram		
+253	2	TZE1042670	నాగేంద్ర గుర్రం	Nagendra Gurram	వెంకటస్వామి గుర్రం	Venkataswami Gurram		
+254	2	TZE0194449	వెంకటమ్మ గుర్రం	Venkatamma Gurram	చెంచునాగయ్య	Chenchunagaiah		
+255	2	TZE2061950	వెంకటస్వామి గుర్రం	Venkataswami Gurram	నాగయ్య	Nagaiah		
+256	2	TZE0192237	వెంకటమ్మ గుర్రం	Venkatamma Gurram	వెంకటస్వామి	Venkataswamy		
+257	2	TZE2061943	శీనయ్య గుర్రం	Seenaiah Gurram	నాగయ్య గుర్రం	Nagaiah Gurram		
+258	2	JNB1731496	రమాదేవి గుర్రం	Ramadevi Gurram	శీనయ్య గుర్రం	Shinaiah Gurram		
+259	2	TZE0216069	వెంగమ్మ గుర్రం	Vengamma Gurram	చంద్రయ్య గుర్రం	Chandraiah Gurram		
+260	2	TZE1575455	ప్రవీణ్ కుమార్ గుర్రం	Praveen Kumar Gurram	వెంకటస్వామి గుర్రం	Venkataswami Gurram		
+261	2	TZE2376259	నవనీత గుర్రం	Navanita Gurram	వెంగమ్మ గుర్రం	Vengamma Gurram		
+262	2	TZE2384550	మాల్యాద్రి ఆర్ల	Malyadri Arla	మాలకొండయ్య ఆర్ల	Malakondaiah Arla		
+263	2	TZE2384543	రత్నమ్మ ఆర్ల	Rathnamma Arla	మాల్యాద్రి ఆర్ల	Malyadri Arla		
+264	2	TZE1088369	పార్వతి గుర్రం	Parvathi Gurram	మాలకొండయ్య గుర్రం	Malakondaiah Gurram		
+265	2	TZE2061984	కొండయ్య గుర్రం	Kondaiah Gurram	పెదనాగయ్య	Pedanagaiah		
+266	2	TZE2061976	ఆదిలక్ష్మమ్మ గుర్రం	Adilakshmamma Gurram	కొండయ్య	Kondaiah	0	
+267	2	TZE0192260	మాలకొండయ్య గుర్రం	Malakondaiah Gurram	కొండయ్య	Kondaiah		
+268	2	TZE2205755	నిఖిత గుర్రం	Nikhita Gurram	వెంగమ్మ గుర్రం	Vengamma Gurram		
+269	2	TZE2205722	శివ కుమార్ గుర్రం	Shiva Kumar Gurram	శ్రీనివాసులు గుర్రం	Srinivasulu Gurram		
+270	2	TZE0394262	రమేష్ కోమటి	Ramesh Komati	తిరుపాలు కోమటి	Tirupalu Komati		
+271	2	TZE0476465	రమాదేవి కోమటి	Ramadevi Komati	రమేశ్	Ramesh		
+272	2	TZE1589811	మహాలక్ష్మణరావు చడమల	Mahalakshmanarao Chadamala	అంకయ్య చడమల	Ankaiah Chadamala		
+273	2	TZE0195602	రాజబాబు కోమటి	Rajababu Komati	తిరుపాలు కోమటి	Tirupalu Komati		
+274	2	TZE0192658	వెంకట చలమయ్య కోమటి	Venkata Chalamaiah Komati	తిరుపాలు కోమటి	Tirupalu Komati		
+275	2	TZE2330140	సౌజన్య దారపనేని	Soujanya Darapaneni	వెంకట చలమయ్య కోమటి	Venkata Chalamaiah Komati		
+276	2	TZE2061992	చెన్నమ్మ కోమటి	Chennamma Komati	తిరుపాలు	Thirupalu		
+277	2	TZE1609668	అనురాధ ఇండ్ల	Anuradha Indla	పెద అంకయ్య ఇండ్ల	Peda Ankaiah Indla		
+278	2	TZE1380690	విజయ భాస్కర్ అడుసుమల్లి	Vijaya Bhaskar Adusumalli	వెంకట రామయ్య అడుసుమల్లి	Venkata Ramaiah Adusumalli		
+279	2	TZE1431725	లక్ష్మి అడుసుమల్లి	Lakshmi Adusumalli	వెంకట నారాయణ అడుసుమల్లి	Venkata Narayana Adusumalli		
+280	2	TZE1645852	రాజేంద్ర కుమార్ ఎర్ల	Rajendra Kumar Erla	రమణయ్య ఎర్ల	Ramanaiah Erla		
+281	2	TZE1655158	భవనీ ఆరల	Bhavani Arala	విజయ ఆరల	Vijaya Arala		
+282	2	TZE1647197	భారతి ఎర్ల	Bharathi Erla	రమణయ్య ఎర్ల	Ramanaiah Erla		
+283	2	TZE1512508	అడుసుమల్లి రవి కుమార్	Adusumalli Ravi Kumar	అడుసుమల్లి రాజేంద్ర	Adusumalli Rajendra		
+284	2	TZE2384519	వంశి దగ్గుపాటి	Vamsi Daggupati	మోహన్ దగ్గుపాటి	Mohan Daggupati		
+285	2	TZE1395292	లక్ష్మి నరసమ్మ బత్తుల	Lakshmi Narasamma Battula	పెద్ద అంకయ్య బత్తుల	Pedda Ankaiah Battula		
+286	2	TZE1155051	మురళి కృష్ణ బత్తుల	Murali Krushna Battula	వెంకటేశ్వర్లు బత్తుల	Venkateswarlu Battula		
+287	2	TZE2062008	సరస్వతీ పచ్చవ	Saraswati Pachchava	లక్ష్మయ్య	Lakshmaiah		
+288	2	TZE2062016	భూమయ్య పచ్చవ	Bhumaiah Pachchava	లక్ష్మయ్య	Lakshmaiah		
+289	2	JNB2282044	సుజాత పచావ	Sujata Pachava	భూమయ్య పచావ	Bhumaiah Pachava		
+290	2	TZE1088278	శ్రీనివాసరావు చెన్నుపాటి	Shrinivasarao Chennupati	పుల్లయ్య చెన్నుపాటి	Pullaiah Chennupati		
+291	2	TZE1088302	లక్ష్మి అడుసుమల్లి	Lakshmi Adusumalli	వెంకట రామయ్య అడుసుమల్లి	Venkata Ramaiah Adusumalli		
+292	2	TZE2062040	బసవయ్య గుర్రం	Basavaiah Gurram	చెంచయ్య	Chenchaiah		
+293	2	TZE2062032	జయమ్మ గుర్రం	Jayamma Gurram	బసవయ్య	Basavaiah		
+294	2	TZE2384659	అంకబాబు బత్తుల	Ankababu Battula	మౌనిక బత్తుల	Mounika Battula		
+295	2	TZE1646694	రమదేవి గంగినేని	Ramadevi Gangineni	గురుస్వామి గంగినేని	Guruswamy Gangineni		
+296	2	TZE1644640	అనుష్ కుమార్ గంగినేని	Anush Kumar Gangineni	గురుస్వామి గంగినేని	Guruswamy Gangineni		
+297	2	TZE0782813	చేంచు రావు గుర్రం	Chenchu Rao Gurram	కొండయ్య	Kondaiah		
+298	2	TZE2062065	కొండయ్య గుర్రం	Kondaiah Gurram	చెంచయ్య	Chenchaiah		
+299	2	TZE2062057	లక్ష్మీదేవి గుర్రం	Lakshmidevi Gurram	కొండయ్య	Kondaiah		
+300	2	TZE0195362	వెంకటేశ్వర్లు గుర్రం	Venkateswarlu Gurram	కొండయ్య గుర్రం	Kondaiah Gurram		
+301	2	JNB1731017	ఆదిలక్ష్మమ్మ నాగెళ్ల	Adilakshmamma Nagella	పాపయ్య	Papaiah	0	
+302	2	TZE2062099	రత్నయ్య నాగెళ్ల	Ratnaiah Nagella	పాపయ్య నాగెళ్ల	Papaiah Nagella	0	
+303	2	TZE2062073	సుబ్బమ్మా నాగెళ్ల	Subbamma Nagella	రత్నయ్య నాగెళ్ల	Ratnaiah Nagella		
+304	2	TZE2062081	వెంకటనారాయాణ నాగెళ్ల	Venkatanarayana Nagella	పాపయ్య నాగెళ్ల	Papaiah Nagella		
+305	2	JNB1731363	వెంకాటరమణమ్మ నాగెళ్ల	Venkataramanamma Nagella	వెంకటనారాయణ నాగెళ్ల	Venkatanarayana Nagella		
+306	2	TZE1320209	రమణమ్మ ఆవుల	Ramanamma Avula	మాలకొండయ్య ఆవుల	Malakondaiah Avula		
+307	2	TZE1518489	ధానియేలు ఆర్ల	Dhaniyelu Arla	బొడెయ్య ఆర్ల	Bodeiah Arla		
+308	2	TZE1518463	వెంకటమ్మ ఆర్ల	Venkatamma Arla	మాలకొండయ్య ముంగర	Malakondaiah Mungara		
+309	2	TZE1518380	ఫ్రాన్సిస్ ఆర్ల	Fransis Arla	ఏసొబు ఆర్ల	Esobu Arla		
+310	2	TZE1518430	మెరీ ఆర్ల	Meri Arla	ధానియేలు ఆర్ల	Dhaniyelu Arla		
+311	2	TZE1518414	అలేఖ్య ఆర్ల	Alekhya Arla	ధానియేలు ఆర్ల	Dhaniyelu Arla		
+312	2	JNB1731512	లక్ష్మీ గుర్రం	Lakshmi Gurram	నాగయ్య	Nagaiah		
+313	2	TZE1518406	అశీర్వాదమ్మ ఆర్ల	Aashirvadamma Arla	బొడెయ్య ఆర్ల	Bodeiah Arla		
+314	2	TZE0862268	ధనలక్ష్మీ జంపాల	Dhanalakshmi Jampala	రాజేంద్ర జంపాల	Rajendra Jampala		
+315	2	TZE2062107	అంకయ్య జంపాల	Ankaiah Jampala	పెదఅంకయ్య	Pedankaiah	0	
+316	2	TZE0197186	రమణమ్మ జంపాల	Ramanamma Jampala	అంకయ్య	Ankaiah		
+317	2	TZE1700616	రాధకృష్ణ జంపాల	Radhakrushna Jampala	అంకయ్య జేమాపఅలా	Ankaiah Jemapala		
+318	2	TZE0214841	రాజేంద్ర జంపాల	Rajendra Jampala	అంకయ్య జంపాల	Ankaiah Jampala		
+319	2	TZE0395111	శ్రీవానీ పోనుగుపాటి	Srivani Ponugupati	నరసింహులు పోనుగుపాటి	Narasimhulu Ponugupati		
+320	2	TZE2157550	లవన్ కుమార్ నాగెళ్ల	Lavan Kumar Nagella	రత్నయ్య నాగెళ్ల	Ratnaiah Nagella		
+321	2	TZE1527845	నవీన్ కుమార్ నాదెండ్ల	Naveen Kumar Nadendla	రత్నయ్య నాదెండ్ల	Ratnaiah Nadendla		
+322	2	TZE1555879	నవీన్ కుమార్ నాగెళ్ల	Naveen Kumar Nagella	రత్నయ్య నాగెళ్ల	Ratnaiah Nagella		
+323	2	JNB1731520	వేంగమ్మ జంపాల	Vengamma Jampala	చినఅంకయ్య	Chinankaiah		
+324	2	TZE2329365	అనూష జంపాల	Anusha Jampala	అంకయ్య్ జంపాల	Ankayy Jampala		
+325	2	TZE1700509	వెంకటశ్వర్లు అడుసుమల్లి	Venkataswarlu Adusumalli	లక్ష్మయ్య అడుసుమల్లి	Lakshmaiah Adusumalli		
+326	2	TZE1703834	లక్ష్మినరాయణమ్మ నాదెండ్ల	Lakshminarayanamma Nadendla	రమేశ్ బాబు నాదెండ్ల	Ramesh Babu Nadendla		
+327	2	TZE1655844	భగ్యమ్మ గంగిపోగు	Bhagyamma Gangipogu	దాస్ గంగిపోగు	Das Gangipogu		
+328	2	TZE2062115	రమణమ్మ నాదెండ్ల	Ramanamma Nadendla	మూర్తయ్య	Murtaiah		
+329	2	TZE1703800	సుధారాణి నాదెళ్ల	Sudharani Nadella	వెంకట్రత్నంం నాదెళ్ల	Venkatratnam Nadella		
+330	2	JNB0860684	రాజేంద్ర నాదెండ్ల	Rajendra Nadendla	మూర్తయ్య	Murtaiah		
+331	2	TZE2329290	అనూరాధ నాదెళ్ల	Anuradha Nadella	తిరుపతయ్య్ నాదెళ్ల	Tirupatayy Nadella		
+332	2	TZE2317832	అమృత నాదెండ్ల	Amrutha Nadendla	రాజేంద్ర నాదెండ్ల	Rajendra Nadendla		
+333	2	TZE2329308	పూజిత నాదెళ్ల	Pujita Nadella	తిరుపతయ్య్ నాదెళ్ల	Tirupatayy Nadella		
+334	2	TZE2329571	రామమూర్తి నాదెండ్ల	Ramamurti Nadendla	రాజేంద్ర నాదెండ్ల	Rajendra Nadendla		
+335	2	TZE0195677	వెంకట సుబ్బయ్య చెరుకూరి	Venkata Subbaiah Cherukuri	వెంకట రామయ్య చెరుకూరి	Venkata Ramaiah Cherukuri		
+336	2	TZE0195685	భాగ్యమ్మ చెరుకూరి	Bhagyamma Cherukuri	వెంకట సుబ్బయ్య చెరుకూరి	Venkata Subbaiah Cherukuri		
+337	2	TZE0194761	వెంకట రమణమ్మ నాదెండ్ల	Venkata Ramanamma Nadendla	రాజేంద్ర నాదెండ్ల	Rajendra Nadendla		
+338	2	TZE1703826	అనుష నాదెండ్ల	Anusha Nadendla	రమేష్ నాదెళ్ల	Ramesh Nadella		
+339	2	TZE1647643	వెంకట నిఖిల నాదెళ్ల	Venkata Nikhila Nadella	రమేష్ నాదెళ్ల	Ramesh Nadella		
+340	2	JNB1731751	కుమారి నాదెళ్ల	Kumari Nadella	తిరుపాట.య	Tirupata.ya		
+341	2	TZE1703271	రమేశ్ బాబు నాదెండ్ల	Ramesh Babu Nadendla	లక్ష్మామి నరాయణమ్మ	Lakshmami Narayanamma		
+342	2	TZE1700624	చెన్నకేశవులు వీరపనేని	Chennakeshavulu Virapaneni	చన్నయ్య వీరపనేని	Channaiah Virapaneni		
+343	2	TZE1703818	వెంకటరత్నంం నాదెళ్ల	Venkataratnam Nadella	సుధారాణి నాదెళ్ల	Sudharani Nadella		
+344	2	JNB2281871	అంకయ్య జంపాల	Ankaiah Jampala	చినఅంకయ్య	Chinankaiah		
+345	2	TZE2062123	తిరుపతయ్య నాదెండ్ల	Tirupathaiah Nadendla	మూర్తెయ్య	Murteiah		
+346	2	TZE1431733	హరీష్ నాదెళ్ల	Harish Nadella	శ్రీనివాసులు నాదెళ్ల	Srinivasulu Nadella		
+347	2	TZE0646364	మహేశ్ రావిళ్ల	Mahesh Ravilla	చిన మాలకొండయ్య రావిళ్ల	China Malakondaiah Ravilla		
+348	2	TZE0197418	హైమావతి రావిళ్ల	Haimavati Ravilla	మాలకొండయ్య రావిళ్ల	Malakondaiah Ravilla		
+349	2	JNB0861385	సరోజనమ్మ రావిళ్ల	Sarojanamma Ravilla	చినమాలకొండయ్య	Chinamalakondaiah		
+350	2	TZE2062131	చిన మాలకొండయ్య రావిళ్ల	China Malakondaiah Ravilla	నరసయ్య రావిళ్ల	Narasaiah Ravilla	0	
+351	2	TZE0927194	మహేశ రావిళ్ల	Mahesha Ravilla	చిన మాలకోండయ్య	China Malakondaiah		
+352	2	TZE1325563	సుధాలక్ష్మి అడుసుమల్లి	Sudhalakshmi Adusumalli	సతీష్ కుమార్	Satish Kumar		
+353	2	JNB1728609	వెంకటేశ్వర్లు మల్లెబోయిన	Venkateswarlu Malleboyina	గంగయ్య	Gangaiah		
+354	2	TZE2062156	గంగమ్మ మల్లెబోయిన	Gangamma Malleboyina	వెంకటేశ్వర్లు	Venkateswarlu		
+355	2	TZE1276261	రాజేంద్ర మల్లెబోయిన	Rajendra Malleboyina	వెంకటేశ్వరులు	Venkateswarulu		
+356	2	TZE1657279	రుపమ్మ గంగిపోగు	Rupamma Gangipogu	చిన్న ఆరికీఇయా గంగిపోగు	Chinna Arikiiya Gangipogu		
+357	2	TZE2062164	ఓబులమ్మ మల్లెబోయిన	Obulamma Malleboyina	నాగయ్య మల్లెబోయిన	Nagaiah Malleboyina		
+358	2	TZE0194282	నాగేశ్వరరావు మల్లెబోయిన	Nageswararao Malleboyina	నాగయ్య మల్లెబోయిన	Nagaiah Malleboyina		
+359	2	TZE0646398	రత్నమ్మ అరవ	Rathnamma Arava	తిరుపతయ్య	Tirupathaiah		
+360	2	TZE0476515	ప్రసాద్ అరవ	Prasad Arava	తిరుపతయ్య	Tirupathaiah		
+361	2	TZE0949851	అరవ వెంకట రవీంద్ర	Arava Venkata Ravindra	తిరుపతయ్య అరవ	Tirupathaiah Arava		
+362	2	JNB1731041	నరసమ్మ అరవ	Narasamma Arava	చినలింగయ్య అరవ	Chinalingaiah Arava		
+363	3	TZE2062172	తిరుపతయ్య అరవ	Tirupathaiah Arava	చినలింగయ్య అరవ	Chinalingaiah Arava		
+364	3	JNB1727015	రమణయ్య అరవ	Ramanaiah Arava	చినలింగయ్య అరవ	Chinalingaiah Arava		
+365	3	TZE0393892	వెంకట క్రిష్ణమ్మ అరవ	Venkata Krishnamma Arava	రమణయ్య అరవ	Ramanaiah Arava		
+366	3	JNB1731066	వేంకటలక్ష్మమ్మ బొరిగొర్ల	Venkatalakshmamma Borigorla	చిన వెలుగొండయ్య బొరిగొర్ల	China Velugondaiah Borigorla		
+367	3	TZE0193748	రత్నమ్మ బొరిగొర్ల	Rathnamma Borigorla	మహాలక్ష్మయ్య బొరిగొర్ల	Mahalakshmaiah Borigorla		
+368	3	TZE1504810	వెంకట కుమారి తెల్లగొర్ల	Venkata Kumari Tellagorla	వెంకట సుబ్బయ్య తెల్లగొర్ల	Venkata Subbaiah Tellagorla		
+369	3	TZE0925438	తిరుపాలు తెల్లగొర్ల	Tirupalu Tellagorla	వేంకటసుబ్బయ్య	Venkatasubbaiah		
+370	3	TZE0646174	వెంకట సుబ్బయ్య తెల్లగొర్ల	Venkata Subbaiah Tellagorla	చిన తిరుపాలు	China Thirupalu		
+371	3	TZE0949265	నరేశ్ తెల్లగొర్ల	Naresh Tellagorla	తిరుపాలు తెల్లగొర్ల	Tirupalu Tellagorla		
+372	3	TZE0949273	నాగరాజ్యంం తెల్లగొర్ల	Nagarajyam Tellagorla	తిరుపాలు తెల్లగొర్ల	Tirupalu Tellagorla		
+373	3	JNB1731074	మంగమ్మ తెల్లగొర్ల	Mangamma Tellagorla	తిరుపాలు	Thirupalu		
+374	3	TZE1599919	అనిల్ కుమార్ బత్తుల	Anil Kumar Battula	బాలయ్య బత్తుల	Balaiah Battula		
+375	3	TZE2190890	బండరు జయలక్ష్మి	Bandaru Jayalakshmi	బండరు వెంకట రత్నంం	Bandaru Venkata Ratnam		
+376	3	JNB1728294	కోటయ్య కోమటిగుంట్ల	Kotaiah Komatiguntla	నడిపి కోటయ్య కోమటిగుంట్ల	Nadipi Kotaiah Komatiguntla		
+377	3	TZE1042654	రమణమ్మ దేవరకొండ	Ramanamma Devarakonda	రమణయ్య దేవరకొండ	Ramanaiah Devarakonda		
+378	3	TZE1042647	చంద్రకళ కోనకొండ	Chandrakala Konakonda	వెంకట రమణయ్య కోనకొండ	Venkata Ramanaiah Konakonda		
+379	3	JNB0860742	చేన్నమ్మ కోనకొండ	Chennamma Konakonda	వెంకటేశ్వర్లు	Venkateswarlu		
+380	3	JNB1731082	సుబ్బమ్మ కోనకొండ	Subbamma Konakonda	తిరుపతయ్య కోనకొండ	Tirupathaiah Konakonda		
+381	3	JNB1728625	తిరుపాటయ్య కోనకొండ	Tirupathaiah Konakonda	వెంకటేశ్వర్లు కోనకొండ	Venkateswarlu Konakonda		
+382	3	TZE0192807	రమణయ్య కోనకొండ	Ramanaiah Konakonda	వెంకటేశ్వర్లు కోనకొండ	Venkateswarlu Konakonda		
+383	3	TZE0197285	మాల్యాద్రి బత్తల	Malyadri Battala	మాలకొండయ్య బత్తల	Malakondaiah Battala		
+384	3	TZE0197335	వెంకాటరమణమ్మ బత్తల	Venkataramanamma Battala	మాల్యాద్రి బత్తల	Malyadri Battala		
+385	3	JNB1731090	కోండమ్మ బత్తుల	Kondamma Battula	మాలకొండయ్య బత్తుల	Malakondaiah Battula		
+386	3	JNB1731108	సుబ్బరత్నమ్మ బత్తుల	Subbaratnamma Battula	కొండయ్య	Kondaiah		
+387	3	JNB1727593	కొండయ్య బత్తుల	Kondaiah Battula	మాలకొండయ్య	Malakondaiah		
+388	3	TZE2455129	కామినేని రుషిక	Kamineni Rushika	కామినేని సుబ్బారావు	Kamineni Subbaravu		
+389	3	TZE0949539	నారాయణమ్మ కోమటిగుంట్ల	Narayanamma Komatiguntla	చెన్నయ్య కోమటిగుంట్ల	Chennaiah Komatiguntla		
+390	3	TZE2324937	మధు కోమటిగుంట్ల	Madhu Komatiguntla	కోటయ్య కోమటిగుంట్ల	Kotaiah Komatiguntla		
+391	3	TZE2377489	నాగ జ్యోష్ణ అరవ	Naga Jyoshna Arava	రాజేంద్ర అరవ	Rajendra Arava		
+392	3	TZE2413276	శివ కోమటిగుంట్ల	Shiva Komatiguntla	కోటయ్య కోమటిగుంట్ల	Kotaiah Komatiguntla		
+393	3	TZE0216465	గురవమ్మ పోలీచేర్ల	Guravamma Policherla	ముసలయ్య	Musalaiah		
+394	3	TZE2197267	వెంకట వినేశ్ అడుసుమల్లి	Venkata Vinesh Adusumalli	వెంకట నరసయ్య అడుసుమల్లి	Venkata Narasaiah Adusumalli		
+395	3	TZE0646372	వెంకట్రామయ్య అడుసుమల్లి	Venkatramaiah Adusumalli	వెంకటేశ్	Venkatesh		
+396	3	TZE2160554	వెంకట్రావు అడుసుమల్లి	Venkatrao Adusumalli	వెంకటనరసయ్య అడుసుమల్లి	Venkatanarasaiah Adusumalli		
+397	3	JNB1731397	నాగమ్మ అడుసుమల్లి	Nagamma Adusumalli	వెంకటేసు	Venkatesu		
+398	3	JNB0860890	వెంకటనర్సయ్య అడుసుమల్లి	Venkatanarsaiah Adusumalli	వెంకటేసు అడుసుమల్లి	Venkatesu Adusumalli		
+399	3	JNB1731116	మాధవి అడుసుమల్లి	Madhavi Adusumalli	వెంకటనర్సయ్య అడుసుమల్లి	Venkatanarsaiah Adusumalli		
+400	3	TZE2377513	రాజేంద్ర అరవ	Rajendra Arava	తిరుపతయ్య్ అరవ	Tirupatayy Arava		
+401	3	TZE2062206	తిరుపతయ్య అరవ	Tirupathaiah Arava	వెంకటేసు	Venkatesu		
+402	3	TZE0193722	ఆదిలక్ష్మమ్మ అరవ	Adilakshmamma Arava	తిరుపాటయ్య	Tirupathaiah		
+403	3	JNB1731132	సావిత్రి తెల్లగొర్ల	Savitri Tellagorla	లక్ష్మయ్య తెల్లగొర్ల	Lakshmaiah Tellagorla		
+404	3	TZE1249243	కాంతారావు వేముల	Kantarao Vemula	రమణమ్మ వేముల	Ramanamma Vemula		
+405	3	TZE2060812	అంకయ్య రాగీ	Ankaiah Ragi	అంకయ్య రాగీ	Ankaiah Ragi		
+406	3	TZE0192583	లక్ష్మయ్య రాగీ	Lakshmaiah Ragi	రోశయ్య రాగీ	Roshaiah Ragi		
+407	3	TZE2060804	నరసమ్మ రాగీ	Narasamma Ragi	అంకయ్య రాగీ	Ankaiah Ragi		
+408	3	TZE0394122	మొగలమ్మ రాగీ	Mogalamma Ragi	పెద్ద వెంగయ్య రాగీ	Pedda Vengaiah Ragi		
+409	3	JNB1729482	అంకయ్య రాగీ	Ankaiah Ragi	అంకయ్య రాగీ	Ankaiah Ragi		
+410	3	TZE0394320	పెద వెంగయ్య రాగీ	Peda Vengaiah Ragi	లక్ష్మయ్య రాగీ	Lakshmaiah Ragi		
+411	3	JNB2281681	మహా లక్ష్మయ్య రాగీ	Maha Lakshmaiah Ragi	అంకయ్య రాగీ	Ankaiah Ragi		
+412	3	TZE0194340	మహాలక్ష్మమ్మ పవులూరి	Mahalakshmamma Pavuluri	కోటయ్య పవులూరి	Kotaiah Pavuluri		
+413	3	TZE0192732	అంకమ్మ రాగీ	Ankamma Ragi	మహాలక్ష్మయ్య రాగీ	Mahalakshmaiah Ragi		
+414	3	TZE0194100	కళావతి రాగీ	Kalavathi Ragi	అంకయ్య రాగీ	Ankaiah Ragi		
+415	3	TZE1381243	రాగీ ప్రసాద్	Ragi Prasad	వెంకటేస్వర్లు	Venkateswarlu		
+416	3	TZE2377497	జ్యోతి మల్లెబోయిన	Jyothi Malleboyina	రమణయ్య్ మల్లెబోయిన	Ramanayy Malleboyina		
+417	3	TZE2347946	అనిల్ ఇండ్ల	Anil Indla	మహాలక్ష్మయ్య ఇండ్ల	Mahalakshmaiah Indla		
+418	3	TZE2060820	గంగమ్మ ఇండ్ల	Gangamma Indla	సుబ్బయ్య	Subbaiah		
+419	3	JNB1727601	మహాలక్ష్మయ్య ఇండ్ల	Mahalakshmaiah Indla	సుబ్బయ్య	Subbaiah		
+420	3	JNB2281699	తిరుపతమ్మ ఇండ్ల	Tirupathamma Indla	మహాలక్ష్మయ్య ఇండ్ల	Mahalakshmaiah Indla		
+421	3	TZE0393884	అంకయ్య ఇండ్ల	Ankaiah Indla	వెంగయ్య ఇండ్ల	Vengaiah Indla		
+422	3	TZE0192856	అల్లూరమ్మ ఇండ్ల	Alluramma Indla	అంకయ్య ఇండ్ల	Ankaiah Indla		
+423	3	TZE0194324	నాగరాజు ఇండ్ల	Nagaraju Indla	సుబ్బయ్య ఇండ్ల	Subbaiah Indla		
+424	3	TZE1515394	సాయి మధు మామిడాల	Sayi Madhu Mamidala	విజయ కుమార్ మామిడాల	Vijaya Kumar Mamidala		
+425	3	TZE1552082	లక్ష్మణ రావు ఇండ్ల	Lakshmana Rao Indla	పెద అంకయ్య ఇండ్ల	Peda Ankaiah Indla		
+426	3	TZE2060838	దుర్గమ్మ ఇండ్ల	Durgamma Indla	లింగయ్య	Lingaiah		
+427	3	TZE2060853	పెద అంకయ్య ఇండ్ల	Peda Ankaiah Indla	లింగయ్య ఇండ్ల	Lingaiah Indla		
+428	3	TZE0877084	సంపూర్ణ ఇండ్ల	Sampurna Indla	పెద అంకయ్య ఇండ్ల	Peda Ankaiah Indla		
+429	3	TZE0194316	అరుణా ఇండ్ల	Aruna Indla	నడిపి అంకయ్య ఇండ్ల	Nadipi Ankaiah Indla		
+430	3	TZE2060861	ఆదేమ్మ సవరం	Ademma Savaram	అల్లూరయ్య	Alluraiah		
+431	3	JNB2281749	వరలక్ష్మయ్య సవరం	Varalakshmaiah Savaram	అల్లూరయ్య	Alluraiah		
+432	3	JNB2281723	ప్రసాద్ సవరం	Prasad Savaram	అల్లూరయ్య	Alluraiah		
+433	3	JNB2281715	జయ లక్షమ్మ సవరం	Jaya Lakshamma Savaram	వర లక్ష్మయ్య	Vara Lakshmaiah		
+434	3	JNB2281731	అంకమ్మ సవరం	Ankamma Savaram	ప్రసాద్	Prasad		
+435	3	TZE0877050	అంకయ్య చడమల	Ankaiah Chadamala	లక్ష్మయ్య చడమల	Lakshmaiah Chadamala		
+436	3	TZE2060887	మహా లక్ష్మయ్య చడమల	Maha Lakshmaiah Chadamala	పెదఅంకయ్య చడమల	Pedankaiah Chadamala		
+437	3	TZE2060879	మునెమ్మ చడమల	Munemma Chadamala	మహాలక్ష్మయ్య	Mahalakshmaiah		
+438	3	TZE1348846	క్రిష్ణవేణి చడామాలా	Krishnaveni Chadamala	ఆంజనేయులు చడామాలా	Anjaneyulu Chadamala		
+439	3	TZE0949596	లింగయ్య చడామాలా	Lingaiah Chadamala	అంకయ్య చడామాలా	Ankaiah Chadamala		
+440	3	TZE0949570	మాలకొండమ్మ చడామాలా	Malakondamma Chadamala	లింగయ్య చడామాలా	Lingaiah Chadamala		
+441	3	TZE2060895	నారాయణమ్మ చడమల	Narayanamma Chadamala	అంకయ్య	Ankaiah		
+442	3	TZE1323559	సునీత చడామాలా	Sunita Chadamala	మహా లక్ష్మయ్య	Maha Lakshmaiah		
+443	3	TZE2060903	వెంకటయ్య చడమల	Venkataiah Chadamala	లక్ష్మయ్య	Lakshmaiah		
+444	3	TZE1156026	వినోద కుమార్ దీకలా	Vinod Kumar Dikala	తిరుపాలు దీకలా	Tirupalu Dikala		
+445	3	TZE2060929	అంకయ్య సవరం	Ankaiah Savaram	అల్లేఇఆ	Alleia		
+446	3	TZE2060911	లక్ష్మీదేవి సవరం	Lakshmidevi Savaram	అంకయ్య	Ankaiah		
+447	3	TZE2377505	మనోజ్ బత్తల	Manoj Battala	కొండయ్య్ బత్తల	Kondayy Battala		
+448	3	TZE1550151	చిన నాగమ్మ వల్లెపు	China Nagamma Vallepu	ఎరుకలయ్య బత్తుల	Erukalaiah Battula		
+449	3	TZE1156372	నాగేంద్ర జంపాల	Nagendra Jampala	రాజేంద్ర జంపాల	Rajendra Jampala		
+450	3	TZE2449999	గంగిపోగు జస్మేరి	Gangipogu Jasmeri	రాజు ఆర్	Raju Ar		
+451	3	TZE1518703	విక్టోరియ ముంగర	Victoriya Mungara	వెంకటయ్య ముంగర	Venkataiah Mungara		
+452	3	TZE0862318	రమేష్ ముంగర	Ramesh Mungara	వేంగయ్య ముంగర	Vengaiah Mungara		
+453	3	TZE0925982	వేంగమ్మ ముంగర	Vengamma Mungara	అంథోని	Anthoni		
+454	3	TZE0476036	మౌనిక ముంగర	Mounika Mungara	మోహన్	Mohan		
+455	3	TZE0476168	చిన్న ముంగర	Chinna Mungara	కొండయ్య	Kondaiah		
+456	3	TZE0476028	మోహన్ ముంగర	Mohan Mungara	వెంగయ్య	Vengaiah		
+457	3	TZE2415065	బొడ్డు విజయ శాంతి	Boddu Vijaya Shanti	ముంగర రమేష్	Mungara Ramesh		
+458	3	TZE0862300	జైపాల్ ముంగర	Jaipal Mungara	వెంగయ్య్ ముంగర	Vengayy Mungara		
+459	3	TZE0862326	లక్ష్మీ దేవి శేషం	Lakshmi Devi Shesham	రాజా శేషం	Raja Shesham		
+460	3	TZE0862334	రుతు శేషం	Rutu Shesham	అబిల్ల్ శేషం	Abill Shesham		
+461	3	TZE1591379	విజయ్ గంగిపోగు	Vijay Gangipogu	జక్కరయ్య గంగిపోగు	Jakkaraiah Gangipogu		
+462	3	TZE1591346	సంధ్య గంగిపోగు	Sandhya Gangipogu	విజయ్ గంగిపోగు	Vijay Gangipogu		
+463	3	ZAF1610146	బిందు ఆవుల	Bindu Avula	మాధవ రావు ఆవుల	Madhava Rao Avula		
+464	3	ZAF1610047	మాధవరావు ఆవుల	Madhavarao Avula	మాలకొండయ్య అవ్వుల	Malakondaiah Avvula		
+465	3	TZE1569896	సంధ్య మనుకొండు	Sandhya Manukondu	శివ ప్రసాదరావు మనుకొండు	Shiva Prasadarao Manukondu		
+466	3	TZE2280915	రమేష్ నాదెండ్ల	Ramesh Nadendla	చంద్రయ్య నాదెండ్ల	Chandraiah Nadendla		
+467	3	TZE2279750	సరళ నాదెండ్ల	Sarala Nadendla	రమేష్ నాదెండ్ల	Ramesh Nadendla		
+468	3	TZE1703792	ప్రసాద్ నాదెళ్ల	Prasad Nadella	మూర్తయ్య నాదెళ్ల	Murtaiah Nadella		
+469	3	TZE1703784	లక్ష్మి నాదెళ్ల	Lakshmi Nadella	ప్రసాద్ నాదెళ్ల	Prasad Nadella		
+470	3	TZE1520634	చిన్న గురుస్వామి వేముల	Chinna Guruswamy Vemula	పెద్ద గురవయ్య వేముల	Pedda Guravaiah Vemula		
+471	3	TZE1553379	భరత్ కుమార్ అడుసుమల్లి	Bharat Kumar Adusumalli	వెంకట రత్నంం అడుసుమల్లి	Venkata Ratnam Adusumalli		
+472	3	TZE2062214	చిన వెంకటస్వామి నాదెండ్ల	China Venkataswamy Nadendla	గురవయ్య	Guravaiah		
+473	3	TZE0216119	చినవెంకట సుబ్బమ్మ నాదెండ్ల	Chinavenkata Subbamma Nadendla	చినవెంకటస్వామి నాదెండ్ల	Chinavenkataswamy Nadendla		
+474	3	TZE0394742	వెంకటనారాయాణ నాదెండ్ల	Venkatanarayana Nadendla	చినవెంకటస్వామి నాదెండ్ల	Chinavenkataswamy Nadendla		
+475	3	TZE0751396	పద్మా నాదెండ్ల	Padma Nadendla	వెంకటనారాయన	Venkatanarayana		
+476	3	JNB2281897	వేంకటసుబ్బమ్మ నాదెళ్ల	Venkatasubbamma Nadella	పెదవెంకటస్వామి నాదెళ్ల	Pedavenkataswamy Nadella		
+477	3	TZE0952789	శ్రవంత చెరుకూరి	Shravanta Cherukuri	వెంకట రావు	Venkata Rao		
+478	3	TZE1671254	మధవి దగ్గుపాటి	Madhavi Daggupati	వెంకటరావు దగ్గుపాటి	Venkatarao Daggupati		
+479	3	TZE0197194	కుమారి ఇరీగినేని	Kumari Irigineni	సుబ్బలక్ష్మమ్మ ఇరీగినేని	Subbalakshmamma Irigineni		
+480	3	TZE2238822	షేక్ నజీబ్	Shaik Najib	షేక్ మౌలాలి	Shaik Moulali		
+481	3	TZE0926139	కల్యాణి నాదెండ్ల	Kalyani Nadendla	శ్రీనివాసులు	Shrinivasulu		
+482	3	JNB2281905	రాఘవమ్మ నాదెండ్ల	Raghavamma Nadendla	ముసలయ్య	Musalaiah		
+483	3	TZE1703354	శ్రీనివాసులు నాదెళ్ల	Srinivasulu Nadella	వెంకట సుబ్బయ్య నాదెళ్ల	Venkata Subbaiah Nadella		
+484	3	TZE1703362	రాజేశ్వరి నాదెళ్ల	Rajeswari Nadella	కృష్ణయ్య నాదెళ్ల	Krishnaiah Nadella		
+485	3	TZE1703313	అనుష నాదెళ్ల	Anusha Nadella	శ్రీనివాసులు నాదెళ్ల	Srinivasulu Nadella		
+486	3	TZE1703370	కృష్ణయ్య నాదెళ్ల	Krishnaiah Nadella	వెంకట సుబ్బయ్య నాదెళ్ల	Venkata Subbaiah Nadella		
+487	3	TZE1087973	చెన్నమ్మ నాదెండ్ల	Chennamma Nadendla	వెంకట సుబ్బయ్య నాదెండ్ల	Venkata Subbaiah Nadendla		
+488	3	TZE0925651	బ్రహ్మ నాయుడు కనిగిరి	Brahma Nayudu Kanigiri	చిన్నయ్య	Chinnaiah		
+489	3	TZE0926071	శారదా కలిగిరి	Sarada Kaligiri	బ్రంంహనైడు	Bramhanaidu		
+490	3	TZE0877126	నారాయణ కనిగిరి	Narayana Kanigiri	చెన్నయ్య కనిగిరి	Chennaiah Kanigiri		
+491	3	TZE2324929	అశ్విని కనిగిరి	Ashwini Kanigiri	నారాయణ కనిగిరి	Narayana Kanigiri		
+492	3	JNB1727270	బాలచేన్నయ్య కనిగిరి	Balachennaiah Kanigiri	నర్యాన కనిగిరి	Naryana Kanigiri		
+493	3	JNB2281939	కాంతమ్మా కనిగిరి	Kantamma Kanigiri	బాలచెన్నయ్య కనిగిరి	Balachennaiah Kanigiri		
+494	3	TZE1585819	బషీర్ సయ్యద్	Bashir Syed	షఫీ సయ్యద్	Shaphi Syed		
+495	3	TZE0550368	చంద్రశేఖర్ బొల్లా	Chandrasekhar Bolla	శ్రీనివాసులు	Shrinivasulu		
+496	3	JNB2279966	బీబిజాన్ యడవల్లి	Bibijan Yadavalli	హజరాత యడవల్లి	Hajarata Yadavalli		
+497	3	TZE2062230	మాలకోండయ్య చింతలపూడి	Malakondaiah Chintalapudi	పిచ్చయ్య చింతలపూడి	Pichchaiah Chintalapudi		
+498	3	TZE2062222	చినమాలకొండయ్య చింతలపూడి	Chinamalakondaiah Chintalapudi	పిచ్చయ్య చింతలపూడి	Pichchaiah Chintalapudi		
+499	3	JNB2281947	చేన్నమ్మ చింతలపూడి	Chennamma Chintalapudi	చినమాలకొండయ్య చింతలపూడి	Chinamalakondaiah Chintalapudi		
+500	3	TZE0949653	చిన్న నాగయ్య కుర్రా	China Nagaiah Kurra	పేరయ్య కుర్రా	Peraiah Kurra		
+501	3	TZE1249219	పేరయ్య కుర్రా	Peraiah Kurra	చిన్న నాగయ్య కుర్రా	China Nagaiah Kurra		
+502	3	TZE0876003	రజని నాదెండ్ల	Rajani Nadendla	సతీష్ నాదెండ్ల	Satish Nadendla		
+503	3	TZE1615087	నాగజ్యోతి అనమనేని	Nagajyoti Anamaneni	అనిల్ చౌదరి	Anil Choudari		
+504	3	TZE1648237	ప్రభాకర్ పవులూరి	Prabhakar Pavuluri	కొటయ్య పవులూరి	Kotaiah Pavuluri		
+505	3	TZE1156000	సురేఖ బండారు	Surekha Bandaru	వెంకట స్వామి బండారు	Venkata swamy Bandaru		
+506	3	TZE1395334	రమాదేవి బండారు	Ramadevi Bandaru	చిన్న అంకయ్య బండారు	Chinna Ankaiah Bandaru		
+507	3	TZE1395326	మౌనిక బండారు	Mounika Bandaru	శ్రీనివాస్ బండారు	Shrinivas Bandaru		
+508	3	TZE1341064	వెంకట నాగరతమ్మ బత్తుల	Venkata Nagaratamma Battula	వెంకట రమణయ్య బత్తుల	Venkata Ramanaiah Battula		
+509	3	TZE1042704	రాములు నాగేండ్ల	Ramulu Nagendla	కొండయ్య నాగేండ్ల	Kondaiah Nagendla		
+510	3	TZE1527894	చైతన్య ప్రియ చెన్నుపాటి	Chaitanya Priya Chennupati	శ్రీనివాసరావు చెన్నుపాటి	Shrinivasarao Chennupati		
+511	3	TZE2062248	నాగమ్మ డేరంగుల	Nagamma Derangula	చెంచయ్య	Chenchaiah		
+512	3	TZE2414845	శేషం రోహిత్	Shesham Rohit	శేషం రాజు	Shesham Raju		
+513	3	TZE2062255	సుబ్బయ్య బత్తుల	Subbaiah Battula	శివరామయ్య	Shivaramaiah		
+514	3	TZE0627703	ఉమాదేవి బత్తుల	Umadevi Battula	సుబ్బయ్య	Subbaiah		
+515	3	TZE0925545	చంద్రకళ బత్తుల	Chandrakala Battula	నాగేశ్వర రావు	Nageswara Rao		
+516	3	TZE2062263	నాగేశ్వరరావు బత్తుల	Nageswararao Battula	శివరామయ్య	Shivaramaiah		
+517	3	TZE0194183	రమణమ్మ బత్తుల	Ramanamma Battula	నాగేశ్వరరావు బత్తుల	Nageswararao Battula		
+518	3	JNB1731827	నాగేంద్ర గంపా	Nagendra Gampa	వెంకాటరత్నంం గంపా	Venkataratnam Gampa		
+519	3	TZE0214585	నాగరాజు బత్తుల	Nagaraju Battula	నాగేశ్వరరావు బత్తుల	Nageswararao Battula		
+520	3	TZE0925453	విజయకుమారి కామినేని	Vijayakumari Kamineni	రవిచంద్ర	Ravichandra		
+521	3	JNB1731553	రామసుబ్బమ్మ కామినేని	Ramasubbamma Kamineni	వెంకటసుబ్బయ్య కామినేని	Venkatasubbaiah Kamineni		
+522	3	TZE2062271	ఎరుకులయ్య కామినేని	Erukulaiah Kamineni	వెంకటేసు కామినేని	Venkatesu Kamineni		
+523	3	JNB1729276	వెంకటేస్వర్లు నాదెండ్ల	Venkateswarlu Nadendla	చెంగయ్య నాదెండ్ల	Chengaiah Nadendla		
+524	3	JNB1727767	రవిచంద్ర కామినేని	Ravichandra Kamineni	వెంకటసుబ్బయ్య కామినేని	Venkatasubbaiah Kamineni		
+525	3	TZE2062297	లక్ష్మయ్య గుర్రం	Lakshmaiah Gurram	రామయ్య	Ramaiah		
+526	3	TZE2062289	పేరమ్మా గుర్రం	Peramma Gurram	లక్ష్మయ్య	Lakshmaiah		
+527	3	TZE0192963	అనిత గుర్రం	Anita Gurram	శ్రీనివాసులు గుర్రం	Srinivasulu Gurram		
+528	3	TZE2062305	చేంగయ్య నాదెండ్ల	Chengaiah Nadendla	రామయ్య	Ramaiah		
+529	3	JNB2281996	రమణమ్మ నాదెండ్ల	Ramanamma Nadendla	చెంగయ్య	Chengaiah		
+530	3	TZE1395276	లక్ష్మి తేజ నాదెళ్ల	Lakshmi Teja Nadella	వెంకటేస్వర్లు	Venkateswarlu		
+531	3	TZE2414787	శ్యామల శేషం	Shyamala Shesham	సురేశ్ శేషం	Suresh Shesham		
+532	3	TZE2062313	రామయ్య నాదెండ్ల	Ramaiah Nadendla	చెంగయ్య	Chengaiah		
+533	3	TZE0213835	శ్రీనివాసులు నాదెండ్ల	Srinivasulu Nadendla	రామయ్య నాదెండ్ల	Ramaiah Nadendla		
+534	3	JNB0861336	కోండమ్మ నాదెండ్ల	Kondamma Nadendla	శ్రీనివాసులు నాదెండ్ల	Srinivasulu Nadendla		
+535	3	TZE0192971	చంద్రబాబు నాయుడు బొల్లా	Chandrababu Nayudu Bolla	వెంకట రత్నంం బొల్లా	Venkata Ratnam Bolla		
+536	3	TZE1588631	రఘురాం వేముల	Raghuram Vemula	రాధ కృష్ణ మూర్తి వేముల	Radha Krushna Murti Vemula		
+537	3	TZE2062321	సుబ్బారావు గుర్రం	Subbarao Gurram	చెంచయ్య గుర్రం	Chenchaiah Gurram	0	
+538	3	JNB1731710	సరస్వతి గుర్రం	Saraswati Gurram	సుబ్బారావు గుర్రం	Subbarao Gurram		
+539	3	TZE0862367	తిరుపతయ్య గుర్రం	Tirupathaiah Gurram	పెద బసవయ్య గుర్రం	Peda Basavaiah Gurram		
+540	3	TZE0862433	చేంచయ్య గుర్రం	Chenchaiah Gurram	చిన్న నాగయ్య గుర్రం	China Nagaiah Gurram		
+541	3	TZE0862425	విజయమ్మా గుర్రం	Vijayamma Gurram	చేంచయ్య గుర్రం	Chenchaiah Gurram		
+542	3	TZE0949919	బాబు గుర్రం	Babu Gurram	పిచ్చయ్య గుర్రం	Pichchaiah Gurram		
+543	3	TZE0192989	పిచ్చయ్య గుర్రం	Pichchaiah Gurram	పెద బసవయ్య గుర్రం	Peda Basavaiah Gurram		
+544	4	JNB0861120	ఈశ్వరమ్మ గుర్రం	Iswaramma Gurram	తిరుపతయ్య గుర్రం	Tirupathaiah Gurram		
+545	4	TZE0193003	చిన ఈశ్వరమ్మ గుర్రం	China Iswaramma Gurram	పిచ్చయ్య గుర్రం	Pichchaiah Gurram	0	
+546	4	TZE0194829	శాంతి గుర్రం	Santhi Gurram	తిరుపతయ్య గుర్రం	Tirupathaiah Gurram		
+547	4	TZE0193029	ఆబ దాలు గుర్రం	Aba Dalu Gurram	పిచ్చయ్య గుర్రం	Pichchaiah Gurram		
+548	4	TZE0394411	లక్ష్మి గుర్రం	Lakshmi Gurram	సుబ్బరావు గుర్రం	Subbarao Gurram		
+549	4	TZE1588664	రేఖ డేరంగుల	Rekha Derangula	పెద మాలకొండయ్య డేరంగుల	Peda Malakondaiah Derangula		
+550	4	JNB2282069	తిరుపతమ్మ నాదెండ్ల	Tirupathamma Nadendla	మాలకొండయ్య నాదెండ్ల	Malakondaiah Nadendla		
+551	4	TZE1155994	గురవమ్మ కంప్పాసముధార	Guravamma Kamppasamudhara	శ్రీహరి కంపాశముదారీ	Shrihari Kampashamudari		
+552	4	TZE2062347	వేంకటసుబ్బయ్య కంపసముద్రమ	Venkatasubbaiah Kampasamudram	పిచ్చయ్య కంపసముద్రమ	Pichchaiah Kampasamudram		
+553	4	TZE2062339	గురవమ్మ కంపసముద్రమ	Guravamma Kampasamudram	వెంకటసుబ్బయ్య కంపసముద్రమ	Venkatasubbaiah Kampasamudram		
+554	4	TZE1575422	లావణ్య బిల్లా	Lavanya Billa	చిన్న అంకబాబు బిల్లా	Chinna Ankababu Billa		
+555	4	TZE0197368	కామేశ్వరి బొరిగొర్ల	Kameswari Borigorla	చిన వెలుగొండయ్య బొరిగొర్ల	China Velugondaiah Borigorla		
+556	4	TZE0925412	ఆయన్న బోలిగార్ల	Ayanna Boligarla	పెడవెలుగొడయ్యా	Pedavelugodaiah		
+557	4	TZE2062354	వెలుగొండయ్య బొరిగొర్ల	Velugondaiah Borigorla	గురవయ్య	Guravaiah		
+558	4	JNB2282077	అక్కమ్మ బొరిగొర్ల	Akkamma Borigorla	పెద వెలుగొండయ్య బొరిగొర్ల	Peda Velugondaiah Borigorla		
+559	4	JNB1731140	తిరుపఠమ్మ బొరిగొర్ల	Tirupathamma Borigorla	అయ్యన్న బొరిగొర్ల	Aiahnna Borigorla		
+560	4	JNB0861062	సుబ్బమ్మ ఆరెకొండ	Subbamma Arekonda	రత్నయ్య	Ratnaiah		
+561	4	TZE1588623	శ్రావణ్ కుమార్ బత్తుల	Sravan Kumar Battula	బాల లక్ష్మయ్య బత్తుల	Bala Lakshmaiah Battula		
+562	4	TZE0925693	రమణమ్మ చప్పులా	Ramanamma Chappula	కృష్ణయ్య	Krushnaiah		
+563	4	TZE0949240	హరి బాబు కోమటిగుంట్ల	Hari Babu Komatiguntla	తిరుపాలు కోమటిగుంట్ల	Tirupalu Komatiguntla		
+564	4	TZE2062370	తిరుపాలు కోమటిగుంట్ల	Tirupalu Komatiguntla	యేర్రరయ్య	Yerraraiah		
+565	4	TZE0193037	ఆదిలక్ష్మమ్మ కొమిటిగుంట్ల	Adilakshmamma Komitiguntla	తిరుపాలు కొమిటిగుంట్ల	Tirupalu Komitiguntla		
+566	4	TZE0193060	నాగరత్నమ్మ కొమిటిగుంట్ల	Nagaratnamma Komitiguntla	హరిబాబు కొమిటిగుంట్ల	Haribabu Komitiguntla		
+567	4	TZE2417228	బత్తుల పద్మ	Battula Padma	నవీన్ కుమార్ బత్తుల	Naveen Kumar Battula		
+568	4	TZE1598838	నవీన్ కుమార్ బత్తుల	Naveen Kumar Battula	సుబ్బరావు బత్తుల	Subbarao Battula		
+569	4	TZE0213728	వేంకట్ రావు అడుసుమల్లి	Venkat Rao Adusumalli	వెంకటేశ్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli		
+570	4	TZE2062396	కోటయ్య కొమిటిగుంట్ల	Kotaiah Komitiguntla	బాలకోటయ్య కొమిటిగుంట్ల	Balakotaiah Komitiguntla		
+571	4	JNB1731892	నాగమణి కోమటిగుంట్ల	Nagamani Komatiguntla	కోటయ్య	Kotaiah		
+572	4	TZE0925495	రమేష్ ఆవులమంద	Ramesh Avulamanda	తిరుపతయ్య	Tirupathaiah		
+573	4	TZE0925529	నాగమణి ఆవులమంద	Nagamani Avulamanda	వేంకటరమణయ్య	Venkataramanaiah		
+574	4	TZE0925511	ఆదిలక్ష్మీ ఆవులమంద	Adilakshmi Avulamanda	రమేష్	Ramesh		
+575	4	TZE2062412	తిరుపతయ్య ఆవులమంద	Tirupathaiah Avulamanda	చెన్నయ్య ఆవులమంద	Chennaiah Avulamanda		
+576	4	TZE2062404	కోండమ్మ ఆవులమంద	Kondamma Avulamanda	తిరుపాటయ్య ఆవులమంద	Tirupathaiah Avulamanda		
+577	4	TZE0194308	వెంకట రమణ ఆవులమంద	Venkata Ramana Avulamanda	తిరుపతయ్య ఆవులమంద	Tirupathaiah Avulamanda		
+578	4	TZE2062420	వెంకటేశ్ ఆవులమంద	Venkatesh Avulamanda	చెన్నయ్య ఆవులమంద	Chennaiah Avulamanda		
+579	4	JNB0860734	నాగమ్మ ఆవులమంద	Nagamma Avulamanda	వెంకటేసు ఆవులమంద	Venkatesu Avulamanda		
+580	4	TZE2397222	షేక్ కుటగుండ్ల అజీజ్	Shaik Kutagundla Ajij	షేక్ కుటగుండ్ల బాజి	Shaik Kutagundla Baji		
+581	4	TZE0646307	చెన్నయ్య దుద్దేల	Chennaiah Duddela	పెద్దయ్య	Peddaiah		
+582	4	TZE0646166	చెన్నకృష్ణయ్య దుద్దేల	Chennakrushnaiah Duddela	చెన్నయ్య	Chennaiah		
+583	4	JNB0860726	వెంకటమ్మ దుద్దేల	Venkatamma Duddela	చెన్నయ్య	Chennaiah		
+584	4	TZE1348895	వెంకట లక్ష్మి దుద్దేల	Venkata Lakshmi Duddela	చెన్నయ్య దుద్దేల	Chennaiah Duddela		
+585	4	TZE2062438	రామనయ్యా దేవరకొండ	Ramanaiah Devarakonda	వెంకటసుబ్బయ్య దేవరకొండ	Venkatasubbaiah Devarakonda		
+586	4	JNB2282101	వేంకటసుబ్బమ్మ పోలీచేర్ల	Venkatasubbamma Policherla	రమణయ్య పోలీచేర్ల	Ramanaiah Policherla		
+587	4	TZE0949679	పద్మ అడుసుమల్లి	Padma Adusumalli	తిరుపాటయ్య అడుసుమల్లి	Tirupathaiah Adusumalli		
+588	4	JNB1731371	చీన్నక్క	Chinnakka	చలమయ్య	Chalamaiah		
+589	4	JNB2282119	తిరుపతయ్య అడుసుమల్లి	Tirupathaiah Adusumalli	చలమయ్య అడుసుమల్లి	Chalamaiah Adusumalli		
+590	4	TZE0949307	నారాయణమ్మ అడుసుమల్లి	Narayanamma Adusumalli	వెంకట రామయ్య అడుసుమల్లి	Venkata Ramaiah Adusumalli		
+591	4	TZE0949323	వెంకటేశ్ అడుసుమల్లి	Venkatesh Adusumalli	వెంకట రామయ్య అడుసుమల్లి	Venkata Ramaiah Adusumalli		
+592	4	TZE2062453	రత్నయ్య అడుసుమల్లి	Ratnaiah Adusumalli	వెంకాటరామయ్య	Venkataramaiah		
+593	4	TZE2062446	చిన్నమ్మ అడుసుమల్లి	Chinnamma Adusumalli	రత్నయ్య	Ratnaiah		
+594	4	TZE1591338	రమణమ్మ తెల్ల గొర్ల	Ramanamma Tella Gorla	రోశయ్య తెల్ల గొర్ల	Roshaiah Tella Gorla		
+595	4	TZE0877183	నారాయణమ్మ ఇండ్ల	Narayanamma Indla	కేశవమూర్తి ఇండ్ల	Keshavamurti Indla		
+596	4	JNB1731157	సుభాషిణి ఇండ్ల	Subhashini Indla	బ్రహ్మనాయుడు	Brahmanayudu		
+597	4	TZE1156018	లావణ్య తమ్మిశెట్టి	Lavanya Tammishetti	భరమనాహ తమ్మిశెట్టి	Bharamanaha Tammishetti		
+598	4	TZE0877159	బ్రహమయ్య తమిశెట్టి	Brahamaiah Tamishetti	గోవింధయ తమిశెట్టి	Govindhaya Tamishetti		
+599	4	TZE0877167	సావిత్రి తమిశెట్టి	Savitri Tamishetti	తిరుపతయ్య ఓరుచు	Tirupathaiah Oruchu		
+600	4	JNB0860858	కోండమ్మ తమ్మిశెట్టి	Kondamma Tammishetti	గోవిందయ్య తమ్మిశెట్టి	Govindaiah Tammishetti		
+601	4	TZE2062479	ఈశ్వారమ్మా నడింపల్లి	Iswaramma Nadimpalli	నాగయ్య నడింపల్లి	Nagaiah Nadimpalli		
+602	4	TZE1042662	బాలగూరవమ్మ నుసూఎం	Balaguravamma Nusuen	గురుబ్రహ్మంం నుసూఎం	Gurubrahmam Nusuen		
+603	4	JNB1731165	శివమ్మ నడింపల్లి	Shivamma Nadimpalli	గురుమూర్తి నడింపల్లి	Gurumurti Nadimpalli	0	
+604	4	TZE2384501	తేజ గురుప్రసాద్ నడింపల్లి	Teja Guruprasad Nadimpalli	శివమ్మ నడింపల్లి	Shivamma Nadimpalli		
+605	4	TZE2384493	బాల సుబ్రమణ్యం నడింపల్లి	Bala Subramanyam Nadimpalli	శివమ్మ నడింపల్లి	Shivamma Nadimpalli		
+606	4	JNB1731173	సరస్వతి నడింపల్లి	Saraswati Nadimpalli	సుబ్బారావు నడింపల్లి	Subbarao Nadimpalli		
+607	4	JNB2282135	ఆదిలక్ష్మమ్మ కామినేని	Adilakshmamma Kamineni	వెంకాటరత్నంం కామినేని	Venkataratnam Kamineni		
+608	4	JNB1731181	శిరీష అడుసుమల్లి	Sirisha Adusumalli	ముసలయ్య	Musalaiah		
+609	4	TZE2062495	కోనయ్య దానం	Konaiah Danam	రామయ్య	Ramaiah		
+610	4	JNB0861187	సలామమా దానం	Salamama Danam	కోనయ్య	Konaiah		
+611	4	JNB2282176	సుధీర్ దానం	Sudhir Danam	కోనయ్య దానం	Konaiah Danam		
+612	4	TZE0339754	రత్నయ్య కోమటి	Ratnaiah Komati	అంకయ్య కోమటి	Ankaiah Komati		
+613	4	TZE0215053	వెంగమ్మ కోమటి	Vengamma Komati	రత్తయ్య కోమటి	Rattaiah Komati		
+614	4	TZE0927202	విజయా బోట్ల	Vijaya Botla	నాగరాజూ	Nagaraju		
+615	4	TZE2319143	శాలిని బి	Shalini B	నాగరాజ్ బి	Nagaraj B		
+616	4	TZE2319135	నందిని బట్ట	Nandini Batta	నాగరాజు బట్ట	Nagaraju Batta		
+617	4	TZE2062511	నాగయ్య మల్లెబోయిన	Nagaiah Malleboyina	పోలయ్య మల్లెబోయిన	Polaiah Malleboyina		
+618	4	JNB1727031	రమణయ్య మల్లెబోయిన	Ramanaiah Malleboyina	నాగయ్య మల్లెబోయిన	Nagaiah Malleboyina		
+619	4	TZE0195537	సునీత మల్లెబోయిన	Sunita Malleboyina	గంగయ్య మల్లెబోయిన	Gangaiah Malleboyina		
+620	4	TZE0195529	మహాలక్ష్మమ్మ మల్లెబోయిన	Mahalakshmamma Malleboyina	రమణయ్య మల్లెబోయిన	Ramanaiah Malleboyina		
+621	4	JNB1727809	గంగయ్య మల్లెబోయిన	Gangaiah Malleboyina	నాగయ్య మల్లెబోయిన	Nagaiah Malleboyina		
+622	4	TZE2377554	శ్రీనివాసులు మల్లెబోయిన	Srinivasulu Malleboyina	రమణయ్య్ మల్లెబోయిన	Ramanayy Malleboyina		
+623	4	TZE0196444	పద్మ అరవ	Padma Arava	రమణయ్య అరవ	Ramanaiah Arava		
+624	4	TZE0394130	రమణయ్య అరవ	Ramanaiah Arava	వెంకటసుబ్బయ్య అరవ	Venkatasubbaiah Arava		
+625	4	TZE0949737	వెంకట లక్ష్మమ్మ అరవ	Venkata Lakshmamma Arava	తిరుపాటయ్య అరవ	Tirupathaiah Arava		
+626	4	TZE0949752	రమేష్ అరవ	Ramesh Arava	తిరుపాటయ్య అరవ	Tirupathaiah Arava		
+627	4	TZE2062537	తిరుపతయ్య అరవ	Tirupathaiah Arava	పెదలింగయ్య అరవ	Pedalingaiah Arava		
+628	4	TZE2062529	లక్ష్మమ్మ అరవ	Lakshmamma Arava	తిరుపతయ్య	Tirupathaiah		
+629	4	TZE2062545	తిరుపాటయ్య అరవ	Tirupathaiah Arava	వెంకటేసు	Venkatesu		
+630	4	TZE0197277	ఆదిలక్ష్మి అరవ	Adilakshmi Arava	రమణయ్య అరవ	Ramanaiah Arava		
+631	4	TZE0213827	రమణయ్య అరవ	Ramanaiah Arava	వెంకటేశ్ అరవ	Venkatesh Arava		
+632	4	TZE2062552	శీనైయా అరవ	Shinaiya Arava	చిరయ్య	Chiraiah		
+633	4	TZE0393975	అంకయ్య ఆవుల	Ankaiah Avula	సుబ్బయ్య ఆవుల	Subbaiah Avula		
+634	4	TZE0192591	అరుణ ఆవుల	Aruna Avula	అంకయ్య ఆవుల	Ankaiah Avula		
+635	4	TZE1156398	ప్రసాద ఆవుల	Prasada Avula	మాలకొండయ్య ఆవుల	Malakondaiah Avula		
+636	4	TZE0214692	పిచమ్మా వేముల	Pichamma Vemula	బాలగురవయ్య	Balaguravaiah		
+637	4	TZE1341056	వెంకట రమణయ్య బత్తుల	Venkata Ramanaiah Battula	చినపులయ్య బత్తుల	Chinapulaiah Battula		
+638	4	TZE0925735	విజయ వేముల	Vijaya Vemula	శ్రీకాంత్	Shrikant		
+639	4	TZE2062602	చిన గురవయ్య వేముల	China Guravaiah Vemula	వెంకటేసు వేముల	Venkatesu Vemula		
+640	4	TZE2062578	మంగమ్మ వేముల	Mangamma Vemula	చినగురవయ్య వేముల	Chinaguravaiah Vemula		
+641	4	TZE2062594	గురుమూర్తి వేముల	Gurumurti Vemula	చినగురవయ్య	Chinaguravaiah		
+642	4	TZE2062586	శ్రీకాంత్ వేముల	Srikanth Vemula	చిన గురవయ్య వేముల	China Guravaiah Vemula		
+643	4	JNB1731959	బాలవెంకటమ్మ వేముల	Balavenkatamma Vemula	గురుమూర్తి	Gurumurti		
+644	4	TZE1495381	శివ కుమార్ వేముల	Shiva Kumar Vemula	గురుస్వామి వేముల	Guruswamy Vemula		
+645	4	TZE0925750	వేముల సుజాత	Vemula Sujata	మాధవ రావు	Madhava Rao		
+646	4	TZE0627661	సుధాకర్ వేముల	Sudhakar Vemula	వెంకట నారాయణ	Venkata Narayana		
+647	4	TZE0925586	రామకృష్ణ వేముల	Ramakrishna Vemula	రాధాకృష్ణ	Radhakrushna		
+648	4	TZE2062487	మహలక్ష్మమ్మ వేముల	Mahalakshmamma Vemula	రాధాకృష్ణయ్య	Radhakrushnaiah		
+649	4	JNB1727049	వేముల మాధవ రావు	Vemula Madhava Rao	వేముల పెద్ద గురవయ్య	Vemula Pedda Guravaiah		
+650	4	TZE0953209	ఆశా చెనికల	Asha Chenikala	వరభద్రయ్య	Varabhadraiah		
+651	4	TZE0214130	ఆదిలక్ష్మమ్మ వేముల	Adilakshmamma Vemula	నాగయ్య	Nagaiah		
+652	4	TZE2062636	గురూస్వామీ వేముల	Guruswamy Vemula	నాగయ్య	Nagaiah		
+653	4	TZE2062610	పద్మా వేముల	Padma Vemula	గురుస్వామి	Guruswamy		
+654	4	TZE2062628	నాగరాజూ వేముల	Nagaraju Vemula	నాగయ్య	Nagaiah		
+655	4	TZE0214734	సావిత్రి వేముల	Savitri Vemula	నాగరాజు	Nagaraju		
+656	4	TZE1588607	సౌమ్య వేముల	Soumya Vemula	గురుస్వామి వేముల	Guruswamy Vemula		
+657	4	TZE0476440	వెంకటేస్వర్లు కోమటి	Venkateswarlu Komati	వెంకటేస్వర్లు	Venkateswarlu		
+658	4	TZE0751503	కాశయ్య గంపా	Kasaiah Gampa	వెంకటయ్య	Venkataiah		
+659	4	TZE2062644	అంకయ్య వల్లెపు	Ankaiah Vallepu	దాస్రాయ్య	Dasraiah		
+660	4	JNB0861245	వరలక్ష్మయ్య వల్లెపు	Varalakshmaiah Vallepu	అంకయ్య వల్లెపు	Ankaiah Vallepu		
+661	4	TZE0214254	నాగర్జున వేముల	Nagarjuna Vemula	నాగయ్య	Nagaiah		
+662	4	TZE2422806	అఖిల వేముల	Akhila Vemula	సైలు వేముల	Sailu Vemula		
+663	4	TZE1553007	శిరీష వల్లెపు	Sirisha Vallepu	మహ లక్ష్మయ్య బత్తుల	Maha Lakshmaiah Battula		
+664	4	TZE0877092	రమణమ్మ వల్లపు	Ramanamma Vallapu	అంకయ్య వల్లపు	Ankaiah Vallapu		
+665	4	TZE0877142	సుధాకర్ వల్లపు	Sudhakar Vallapu	అంకయ్య వల్లపు	Ankaiah Vallapu		
+666	4	TZE2062651	రమణమ్మ వల్లెపు	Ramanamma Vallepu	వెంకట్లక్ష్మయ్య	Venkatlakshmaiah		
+667	4	TZE0476382	చిన్న అంకమ్మ ఇర్ల	Chinna Ankamma Irla	కొండయ్య	Kondaiah		
+668	4	TZE0877134	ఆదిలక్ష్మమ్మ వల్లపు	Adilakshmamma Vallapu	వరలక్ష్మయ్య వల్లపు	Varalakshmaiah Vallapu		
+669	4	JNB1731256	లక్ష్మీదేవి ఇర్ల	Lakshmidevi Irla	వెంకటేశ్వర్లు	Venkateswarlu		
+670	4	TZE2062669	పేదవేన్కటేశ్యార్లూ ఇర్ల	Pedavenkateshyarlu Irla	వెంకాటరామయ్య ఇర్ల	Venkataramaiah Irla		
+671	4	TZE2395069	మనోజ్ ఇరల	Manoj Irala	వెంకటేశ్వర్లు ఎర్ల	Venkateswarlu Erla		
+672	4	TZE2062677	వెంకటమ్మ బత్తుల	Venkatamma Battula	పెదమాలకొండయ్య	Pedamalakondaiah		
+673	4	TZE0751529	రామలక్ష్మమ్మా బత్తుల	Ramalakshmamma Battula	వరలక్ష్మయ్యా	Varalakshmaiah		
+674	4	TZE0196311	లక్ష్మీదేవి బత్తుల	Lakshmidevi Battula	ముఢ వమాలకొండయ్య బత్తుల	Mudha Vamalakondaiah Battula		
+675	4	TZE2062685	మహా లక్ష్మయ్య బత్తల	Maha Lakshmaiah Battala	3వమాలకొండయ్య	3vamalakondaiah		
+676	4	JNB1731967	ఆదిలక్ష్మమ్మ బత్తల	Adilakshmamma Battala	మహా లక్ష్మయ్య	Maha Lakshmaiah		
+677	4	TZE0216283	వర లక్ష్మయ్య బత్తుల	Vara Lakshmaiah Battula	లక్ష్మమ్మ బత్తుల	Lakshmamma Battula		
+678	4	JNB1731264	లక్ష్మమ్మ బత్తల	Lakshmamma Battala	వర లక్ష్మయ్య	Vara Lakshmaiah		
+679	4	TZE0925891	అంకమ్మ అడుసుమల్లి	Ankamma Adusumalli	వెంకటేశ్వర్లు	Venkateswarlu		
+680	4	TZE0925883	లక్ష్మీదేవి బక్తుల	Lakshmidevi Baktula	తిమ్మరాజు	Timmaraju		
+681	4	TZE0925859	రవీంద్ర డేరంగుల	Ravindra Derangula	చిన మలకొండయ్య	China Malakondaiah		
+682	4	TZE1249250	మల్లికార్జున రావు బత్తుల	Mallikarjuna Rao Battula	మాలకొండయ్య బత్తుల	Malakondaiah Battula		
+683	4	TZE0751495	మాలకొండయ్య బత్తుల	Malakondaiah Battula	వాగలకొండయ్య	Vagalakondaiah		
+684	4	TZE0751479	తిమ్మరావు బత్తుల	Thimmarao Battula	వామాలా కొండయ్య	Vamala Kondaiah		
+685	4	TZE0751487	లక్ష్మీ బత్తుల	Lakshmi Battula	మాలకొండయ్య	Malakondaiah		
+686	4	TZE0751453	మాదవరావు బత్తుల	Madavarao Battula	మాలకోండయ్య	Malakondaiah		
+687	4	TZE2062693	నల్గవ మాలకొండయ్య బత్తుల	Nalgava Malakondaiah Battula	తిమ్మదాసారీ బత్తుల	Timmadasari Battula		
+688	4	TZE0215889	లక్ష్మమ్మ బత్తుల	Lakshmamma Battula	నల్గవ మాలకొండయ్య బత్తుల	Nalgava Malakondaiah Battula		
+689	4	JNB1731975	లక్ష్మీదేవి బత్తుల	Lakshmidevi Battula	బాలయ్య	Balaiah		
+690	4	TZE2374973	బలరాజు బత్తుల	Balaraju Battula	నాగయ్య బత్తుల	Nagaiah Battula		
+691	4	TZE2374916	బాల రాజు బత్తుల	Bala Raju Battula	నాగయ్య బత్తుల	Nagaiah Battula		
+692	4	TZE2386779	సురేంద్ర బాబు బత్తుల	Surendra Babu Battula	లక్ష్మీదేవి బత్తుల	Lakshmi Devi Battula		
+693	4	TZE2062701	లక్ష్మీదేవి బత్తుల	Lakshmidevi Battula	నాగయ్య	Nagaiah		
+694	4	TZE1570316	లక్ష్మీదేవి బత్తుల	Lakshmi Devi Battula	సుధాకర్ బత్తుల	Sudhakar Battula		
+695	4	TZE1156059	సూరిదార బాబు బత్తుల	Suridara Babu Battula	సుబ్బ రావు బత్తుల	Subba Rao Battula		
+696	4	TZE2062750	బాలయ్య బత్తుల	Balaiah Battula	నల్లయ్య	Nallaiah		
+697	4	TZE2062727	లక్ష్మమ్మ బత్తుల	Lakshmamma Battula	సుబ్బయ్య	Subbaiah		
+698	4	TZE2062743	సుబ్బా రావు బత్తుల	Subba Rao Battula	సుబ్బయ్య	Subbaiah		
+699	4	TZE2062719	కోండమ్మ బత్తుల	Kondamma Battula	సుబ్బారావు	Subbaravu		
+700	4	TZE2062735	వేంకటసుబ్బయ్య బత్తుల	Venkatasubbaiah Battula	సుబ్బయ్య బత్తుల	Subbaiah Battula		
+701	4	TZE0194118	పద్మ బత్తుల	Padma Battula	వెంకట సుబ్బయ్య బత్తుల	Venkata Subbaiah Battula		
+702	4	TZE2062776	వెంకటమ్మ బత్తుల	Venkatamma Battula	పిచ్చయ్య	Pichchaiah		
+703	4	JNB1727098	సుబ్బాలక్ష్మయ్య బత్తుల	Subbalakshmaiah Battula	పిచ్చయ్య	Pichchaiah		
+704	4	TZE2062768	తిరుపతమ్మ బత్తుల	Tirupathamma Battula	సుబ్బలక్ష్మయ్య బత్తుల	Subbalakshmaiah Battula		
+705	4	TZE0214361	వెంకట రమణమ్మ బత్తుల	Venkata Ramanamma Battula	బాలలక్ష్మయ్య బత్తుల	Balalakshmaiah Battula		
+706	4	JNB1731280	సుజాత బత్తుల	Sujata Battula	వేంకట సుబ్బయ్య	Venkata Subbaiah		
+707	4	JNB1727106	లక్ష్మణరావు బత్తుల	Lakshmanarao Battula	పిచ్చయ్య బత్తుల	Pichchaiah Battula		
+708	4	JNB1727114	వెంకటేశ్వర్లు బత్తుల	Venkateswarlu Battula	పిచ్చయ్య బత్తుల	Pichchaiah Battula		
+709	4	TZE0214197	చీన్నక్క వేముల	Chinnakka Vemula	రమణయ్య	Ramanaiah		
+710	4	TZE1670595	శుభ కీర్తి డేరంగుల	Shubha Kirti Derangula	రవీంద్ర డేరంగుల	Ravindra Derangula		
+711	4	TZE2062784	చిన మాలకొండయ్య డేరంగుల	China Malakondaiah Derangula	నడిపిగురవయ్య	Nadipiguravaiah		
+712	4	JNB2282218	వెంకటమ్మ డేరంగుల	Venkatamma Derangula	మాలకొండయ్య	Malakondaiah		
+713	4	TZE1482629	చిన నాగమ్మ వల్లెపు	China Nagamma Vallepu	వెంకట రమణయ్య వల్లెపు	Venkata Ramanaiah Vallepu		
+714	4	TZE2062800	తిరుపతయ్య డేరంగుల	Tirupathaiah Derangula	కొండయ్య	Kondaiah		
+715	4	TZE2062792	కోండమ్మ డేరంగుల	Kondamma Derangula	తిరుపతయ్య	Tirupathaiah		
+716	4	TZE1348861	శ్రీను డేరంగుల	Shrinu Derangula	తిరుపతయ్య డేరంగుల	Tirupathaiah Derangula		
+717	4	TZE1048553	కళ్యాణ్ చక్రవర్తి బల్లీ	Kalyan Chakravarti Balli	ఓబులేసు బల్లీ	Obulesu Balli		
+718	4	TZE2062818	చిన వెంకటమ్మ బత్తుల	China Venkatamma Battula	చున్వెంంకటయ్య	Chunvemkataiah		
+719	4	JNB1727825	కాశయ్య తమ్మిశెట్టి	Kashaiah Tammishetti	చినసుబ్బయ్య తమ్మిశెట్టి	Chinasubbaiah Tammishetti		
+720	4	TZE2062826	వెంకటసుబ్బయ్య బత్తుల	Venkatasubbaiah Battula	చినవెంకటయ్య	Chinavenkataiah		
+721	4	TZE1586387	వెంకటరమణమ్మ బత్తుల	Venkataramanamma Battula	వెంకటసుబ్బయ్య బత్తుల	Venkatasubbaiah Battula		
+722	4	JNB1727148	వెంకటేశ్వర్లు బత్తుల	Venkateswarlu Battula	వెంకటసుబ్బయ్య	Venkatasubbaiah		
+723	4	JNB0860817	సుధాకర్ బత్తుల	Sudhakar Battula	వెంకటసుబ్బయ్య	Venkatasubbaiah		
+724	4	TZE2153443	సునీత్ వల్లెపు	Sunit Vallepu	రామరాజు వల్లెపు	Ramaraju Vallepu		
+725	5	TZE0949794	సుధాకర్ బత్తుల	Sudhakar Battula	చిన్న సుబ్బయ్య బత్తుల	Chinna Subbaiah Battula		
+726	5	JNB0860916	వేంకట రత్నమ్మ బత్తుల	Venkata Ratnamma Battula	చినసుబ్బయ్య	Chinasubbaiah		
+727	5	TZE0751420	వేంకటసుజాత బత్తుల	Venkatasujata Battula	వెంకటసుబ్బయ్య	Venkatasubbaiah		
+728	5	TZE2062842	వేంకటసుబ్బయ్య బత్తుల	Venkatasubbaiah Battula	చినసుబ్బయ్య	Chinasubbaiah		
+729	5	TZE2062834	రమణమ్మ బత్తుల	Ramanamma Battula	వెంకటసుబ్బయ్య	Venkatasubbaiah		
+730	5	TZE1589357	రామరాజు వల్లెపు	Ramaraju Vallepu	చిన్నయ్య వల్లెపు	Chinnaiah Vallepu		
+731	5	TZE1589373	సునీత వల్లెపు	Sunita Vallepu	రామరాజు వల్లెపు	Ramaraju Vallepu		
+732	5	TZE1653179	అనుష బత్తుల	Anusha Battula	వెంకటేశ్వర్లు బత్తుల	Venkateswarlu Battula		
+733	5	TZE1156034	మహేశ్ డేరంగుల	Mahesh Derangula	చిన్న మాలకొండయ్య డేరంగుల	Chinna Malakondaiah Derangula		
+734	5	TZE1515865	స్వప్న డేరంగుల	Swapna Derangula	మహేశ్ డేరంగుల	Mahesh Derangula		
+735	5	TZE2062867	చిన మాలకోండయ్య డేరంగుల	China Malakondaiah Derangula	చెంచయ్య	Chenchaiah		
+736	5	TZE2062859	బాలనాగమ్మ డేరంగుల	Balanagamma Derangula	చినమాలకొండయ్య	Chinamalakondaiah		
+737	5	TZE2062875	పేదా మాలకోండయ్య డేరంగుల	Peda Malakondaiah Derangula	చెంచయ్య	Chenchaiah		
+738	5	TZE1048116	మహాలక్ష్మి యాదాల	Mahalakshmi Yadala	చెన్నయ్య యాదాల	Chennaiah Yadala		
+739	5	TZE1276238	చెన్నయ్య యాదాల	Chennaiah Yadala	చెన్నయ్య	Chennaiah		
+740	5	TZE0627729	శ్రీనివాసులు వేముల	Srinivasulu Vemula	వెంకటేసు	Venkatesu		
+741	5	TZE0627653	ఏడుకోండలు వేముల	Edukondalu Vemula	వెంకటేసు	Venkatesu		
+742	5	TZE0214569	నాగమ్మ డేరంగుల	Nagamma Derangula	పెద మాలకొండయ్య	Peda Malakondaiah		
+743	5	JNB2282259	వేంకటరత్నమమా వేముల	Venkataratnamama Vemula	శ్రీనివాసులు వేముల	Srinivasulu Vemula		
+744	5	JNB1727155	వెంకాటరమణయ్య వేముల	Venkataramanaiah Vemula	వీంకటేశ్వర్లు వేముల	Vinkateswarlu Vemula		
+745	5	JNB1731306	వెంకాటరమణమ్మ వేముల	Venkataramanamma Vemula	ఏడుకొండలు	Edukondalu		
+746	5	JNB2282267	సుబ్బరత్నమ్మ వేముల	Subbaratnamma Vemula	వెంకాటరమణయ్య	Venkataramanaiah		
+747	5	TZE1575448	శారద బత్తుల	Sharada Battula	వెంకటేశ్వర్లు బత్తుల	Venkateswarlu Battula		
+748	5	TZE2062909	వేన్కటాస్వామీ బత్తుల	Venkataswamy Battula	సుబ్బారాయుడు	Subbarayudu		
+749	5	TZE2062883	పెద అంకమ్మ బత్తుల	Peda Ankamma Battula	వెంకటస్వామి బత్తుల	Venkataswami Battula		
+750	5	TZE2062891	మహా లక్ష్మయ్య బత్తుల	Maha Lakshmaiah Battula	వెంకటస్వామి	Venkataswamy		
+751	5	TZE0394817	వర లక్ష్మయ్య బత్తుల	Vara Lakshmaiah Battula	వెంకటస్వామి బత్తుల	Venkataswami Battula		
+752	5	TZE0216127	వెంకట లక్ష్మమ్మ బత్తుల	Venkata Lakshmamma Battula	వర లక్ష్మయ్య బత్తుల	Vara Lakshmaiah Battula		
+753	5	TZE0627596	రత్నమ్మ బత్తుల	Rathnamma Battula	చిన సుబ్బలక్ష్మయ్య	China Subbalakshmaiah		
+754	5	TZE1650530	పవన్ వేముల	Pavan Vemula	శ్రీనివాసులు వేముల	Srinivasulu Vemula		
+755	5	TZE2062925	వరమమా బత్తుల	Varamama Battula	వెంకాటరామయ్య	Venkataramaiah		
+756	5	TZE2062933	వెంకటసుబ్బయ్య బత్తుల	Venkatasubbaiah Battula	వెంకాటరామయ్య	Venkataramaiah		
+757	5	TZE2062917	విజయలక్ష్మమ్మ బత్తుల	Vijayalakshmamma Battula	వెంకటసుబ్బయ్య	Venkatasubbaiah		
+758	5	TZE0196378	శివ పార్వతి బత్తుల	Shiva Parvathi Battula	వెంకటేశ్వర్లు బత్తుల	Venkateswarlu Battula		
+759	5	TZE2343804	సురెంద్ర గోగుల	Surendra Gogula	వైష్ణవి గోగుల	Vaishnavi Gogula		
+760	5	TZE2062941	కాంతమ్మ బత్తుల	Kantamma Battula	నాగయ్య	Nagaiah		
+761	5	TZE0193664	రమణమ్మ బత్తుల	Ramanamma Battula	నాగలక్ష్మయ్య బత్తుల	Nagalakshmaiah Battula		
+762	5	TZE0394791	నాగయ్య బత్తుల	Nagaiah Battula	పెద సుబ్బయ్య బత్తుల	Peda Subbaiah Battula		
+763	5	JNB1727742	శ్రీనివాసులు బత్తుల	Srinivasulu Battula	నాగయ్య	Nagaiah		
+764	5	TZE0339523	ఆదిలక్ష్మమ్మ బత్తుల	Adilakshmamma Battula	నాగేశ్వరవు	Nageswaravu		
+765	5	TZE1381060	తెల్లగోర్ల పెద వెంగయ్య	Tellagorla Peda Vengaiah	తిరుపాలు	Thirupalu		
+766	5	TZE0214429	వేంకటలక్ష్మయ్య బండారు	Venkatalakshmaiah Bandaru	వెంకటయ్య బండారు	Venkataiah Bandaru		
+767	5	JNB1732015	నాగమ్మ బండారు	Nagamma Bandaru	వెంకట్లక్ష్మయ్య బండారు	Venkatlakshmaiah Bandaru		
+768	5	TZE2062974	వెంకట నారాయణ వేముల	Venkatanarayana Vemula	నాగయ్య	Nagaiah		
+769	5	TZE2062966	సుబ్బలక్ష్మమ్మ వేముల	Subbalakshmamma Vemula	వెంకట్ నారాయాణ	Venkat Narayana		
+770	5	JNB1731322	పద్మ బత్తుల	Padma Battula	వెంకటేశ్వర్లు బత్తుల	Venkateswarlu Battula		
+771	5	TZE2062982	నారాయణమ్మ బత్తుల	Narayanamma Battula	వెంకటేసు	Venkatesu		
+772	5	TZE2277945	శ్రావణి బత్తుల	Sravani Battula	సుకుమార్ బత్తుల	Sukumar Battula		
+773	5	TZE0862599	సుకుమార్ బత్తుల	Sukumar Battula	పెద రమణయ్య బత్తుల	Peda Ramanaiah Battula		
+774	5	TZE2063006	తిరుప తమ్మ బత్తుల	Tirupa Tamma Battula	చినపుల్లయ్య బత్తుల	Chinapullaiah Battula		
+775	5	TZE2063014	పెద రమణయ్య బత్తుల	Peda Ramanaiah Battula	చినపుల్లయ్య బత్తుల	Chinapullaiah Battula		
+776	5	TZE2062990	రమణమ్మ బత్తుల	Ramanamma Battula	పెదరమణయ్య	Pedaramanaiah		
+777	5	TZE0476366	సరోజ బత్తుల	Saroja Battula	మహాలక్ష్మయ్య	Mahalakshmaiah		
+778	5	TZE0949786	శ్రీదేవి బత్తుల	Sridevi Battula	లక్ష్మయ్య బత్తుల	Lakshmaiah Battula		
+779	5	TZE0949836	మమత రావిళ్ల	Mamata Ravilla	మాలకొండయ్య రావిళ్ల	Malakondaiah Ravilla		
+780	5	JNB1727213	లక్ష్మయ్య బత్తుల	Lakshmaiah Battula	పెదపుల్లయ్య	Pedapullaiah		
+781	5	TZE2063022	వేంకటలక్ష్మమ్మ బత్తుల	Venkatalakshmamma Battula	లక్ష్మయ్య	Lakshmaiah		
+782	5	TZE0194191	రమణమ్మ బత్తుల	Ramanamma Battula	రాంబాబు బత్తుల	Rambabu Battula		
+783	5	TZE0194373	శాంతి బత్తుల	Santhi Battula	వెంకటేశ్వర్లు బత్తుల	Venkateswarlu Battula		
+784	5	TZE2063030	వేంకటరమణయ్య బత్తుల	Venkataramanaiah Battula	లక్ష్మయ్య	Lakshmaiah		
+785	5	TZE0196931	విజయ కుమారి బత్తుల	Vijaya Kumari Battula	వెంకట రమణయ్య బత్తుల	Venkata Ramanaiah Battula		
+786	5	JNB1727239	రాంబాబు బత్తుల	Rambabu Battula	లక్ష్మయ్య	Lakshmaiah		
+787	5	JNB1727221	వెంకటేశ్వర్లు బత్తుల	Venkateswarlu Battula	లక్ష్మయ్య	Lakshmaiah		
+788	5	TZE2063048	కోండమ్మ బండారు	Kondamma Bandaru	వెంకటేశ్వర్లు బండారు	Venkateswarlu Bandaru		
+789	5	TZE2063055	వెంకటేశ్వర్లు బండారు	Venkateswarlu Bandaru	వెంకటస్వామి బండారు	Venkataswami Bandaru		
+790	5	TZE0394700	రామలక్ష్మణ బండారు	Ramalakshmana Bandaru	వెంకటేశ్వర్లు బండారు	Venkateswarlu Bandaru		
+791	5	TZE0394783	బాలనాగమ్మ బండారు	Balanagamma Bandaru	లక్ష్మీనారాయణ బండారు	Lakshminarayana Bandaru		
+792	5	TZE0192914	నాగలక్ష్మమ్మ బండారు	Nagalakshmamma Bandaru	పెద అంకయ్య బండారు	Peda Ankaiah Bandaru		
+793	5	TZE0394767	రాజేశ్వరి బండారు	Rajeswari Bandaru	నాగరాజు బండారు	Nagaraju Bandaru		
+794	5	JNB1727247	సూర్యనారాయణ బండారు	Suryanarayana Bandaru	వెంకటేశ్వర్లు బండారు	Venkateswarlu Bandaru		
+795	5	JNB2282291	నాగరాజు బండారు	Nagaraju Bandaru	వెంకటేశ్వర్లు బండారు	Venkateswarlu Bandaru		
+796	5	TZE0394841	శ్రీలక్ష్మి బండారు	Srilakshmi Bandaru	సూర్యనారాయణ బండారు	Suryanarayana Bandaru		
+797	5	TZE0194415	పెద్ద అంకమ్మ బండారు	Pedda Ankamma Bandaru	చిన్న అంకయ్య	Chinna Ankaiah		
+798	5	TZE0214494	లక్ష్మీదేవి బండారు	Lakshmidevi Bandaru	వెంకాటరత్నంం	Venkataratnam		
+799	5	JNB1729623	వేంకటరత్నమ బండారు	Venkataratnama Bandaru	చినఅంకయ్య బండారు	Chinankaiah Bandaru		
+800	5	TZE0213991	శ్రీనివాస్ బండారు	Shrinivas Bandaru	చిన అంకయ్య బండా రూ	China Ankaiah Banda Ru		
+801	5	TZE0925602	ధనమ్మ డేరంగుల	Dhanamma Derangula	తిరుపతయ్య	Tirupathaiah		
+802	5	TZE0925594	రాజశేకర్ డేరంగుల	RajaShaikar Derangula	తిరుపతయ్య	Tirupathaiah		
+803	5	TZE0925578	వెంకటరామణమ్మ డేరంగుల	Venkataramanamma Derangula	రాజశేఖర్	RajaShaikhar		
+804	5	TZE2063071	అంకమ్మ డేరంగుల	Ankamma Derangula	తిరుపతయ్య	Tirupathaiah		
+805	5	JNB0860825	కోండలరావు డేరంగుల	Kondalarao Derangula	తిరుపాటయ్య	Tirupathaiah		
+806	5	TZE0194738	సుజాత డేరంగుల	Sujata Derangula	కొండలరావు	Kondalaravu		
+807	5	TZE2063089	వేంకటైయా డేరంగుల	Venkataiya Derangula	చినగురవయ్య	Chinaguravaiah		
+808	5	TZE1380765	అచ్చమ్మ డేరంగుల	Achchamma Derangula	వెంకటయ్య డేరంగుల	Venkataiah Derangula		
+809	5	JNB1727254	మాలకొండరాయుడు డేరంగుల	Malakondarayudu Derangula	వెంకటయ్య	Venkataiah		
+810	5	TZE0196881	లక్ష్మీదేవి డేరంగుల	Lakshmidevi Derangula	మల్యాద్రి	Malyadri		
+811	5	JNB1727833	మాల్యాద్రి డేరంగుల	Malyadri Derangula	వెంకటయ్య	Venkataiah		
+812	5	TZE1380781	లక్ష్మి డేరంగుల	Lakshmi Derangula	మాలకొండరాయుడు డేరంగుల	Malakondarayudu Derangula		
+813	5	TZE0862557	మధన్ మోహన్ రావిళ్ల	Madhan Mohan Ravilla	మలకొండయ్య రావిళ్ల	Malakondaiah Ravilla		
+814	5	TZE0393801	చినమాలకొండయ్య రావిళ్ల	Chinamalakondaiah Ravilla	నాగయ్య	Nagaiah		
+815	5	JNB0861237	సరస్వతి రావిళ్ల	Saraswati Ravilla	పెదమాలకొండయ్య	Pedamalakondaiah		
+816	5	TZE2063097	మాల్యాద్రి రావిళ్ల	Malyadri Ravilla	నాగయ్య	Nagaiah		
+817	5	JNB0860981	శారదా రావిళ్ల	Sharada Ravilla	చినమాలకొండయ్య	Chinamalakondaiah		
+818	5	JNB2282309	వేంకటరత్నమమా రావిళ్ల	Venkataratnamama Ravilla	మల్యాద్రి	Malyadri		
+819	5	TZE0215541	మహాలక్ష్మమ్మ రావిళ్ల	Mahalakshmamma Ravilla	యానాదయ్య	Yanadaiah		
+820	5	TZE0782839	సత్యజ్యోతి విఠపు	Satyajyoti Vithapu	సత్యనారాయణ విఠపు	Satyanarayana Vithapu		
+821	5	TZE2063113	సత్యనారాయణ విఠాపూ	Satyanarayana Vithapu	కోటయ్య విఠాపూ	Kotaiah Vithapu		
+822	5	TZE0192930	శ్రీదేవి విటపు	Sridevi Vitapu	సత్యనారాయణ విటపు	Satyanarayana Vitapu		
+823	5	TZE0949943	ప్రతాప్ వేమూరి	Pratap Vemuri	తిరుపలయ్య వేమూరి	Tirupalaiah Vemuri		
+824	5	TZE1395300	వెంకట రమణమ్మ వేమూరి	Venkata Ramanamma Vemuri	వెంకటేశ్వర్లు వేమూరి	Venkateswarlu Vemuri		
+825	5	TZE1378678	వెంకటేశ్వర్లు వేమూరి	Venkateswarlu Vemuri	సుబ్బమ్మ వేమూరి	Subbamma Vemuri		
+826	5	SQX1937697	సాయి ప్రియ అరుమళ్ళ	Sayi Priya Arumalla	శివాజీ అరుమళ్ళ	Shivaji Arumalla		
+827	5	TZE1410059	వర లక్ష్మణ్ అడుసుమల్లి	Vara Lakshman Adusumalli	రాజేంద్ర అడుసుమల్లి	Rajendra Adusumalli		
+828	5	TZE1249235	రాధ అడుసుమల్లి	Radha Adusumalli	తిరపతయ్య అడుసుమల్లి	Tirapataiah Adusumalli		
+829	5	TZE1485515	శ్రీదేవి వేముల	Sridevi Vemula	వెంకట నారాయణ వేముల	Venkata Narayana Vemula		
+830	5	TZE1509199	నవీన్ కుమార్ గుర్రం	Naveen Kumar Gurram	వెంకట స్వామి గుర్రం	Venkata swamy Gurram		
+831	5	TZE1527886	నందిని గుర్రం	Nandini Gurram	నాగయ్య గుర్రం	Nagaiah Gurram		
+832	5	TZE2377406	దిలీప్ కుమార్ కొత్తులూరి	Dilip Kumar Kothuluri	మాలకొండయ్య కొత్తులూరి	Malakondaiah Kothuluri		
+833	5	TZE1700533	మహలక్ష్మయ్య బొరిగొర్ల	Malakshmaiah Borigorla	చిన్న వెలుగు కొండయ్య బొరిగొర్ల	Chinna Velugu Kondaiah Borigorla		
+834	5	TZE0646182	కల్యాణి బత్తుల	Kalyani Battula	వెంకట లక్ష్మయ్య	Venkata Lakshmaiah		
+835	5	JNB1732221	బాలనాగమ్మ బండారు	Balanagamma Bandaru	లక్ష్మీనారాయణ బండారు	Lakshminarayana Bandaru		
+836	5	TZE0925610	నాగమలేశ్వరి అడుసుమల్లి	Nagamaleswari Adusumalli	వేంకటరవీ	Venkataravi		
+837	5	TZE0925537	వేంకటలక్ష్మీ అడుసుమల్లి	Venkatalakshmi Adusumalli	వెంకటరామయ్య	Venkataramaiah		
+838	5	TZE2063139	వెంకటేశ్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli	నారయ్య	Naraiah		
+839	5	TZE2063121	రత్నమ్మ అడుసుమల్లి	Rathnamma Adusumalli	వెంకటేశ్వర్లు	Venkateswarlu		
+840	5	JNB1727841	వెంకట రవి అడుసుమల్లి	Venkata Ravi Adusumalli	వెంకటేశ్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli		
+841	5	TZE0216572	వెంకాటరమణయ్య అడుసుమల్లి	Venkataramanaiah Adusumalli	వెంకటేశ్వర్లు అదుసూమాలీ	Venkateswarlu Adusumali		
+842	5	TZE0637272	రవీంద్ర బాబు జంపాల	Ravindra Babu Jampala	తిరిపాలు జంపాల	Tiripalu Jampala		
+843	5	TZE1703032	సౌజన్య జంపాల	Soujanya Jampala	రవీంద్ర బాబు జంపాల	Ravindra Babu Jampala		
+844	5	TZE2376168	లక్ష్మి ప్రసన్న జంపాల	Lakshmi Prasanna Jampala	రవీంద్ర బాబు జంపాల	Ravindra Babu Jampala		
+845	5	TZE2063154	వెంకట రామయ్య అడుసుమల్లి	Venkata Ramaiah Adusumalli	రామయ్య అడుసుమల్లి	Ramaiah Adusumalli		
+846	5	TZE2063147	వేంకటరత్నమ అడుసుమల్లి	Venkataratnama Adusumalli	రామయ్య	Ramaiah		
+847	5	TZE1648252	ఎసమ్మ పవులూరి	Esamma Pavuluri	చంటి పవులూరి	Chanti Pavuluri		
+848	5	JNB1727320	వెంకట నారాయణ అడుసుమల్లి	Venkatanarayana Adusumalli	చలమయ్య	Chalamaiah		
+849	5	JNB2282333	లక్ష్మీదేవి అడుసుమల్లి	Lakshmidevi Adusumalli	వెంకట్ నారాయాణ	Venkat Narayana		
+850	5	JNB2282325	వెంకట రామయ్య అడుసుమల్లి	Venkata Ramaiah Adusumalli	చలమయ్య అడుసుమల్లి	Chalamaiah Adusumalli		
+851	5	TZE2063170	వెంకట నారాయణ అడుసుమల్లి	Venkatanarayana Adusumalli	లక్ష్మయ్య	Lakshmaiah		
+852	5	TZE2063162	బసవాలక్ష్మమ్మ అడుసుమల్లి	Basavalakshmamma Adusumalli	వెంకట్ నారాయాణ	Venkat Narayana		
+853	5	TZE2063196	పిచ్చయ్య అడుసుమల్లి	Pichchaiah Adusumalli	లక్ష్మయ్య	Lakshmaiah		
+854	5	TZE2063188	సావిత్రీ అడుసుమల్లి	Savitri Adusumalli	పిచ్చయ్య	Pichchaiah		
+855	5	TZE0194274	లక్ష్మీనారాయణ అడుసుమల్లి	Lakshminarayana Adusumalli	పిచ్చయ్య అడుసుమల్లి	Pichchaiah Adusumalli		
+856	5	TZE1546670	విజయమ్మ పునాటి	Vijayamma Punati	భాస్కర్ రావు పునాటి	Bhaskar Rao Punati		
+857	5	TZE2063204	రమణమ్మ అడుసుమల్లి	Ramanamma Adusumalli	వెంకటేశ్వర్లు	Venkateswarlu		
+858	5	TZE1702893	లక్ష్మీదేవి అడుసుమల్లి	Lakshmidevi Adusumalli	వెంకట నారాయణ అడుసుమల్లి	Venkata Narayana Adusumalli		
+859	5	TZE2063212	వెంకట నారాయణ అడుసుమల్లి	Venkatanarayana Adusumalli	వెంకటేసు	Venkatesu		
+860	5	TZE0862250	వెంకట సునీత బొల్లా	Venkata Sunita Bolla	వెంకటేశ్వర్లు బొల్లా	Venkateswarlu Bolla		
+861	5	TZE2063220	రమణమ్మ బొల్లా	Ramanamma Bolla	చంద్రయ్య	Chandraiah		
+862	5	TZE2063238	వెంకటేశ్వర్లు బొల్లా	Venkateswarlu Bolla	చంద్రయ్య	Chandraiah		
+863	5	TZE1656438	నవీన్ కుమార్ అనమనేని	Naveen Kumar Anamaneni	రమేష్ అనమనేని	Ramesh Anamaneni		
+864	5	TZE2375129	షేక్ హఫీజా షేక్	Shaik Haphija Shaik	షేక్ కరీమ షేక్	Shaik Karima Shaik		
+865	5	TZE2063246	మల్లికార్జున రావిళ్ల	Mallikarjuna Ravilla	మాలకొండయ్య	Malakondaiah	0	
+866	5	JNB1727346	రాజనారాయణ రావిళ్ల	Rajanarayana Ravilla	మాలకొండయ్య	Malakondaiah		
+867	5	TZE1671288	నాగెంద్ర శ్రీపతి	Nagendra Shripati	నాగయ్య శ్రీపతి	Nagaiah Shripati		
+868	5	TZE1623776	గాయత్రి వెంగమాంబ మాదినేని	Gayatri Vengamamba Madineni	వెంగయ్య మాదినేని	Vengaiah Madineni		
+869	5	TZE0476283	గురవమ్మ మాదాల	Guravamma Madala	కొండయ్య	Kondaiah		
+870	5	TZE0949695	విజయ మాదాల	Vijaya Madala	మాధవ మాదాల	Madhava Madala		
+871	5	TZE0393835	విజయ మ్మ మాదాల	Vijaya Mma Madala	చినకొండయ్య మాదాల	Chinakondaiah Madala		
+872	5	TZE2063261	మాధవ మాదాల	Madhava Madala	మాలకొండయ్య మాదాల	Malakondaiah Madala		
+873	5	JNB2282374	లక్ష్మీదేవి మాదాల	Lakshmi Devi Madala	మాధవ మాదాల	Madhava Madala		
+874	5	TZE2063253	చినకొండయ్య మాదాల	Chinakondaiah Madala	మాలకొండయ్య మాదాల	Malakondaiah Madala		
+875	5	JNB0860700	చీన్నమ్మీ రావిళ్ల	Chinnammi Ravilla	వెంగయ్య	Vengaiah		
+876	5	TZE1700632	శ్రీలక్ష్మి రావిళ్ల	Srilakshmi Ravilla	పాపయ్య రావిళ్ల	Papaiah Ravilla		
+877	5	TZE0925404	లోకేష్ రావిళ్ల	Lokesh Ravilla	పాపయ్య	Papaiah		
+878	5	TZE0393983	పాపయ్య రావిళ్ల	Papaiah Ravilla	మాలకొండయ్య	Malakondaiah	0	
+879	5	JNB0861401	వెంకట రమణమ్మ రావిళ్ల	Venkata Ramanamma Ravilla	పాపయ్య	Papaiah		
+880	5	TZE1648245	అంకమ్మ రాగి	Ankamma Ragi	మహలక్ష్మయ్య రాగి	Mahalakshmaiah Ragi		
+881	5	TZE0925461	సావిత్రి రావిళ్ల	Savitri Ravilla	రమేశ్	Ramesh		
+882	5	TZE1249193	సంగీత రావిళ్ల	Sangita Ravilla	మురళి రావిళ్ల	Murali Ravilla		
+883	5	TZE1249110	ప్రవీణ్ కుమార్ బొల్లా	Praveen Kumar Bolla	వెంకట నారాయణ బొల్లా	Venkata Narayana Bolla		
+884	5	TZE2063279	రామనయ్యా రావిళ్ల	Ramanaiah Ravilla	చినచెంచయ్య	Chinachenchaiah		
+885	5	TZE0196048	మంగమ్మ రావిళ్ల	Mangamma Ravilla	రమణయ్య	Ramanaiah	0	
+886	5	JNB1727866	రమేష్ రావిళ్ల	Ramesh Ravilla	రామయ్య	Ramaiah		
+887	5	JNB1727353	మురళి రావిళ్ల	Murali Ravilla	రామనయ్యా	Ramanaiah		
+888	5	TZE1700582	వెంకటసుబ్బమ్మ అడుసుమల్లి	Venkatasubbamma Adusumalli	రామయ్య అడుసుమల్లి	Ramaiah Adusumalli		
+889	5	TZE2063287	మంగమ్మ అడుసుమల్లి	Mangamma Adusumalli	రమణయ్య అడుసుమల్లి	Ramanaiah Adusumalli		
+890	5	TZE1491158	షకీల	Shakila	రియాజ్ బాషా	Riyaj Basha		
+891	5	TZE0393611	లక్ష్మమ్మ అడుసుమల్లి	Lakshmamma Adusumalli	వెంకట రమణయ్య	Venkata Ramanaiah		
+892	5	JNB1727874	సతీష్ అడుసుమల్లి	Satish Adusumalli	వెంకటేశ్	Venkatesh		
+893	5	TZE0216010	సుబ్బరత్నమ్మ అడుసుమల్లి	Subbaratnamma Adusumalli	రాగవయ్య అడుసుమల్లి	Ragavaiah Adusumalli		
+894	5	JNB2282416	పుల్లమ్మ అడుసుమల్లి	Pullamma Adusumalli	రాధాకృష్ణమూర్తి	Radhakrushnamurti		
+895	5	JNB1727361	కిశోర్ అడుసుమల్లి	Kishore Adusumalli	రాధయ్య	Radhaiah		
+896	5	TZE1348879	మౌనిక అడుసుమల్లి	Mounika Adusumalli	వెంకట చంద్ర కిశోర్ అడుసుమల్లి	Venkata Chandra Kishor Adusumalli		
+897	5	TZE2063311	అనుసూయ అడుసుమల్లి	Anusuya Adusumalli	వెంకాటరామయ్య	Venkataramaiah		
+898	5	JNB0861435	చంద్రమౌళి అడుసుమల్లి	Chandramouli Adusumalli	వెంకాటరామయ్య	Venkataramaiah		
+899	5	TZE1276279	పావని అడుసుమల్లి	Pavani Adusumalli	చంద్రమౌళి	Chandramouli		
+900	5	JNB2282440	లక్ష్మీదేవి అడుసుమల్లి	Lakshmidevi Adusumalli	వెంకాటరామయ్య	Venkataramaiah		
+901	5	JNB1727379	వెంకాటరత్నంం అడుసుమల్లి	Venkataratnam Adusumalli	వెంకాటరామయ్య	Venkataramaiah		
+902	5	TZE0194845	ముసలయ్య అడుసుమల్లి	Musalaiah Adusumalli	వెంకాటరామయ్య	Venkataramaiah		
+903	5	JNB2282457	రమ దేవీ అడుసుమల్లి	Rama Devi Adusumalli	రత్నయ్య	Ratnaiah		
+904	5	TZE1527910	మహలక్ష్మయ్య గుర్రం	Mahalakshmaiah Gurram	చెంచు నాగయ్య గుర్రం	Chenchu Nagaiah Gurram		
+905	5	TZE1492198	వరుణ్ తేజ బత్తుల	Varun Teja Battula	పెద్ద రమణయ్య బత్తుల	Pedda Ramanaiah Battula		
+906	6	TZE0926105	కాంతమ్మ ముపాళ్ల	Kantamma Mupalla	తిరుపతయ్య	Tirupathaiah		
+907	6	TZE0949711	లలిత అడుసుమల్లి	Lalita Adusumalli	రాఘవయ్య అడుసుమల్లి	Raghavaiah Adusumalli		
+908	6	TZE0193193	లక్ష్మీదేవి అడుసుమల్లి	Lakshmidevi Adusumalli	రాగవయ్య అడుసుమల్లి	Ragavaiah Adusumalli		
+909	6	TZE1667708	నాగేశ్వర రావు రాపల్లి	Nageswara Rao Rapalli	వెంకటయ్య రాపల్లి	Venkataiah Rapalli		
+910	6	TZE1703065	వెంకట రామయ్య అడుసుమల్లి	Venkata Ramaiah Adusumalli	చలమయ్య అడుసుమల్లి	Chalamaiah Adusumalli		
+911	6	TZE1703438	వెంకటస్వామి అడుసుమల్లి	Venkataswami Adusumalli	లక్ష్మయ్య అడుసుమల్లి	Lakshmaiah Adusumalli		
+912	6	TZE1703420	సుభాశ్ చంద్ర బోస్ అడుసుమల్లి	Subhash Chandra Bos Adusumalli	వెంకటేశ్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli		
+913	6	TZE1703321	పద్మ గూటుపల్లె	Padma Gutupalle	రజనీకాంత్ గుంటుపల్లి	Rajanikant Guntupalli		
+914	6	TZE0646232	సురేష్ అడుసుమల్లి	Suresh Adusumalli	వెంకటేస్వర్లు	Venkateswarlu		
+915	6	TZE2063337	అంకమ్మ అడుసుమల్లి	Ankamma Adusumalli	శ్రీనివాసులు	Shrinivasulu		
+916	6	TZE2063345	వెంకటేశ్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli	చంద్రయ్య	Chandraiah		
+917	6	JNB1731587	సమ్రాజ్యామూ అడుసుమల్లి	Samrajyamu Adusumalli	వెంకటేశ్వర్లు అడ్సూమాలీ	Venkateswarlu Adsumali		
+918	6	TZE2329324	రజనీకాంత్ గుంటుపల్లి	Rajanikant Guntupalli	వెంకటేశ్వర్లు గుంటుపల్లి	Venkateswarlu Guntupalli		
+919	6	TZE1703404	రాజేశ్వరి అడుసుమల్లి	Rajeswari Adusumalli	రాజేంద్ర అడుసుమల్లి	Rajendra Adusumalli		
+920	6	JNB1731595	లక్ష్మీదేవి అడుసుమల్లి	Lakshmidevi Adusumalli	వేంకటనరసైయా	Venkatanarasaiya		
+921	6	TZE2063360	రవిచంద్ర బాబు అడుసుమల్లి	Ravichandra Babu Adusumalli	వెంకట నరసయ్య అడుసుమల్లి	Venkata Narasaiah Adusumalli		
+922	6	TZE2063352	రాజిబాబూ అడుసుమల్లి	Rajibabu Adusumalli	వెంకట నరసయ్య అడుసుమల్లి	Venkata Narasaiah Adusumalli		
+923	6	TZE0194803	లక్ష్మి ప్రసన్న అడుసుమల్లి	Lakshmi Prasanna Adusumalli	రవిచంద్ర బాబు అడుసుమల్లి	Ravichandra Babu Adusumalli		
+924	6	TZE0193201	కావ్య ధీప్తి అడుసుమల్లి	Kavya Dhipti Adusumalli	రజిబాబు అడుసుమల్లి	Rajibabu Adusumalli		
+925	6	TZE2329332	డింపుల్ అడుసుమల్లి	Dimpul Adusumalli	రాజేంద్ర అడుసుమల్లి	Rajendra Adusumalli		
+926	6	TZE1590082	అమూల్య అడుసుమల్లి	Amulya Adusumalli	రమేశ్బాబు అడుసుమల్లి	Rameshbabu Adusumalli		
+927	6	TZE2063378	రాజేంద్ర అడుసుమల్లి	Rajendra Adusumalli	వెంకట నరసయ్య	Venkata Narasaiah		
+928	6	TZE1047761	జయమానస అడుసుమల్లి	Jayamanasa Adusumalli	రాజేంద్ర అడుసుమల్లి	Rajendra Adusumalli		
+929	6	JNB0861393	రమేశ్ బాబు అడుసుమల్లి	Ramesh Babu Adusumalli	వెంకట నరసయ్య అడుసుమల్లి	Venkata Narasaiah Adusumalli		
+930	6	JNB0861369	తిరుపతమ్మ అడుసుమల్లి	Tirupathamma Adusumalli	రమేష్ బాబు	Ramesh Babu		
+931	6	TZE0476499	ఈశ్వరమ్మ అడుసుమల్లి	Iswaramma Adusumalli	రమణయ్య	Ramanaiah		
+932	6	TZE0476481	రమణయ్య అడుసుమల్లి	Ramanaiah Adusumalli	వెంకటేశ్	Venkatesh		
+933	6	TZE0197129	వెంకటేశ్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli	లక్ష్మయ్య	Lakshmaiah		
+934	6	TZE0197103	సరోజనమ్మ అడుసుమల్లి	Sarojanamma Adusumalli	వెంకటేశ్వర్లు	Venkateswarlu		
+935	6	JNB1731611	రాజ్యలక్ష్మి అడుసుమల్లి	Rajyalakshmi Adusumalli	వెంకాటరామయ్య	Venkataramaiah		
+936	6	TZE0194712	సరిత అడుసుమల్లి	Sarita Adusumalli	చంద్ర మురళి	Chandra Murali		
+937	6	TZE0476697	శ్రీలత అడుసుమల్లి	Srilatha Adusumalli	ప్రసాద్	Prasad		
+938	6	JNB0861005	మంగమ్మ రావిళ్ల	Mangamma Ravilla	పిచ్చయ్య	Pichchaiah		
+939	6	TZE0393637	ఆదిలక్ష్మమ్మ అడుసుమల్లి	Adilakshmamma Adusumalli	వెంకటేశు అడుసుమల్లి	Venkateshu Adusumalli		
+940	6	JNB1728799	చంద్రమౌళీ అడుసుమల్లి	Chandramouli Adusumalli	వెంకటేసు	Venkatesu		
+941	6	TZE0925370	లక్ష్మీదేవి రావిళ్ల	Lakshmidevi Ravilla	సుధాకర	Sudhakara		
+942	6	JNB1728807	రమేష్ రావిళ్ల	Ramesh Ravilla	పిచ్చయ్య	Pichaiah		
+943	6	TZE0394593	సుధాకార్ రావు రావిళ్ల	Sudhakar Rao Ravilla	పిచ్చయ్య	Pichchaiah		
+944	6	JNB0860833	చిరంజీవి రావిళ్ల	Chiranjivi Ravilla	పిచ్చయ్య	Pichchaiah		
+945	6	TZE0877068	వెంకట హరి కృష్ణ అడుసుమల్లి	Venkata Hari Krushna Adusumalli	తిరుపతయ్య అడుసుమల్లి	Tirupathaiah Adusumalli		
+946	6	TZE0877043	బాబు రావు అరుసుమల్లి	Babu Rao Arusumalli	వెంగయ్య అరుసుమల్లి	Vengaiah Arusumalli		
+947	6	TZE2063394	లక్ష్మీదేవి అడుసుమల్లి	Lakshmidevi Adusumalli	లక్ష్మయ్య	Lakshmaiah		
+948	6	TZE1599026	నిహారిక అడుసుమల్లి	Niharika Adusumalli	శ్రావణ్ కుమార్ అడుసుమల్లి	Shravan Kumar Adusumalli		
+949	6	TZE0195404	శ్రావణ్ కుమార్ అడుసుమల్లి	Shravan Kumar Adusumalli	చెంచయ్య అడుసుమల్లి	Chenchaiah Adusumalli		
+950	6	TZE0476606	శ్రీలక్ష్మి అడుసుమల్లి	Srilakshmi Adusumalli	రమణయ్య	Ramanaiah		
+951	6	TZE2063402	వేంగయ్య అడుసుమల్లి	Vengaiah Adusumalli	లక్ష్మయ్య	Lakshmaiah		
+952	6	JNB0861013	ఈశ్వారమ్మ అడుసుమల్లి	Iswaramma Adusumalli	వెంగయ్య	Vengaiah		
+953	6	JNB0860882	వెంకటేశ్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli	వెంగయ్య అడుసుమల్లి	Vengaiah Adusumalli		
+954	6	TZE0197244	శ్రీకళ అడుసుమల్లి	Shrikala Adusumalli	వెంగయ్య అడుసుమల్లి	Vengaiah Adusumalli		
+955	6	TZE0193219	రమణమ్మ అడుసుమల్లి	Ramanamma Adusumalli	వెంకట రమణయ్య అడుసుమల్లి	Venkata Ramanaiah Adusumalli		
+956	6	TZE0193532	మహేంద్ర అడుసుమల్లి	Mahendra Adusumalli	వెంకట రామయ్య అడుసుమల్లి	Venkata Ramaiah Adusumalli		
+957	6	TZE1492206	ఉపేంద్ర బత్తుల	Upendra Battula	పెద్ద రమణయ్య బత్తుల	Pedda Ramanaiah Battula		
+958	6	JNB0861377	వెంకట్లక్ష్మమ్మరావిళ్ల	Venkatlakshmammaravilla	లక్ష్మయ్య	Lakshmaiah		
+959	6	TZE2252716	నాగార్జున బత్తుల	Nagarjuna Battula	హనుమంత రావు బత్తుల	Hanumanta Rao Battula		
+960	6	TZE2164325	రామక్రిష్ణ రావిళ్ల	Ramakrishna Ravilla	మాల కొండయ్య రావిళ్ల	Mala Kondaiah Ravilla		
+961	6	TZE1656859	అనుష బత్తుల	Anusha Battula	హనుమంతరావు బత్తుల	Hanumantarao Battula		
+962	6	TZE1088468	మాధవ రావిళ్ల	Madhava Ravilla	మాలకొండయ్య రావిళ్ల	Malakondaiah Ravilla		
+963	6	JNB1728823	మాలకోండయ్య రావిళ్ల	Malakondaiah Ravilla	కొండయ్య	Kondaiah	0	
+964	6	TZE0213652	శ్రీనివాసులు రావిళ్ల	Srinivasulu Ravilla	రమణయ్య	Ramanaiah		
+965	6	TZE1276253	లలిత రావిళ్ల	Lalita Ravilla	శ్రీనివాసులు	Shrinivasulu		
+966	6	TZE1575406	వెంకట రత్నంం దగ్గుపాటి	Venkata Ratnam Daggupati	వెంకట రావు దగ్గుపాటి	Venkata Rao Daggupati		
+967	6	WUT0442483	లక్ష్మయ్య రాపురీ	Lakshmaiah Rapuri	రమణయ్య	Ramanaiah		
+968	6	TZE1700608	వరలక్ష్మి దానం	Varalakshmi Danam	కొటయ్య దానం	Kotaiah Danam		
+969	6	TZE1585728	ప్రియంకా సంగిశెట్టి	Priyanka Sangishetti	అనసుయ సంగిశెట్టి	Anasuya Sangishetti		
+970	6	TZE2063428	రమణమ్మ దానం	Ramanamma Danam	కోటయ్య	Kotaiah		
+971	6	JNB2282556	రామ కోటేశ్వర రావు దానం	Rama Koteswara Rao Danam	కోటయ్య	Kotaiah		
+972	6	JNB1732056	అనసూయ దానం	Anasuya Danam	కోటయ్య	Kotaiah		
+973	6	TZE0196725	లక్ష్మీదేవి దానం	Lakshmidevi Danam	రామకోటేశ్వరరావు దానం	Ramakoteswararao Danam		
+974	6	TZE1702927	చెంచు లక్ష్మయ్య రావిళ్ల	Chenchu Lakshmaiah Ravilla	చెంచయ్య రావిళ్ల	Chenchaiah Ravilla		
+975	6	TZE1700517	వినోద్ కుమార్ రావిళ్ల	Vinod Kumar Ravilla	చెంచు నాగయ్య రావిళ్ల	Chenchu Nagaiah Ravilla		
+976	6	TZE1702885	కొండయ్య రావిళ్ల	Kondaiah Ravilla	సుబ్బయ్య రావిళ్ల	Subbaiah Ravilla		
+977	6	TZE0194050	రత్తమ్మ రావిళ్ల	Rathamma Ravilla	నారాయణ రావిళ్ల	Narayana Ravilla		
+978	6	TZE1009704	మనోజ్ కుమార్ రావిళ్ల	Manoj Kumar Ravilla	చెంచు నాగయ్య రావిళ్ల	Chenchu Nagaiah Ravilla		
+979	6	TZE1009688	నవీన్ రావిళ్ల	Naveen Ravilla	చెంచు నాగయ్య రావిళ్ల	Chenchu Nagaiah Ravilla		
+980	6	TZE2063444	చేంచునాగయ్య రావిళ్ల	Chenchunagaiah Ravilla	చెంచయ్య	Chenchaiah		
+981	6	JNB1732064	చిన నాగమ్మ అడుసుమల్లి	China Nagamma Adusumalli	చినవెంకటేశ్ అడుసుమల్లి	Chinavenkatesh Adusumalli		
+982	6	TZE0195263	నాగమల్లేశ్వరీ రావిళ్ల	Nagamalleswari Ravilla	చెంచునాగయ్య	Chenchunagaiah		
+983	6	TZE1088450	విగేష్ అడుసుమల్లి	Vigesh Adusumalli	రతయ్య అడుసుమల్లి	Rataiah Adusumalli		
+984	6	JNB2282598	పెద నాగమ్మ అడుసుమల్లి	Peda Nagamma Adusumalli	పెద వెంకటేశు అడుసుమల్లి	Peda Venkateshu Adusumalli		
+985	6	TZE2063469	రత్నయ్య అడుసుమల్లి	Ratnaiah Adusumalli	పెదవెంకటేసు	Pedavenkatesu		
+986	6	JNB2282606	పద్మా అడుసుమల్లి	Padma Adusumalli	రత్నయ్య	Ratnaiah		
+987	6	JNB0861427	సత్యవతీ రావిళ్ల	Sathyavathi Ravilla	చినమాలకొండయ్య	Chinamalakondaiah		
+988	6	JNB2282614	నాగమ్మ అడుసుమల్లి	Nagamma Adusumalli	ముసలయ్య	Musalaiah		
+989	6	JNB1728872	సురేష్ అడుసుమల్లి	Suresh Adusumalli	చినవెంకటేశ్	Chinavenkatesh		
+990	6	TZE2063485	తిరుపతయ్య అడుసుమల్లి	Tirupathaiah Adusumalli	వెంకట రామయ్య అడుసుమల్లి	Venkata Ramaiah Adusumalli		
+991	6	JNB2282622	నారాయణమ్మ అడుసుమల్లి	Narayanamma Adusumalli	తిరుపతయ్య	Tirupathaiah		
+992	6	TZE0215244	వెంకట రావు అడుసుమల్లి	Venkata Rao Adusumalli	తిరుపతయ్య అడుసుమల్లి	Tirupathaiah Adusumalli		
+993	6	TZE0193268	కిశోర్ అడుసుమల్లి	Kishore Adusumalli	తిరుపతయ్య అడుసుమల్లి	Tirupathaiah Adusumalli		
+994	6	TZE1276311	శిశింద్ర అడుసుమల్లి	Shsindra Adusumalli	తిరుపతయ్య	Tirupathaiah		
+995	6	TZE0213793	అనూరాధ అడుసుమల్లి	Anuradha Adusumalli	వెంకాటరవి అడుసుమల్లి	Venkataravi Adusumalli		
+996	6	TZE2206126	వెంకట సంధ్య అడుసుమల్లి	Venkata Sandhya Adusumalli	వెంకట రవి అడుసుమల్లి	Venkata Ravi Adusumalli		
+997	6	TZE0213629	వెంకట రవి అడుసుమల్లి	Venkata Ravi Adusumalli	నాగమ్మ అడుసుమల్లి	Nagamma Adusumalli		
+998	6	TZE1088500	నవీన్ కుమార్ అడుసుమల్లి	Naveen Kumar Adusumalli	సిద్దయ్య అడుసుమల్లి	Siddaiah Adusumalli		
+999	6	JNB2282648	నాగమ్మ అడుసుమల్లి	Nagamma Adusumalli	సిద్దయ్య అడుసుమల్లి	Siddaiah Adusumalli		
+1000	6	JNB1728880	సిద్దైయా అడుసుమల్లి	Siddaiya Adusumalli	వెంకాటరామయ్య	Venkataramaiah		
+1001	6	TZE2346872	కల్పన దేవి అడుసుమల్లి	Kalpana Devi Adusumalli	వెంకటరావు అడుసుమల్లి	Venkatarao Adusumalli		
+1002	6	TZE0862656	వెంకట రామయ్య అడుసుమల్లి	Venkata Ramaiah Adusumalli	వెంకట రామయ్య అడుసుమల్లి	Venkata Ramaiah Adusumalli		
+1003	6	TZE0862664	లక్ష్మీ ప్రసన్న అడుసుపల్లి	Lakshmi Prasanna Adusupalli	వెంకటరామయ్య అడుసుపల్లి	Venkataramaiah Adusupalli		
+1004	6	TZE0826339	నారాయణమ్మ అడుసుమల్లి	Narayanamma Adusumalli	రత్నయ్య	Ratnaiah		
+1005	6	JNB2282671	పిచమ్మ అడుసుమల్లి	Pichamma Adusumalli	రత్నయ్య	Ratnaiah		
+1006	6	JNB1728138	రామయ్య అడుసుమల్లి	Ramaiah Adusumalli	రత్నయ్య	Ratnaiah		
+1007	6	TZE0862607	సుధాకర్ అడుసుమల్లి	Sudhakar Adusumalli	రత్నయ్య అడుసుమల్లి	Ratnaiah Adusumalli		
+1008	6	TZE2205284	లక్ష్మి బత్తల	Lakshmi Battala	సుబ్బరత్నమ్మ కొండయ్య	Subbaratnamma Kondaiah		
+1009	6	TZE1381086	అరవ వినోద	Arava Vinoda	తిరుపతయ్య	Tirupathaiah		
+1010	6	TZE1700525	తిరపతయ్య అరవ	Tirapataiah Arava	వెంకట సుబ్బయ్య అరవ	Venkata Subbaiah Arava		
+1011	6	TZE0476531	మానస అరవ	Manasa Arava	ప్రసాద్	Prasad		
+1012	6	TZE1521558	సుబ్బరావు నడింపల్లి	Subbarao Nadimpalli	నాగయ్య నడింపల్లి	Nagaiah Nadimpalli		
+1013	6	TZE1380625	వెంకట సురేశ్ ఆవులమంద	Venkata Suresh Avulamanda	వెంకటేస్వర్లు ఆవులమంద	Venkateswarlu Avulamanda		
+1014	6	TZE1380641	సురేష్ పొలిచర్ల	Suresh Policharla	రమణయ్య పొలిచర్ల	Ramanaiah Policharla		
+1015	6	TZE1325548	సుబ్బలక్ష్మి దిద్దివెల	Subbalakshmi Diddivela	బాల చెన్నయ్య	Bala Chennaiah		
+1016	6	TZE1325597	కేశవ దిద్దివెల	Keshava Diddivela	చెన్నయ్య	Chennaiah		
+1017	6	TZE1325555	మల్లేశ్వరి దిద్దివెల	Malleswari Diddivela	చెన్నా కృష్ణయ్య	Chenna Krushnaiah		
+1018	6	TZE1703073	వెంకట లక్ష్మి బొరిగొర్ల	Venkata Lakshmi Borigorla	చిన వెలు గొన్డైయా బొరిగొర్ల	China Velu Gondaiya Borigorla		
+1019	6	TZE0197350	చిన్న వేలు కొంఢయ్య బొరిగొర్ల	Chinna Velu Kondhaiah Borigorla	కొండయ్య బొరిగొర్ల	Kondaiah Borigorla		
+1020	6	TZE0393660	రమేష్ అడుసుమల్లి	Ramesh Adusumalli	వెంకాటరత్నంం అడుసుమల్లి	Venkataratnam Adusumalli		
+1021	6	TZE2377547	ప్రదీప్తి అడుసుమల్లి	Pradipti Adusumalli	రమేష్ అడుసుమల్లి	Ramesh Adusumalli		
+1022	6	TZE0925628	సుబ్బా రావు కామినేని	Subba Rao Kamineni	తిరుపతయ్య	Tirupathaiah		
+1023	6	TZE0925719	కృష్ణ ప్రభావతీ కామినేని	Krushna Prabhavati Kamineni	సుబ్బారాయడు	Subbarayadu		
+1024	6	TZE2454031	కామినేని రుషిక	Kamineni Rushika	సుబ్బారావు కామినేని	Subbarao Kamineni		
+1025	6	JNB1731348	సుబ్బలక్ష్మమ్మ అడుసుమల్లి	Subbalakshmamma Adusumalli	రత్నయ్య	Ratnaiah		
+1026	6	TZE2161826	జనార్థన్ అడుసుమల్లి	Janarthan Adusumalli	వెంకటనరసయ్య అడుసుమల్లి	Venkatanarasaiah Adusumalli		
+1027	6	TZE0925552	తిరుపతమ్మ మేకల	Tirupathamma Mekala	చెంచురామయ్య	Chenchuramaiah		
+1028	6	JNB0861344	లక్ష్మమ్మ మేకల	Lakshmamma Mekala	చెంచయ్య మేకల	Chenchaiah Mekala		
+1029	6	JNB1727908	చెంచురామ మేకల	Chenchurama Mekala	చెంచయ్య మేకల	Chenchaiah Mekala		
+1030	6	TZE0197012	ధనలక్ష్మి అడుసుమల్లి	Dhanalakshmi Adusumalli	చిరంజీవి అడుసుమల్లి	Chiranjivi Adusumalli		
+1031	6	TZE2063519	మహా లక్ష్మయ్య కోయి	Maha Lakshmaiah Koyi	నాగయ్య	Nagaiah		
+1032	6	JNB0861450	నాగమ్మ కోయీ	Nagamma Koyi	మహాలక్ష్మయ్య	Mahalakshmaiah		
+1033	6	TZE2063527	చినమాలకొండయ్య రావిళ్ల	Chinamalakondaiah Ravilla	లక్ష్మయ్య	Lakshmaiah		
+1034	6	TZE2063535	అంకయ్య నాదెండ్ల	Ankaiah Nadendla	పిచ్చయ్య నాదెండ్ల	Pichchaiah Nadendla		
+1035	6	JNB1731637	యతేంద్ర నాదెండ్ల	Yatendra Nadendla	అంకయ్య నాదెండ్ల	Ankaiah Nadendla		
+1036	6	TZE1341080	మౌనిక నాదెండ్ల	Mounika Nadendla	యేరేంద్ర నాదెండ్ల	Yerendra Nadendla		
+1037	6	TZE0627562	శారద నాదెండ్ల	Sharada Nadendla	వెంకట్రామయ్య	Venkatramaiah		
+1038	6	TZE2063550	నాగయ్య నాదెండ్ల	Nagaiah Nadendla	పిచ్చయ్య నాదెండ్ల	Pichchaiah Nadendla		
+1039	6	TZE2063543	వేంగమ్మ నాదెండ్ల	Vengamma Nadendla	నాగయ్య	Nagaiah		
+1040	6	JNB1727304	వేంకటరత్నమ నాదెండ్ల	Venkataratnama Nadendla	నాగయ్య నాదెండ్ల	Nagaiah Nadendla		
+1041	6	TZE2329340	కుమారి నాదెళ్ల	Kumari Nadella	వెంకట రత్నంం నాదెళ్ల	Venkata Ratnam Nadella		
+1042	6	JNB1727312	రాజేంద్ర నాదెండ్ల	Rajendra Nadendla	నాగయ్య నాదెండ్ల	Nagaiah Nadendla		
+1043	6	TZE0627638	వెంకట్రామయ్య నాదెండ్ల	Venkatramaiah Nadendla	వెంకట సుబ్బయ్య	Venkata Subbaiah		
+1044	6	TZE0585851	రమేష్ నాదెండ్ల	Ramesh Nadendla	వెంకట సుబ్బయ్య నాదెండ్ల	Venkata Subbaiah Nadendla		
+1045	6	TZE2063501	రమణయ్య నాదెండ్ల	Ramanaiah Nadendla	వెంకటసుబ్బయ్య నాదెండ్ల	Venkatasubbaiah Nadendla		
+1046	6	TZE2063451	భారతీ నాదెండ్ల	Bharati Nadendla	రమణయ్య	Ramanaiah		
+1047	6	TZE0394916	ఝాన్సీ నాదెండ్ల	Jhansi Nadendla	రమేష్ నాదెండ్ల	Ramesh Nadendla		
+1048	6	TZE1670561	చిన్నయ్య శ్రీపతి	Chinnaiah Shripati	నగేశ్ శ్రీపతి	Nagesh Shripati		
+1049	6	TZE0193300	సుబ్బమ్మ మారెళ్ల	Subbamma Marella	మాలకొండయ్య	Malakondaiah		
+1050	6	TZE0193284	రత్తమ్మ మారెళ్ల	Rathamma Marella	నరసింహం	Narasinham		
+1051	6	JNB1727411	నరసింహాచారి మారెళ్ల	Narasinhachari Marella	మాలకొండయ్య	Malakondaiah		
+1052	6	TZE0646265	గురుబ్రహ్మంం నిమ్మకూరి	Gurubrahmam Nimmakuri	నరసింహాచారి	Narasinhachari		
+1053	6	TZE0646281	భాగ్యలక్ష్మి నిమ్మకూరి	Bhagyalakshmi Nimmakuri	గురుబ్రహ్మంం	Gurubrahmam		
+1054	6	TZE2063576	శ్రీనివాసచారి కోడూరు	Shrinivasachari Koduru	సంజీవచారి కోడూరు	Sanjivachari Koduru		
+1055	6	TZE2063568	వేంకటరమన కోడూరు	Venkataramana Koduru	శ్రీనివాసాచారి కోడూరు	Shrinivasachari Koduru		
+1056	6	JNB2282721	నిర్వి కలన దేవి కోడూరు	Nirvi Kalana Devi Koduru	వెంకటరమన	Venkataramana		
+1057	6	JNB0860965	వేంగయ్య నాదెండ్ల	Vengaiah Nadendla	నాగయ్య నాదెండ్ల	Nagaiah Nadendla		
+1058	6	TZE2063584	భాగ్యమ్మ నాదెండ్ల	Bhagyamma Nadendla	పెదవెంకటస్వామి నాదెండ్ల	Pedavenkataswamy Nadendla		
+1059	6	TZE0750141	చినవెంకటస్వామి నాదెండ్ల	Chinavenkataswamy Nadendla	నాగయ్య	Nagaiah		
+1060	6	JNB1732098	శారద నాదెండ్ల	Sharada Nadendla	చినవెంకటస్వామి నాదెండ్ల	Chinavenkataswamy Nadendla		
+1061	6	JNB1728104	రమేశ నాదెండ్ల	Ramesha Nadendla	పెదవెంకటస్వామి నాదెండ్ల	Pedavenkataswamy Nadendla		
+1062	6	JNB1731678	సుబ్బమ్మ నాదెండ్ల	Subbamma Nadendla	వెంగయ్య	Vengaiah		
+1063	6	JNB1727437	వెంకటేశ్వర్లు నాదెండ్ల	Venkateswarlu Nadendla	వెంగయ్య	Vengaiah		
+1064	6	TZE2063592	రాజేంద్ర నాదెండ్ల	Rajendra Nadendla	వెంగయ్య	Vengaiah		
+1065	6	TZE0195388	ప్రసాద్ రావిళ్ల	Prasad Ravilla	నాగయ్య	Nagaiah		
+1066	6	TZE0194464	బసవలక్షమ్మ నాదెండ్ల	Basavalakshamma Nadendla	మూర్తయ్య నాదెండ్ల	Murtaiah Nadendla		
+1067	6	TZE1088310	శివ నాదెండ్ల	Shiva Nadendla	నాగేశ్వరరావు నాదెండ్ల	Nageswararao Nadendla		
+1068	6	TZE2063600	నాగస్వర రావు నాదెండ్ల	Nagaswara Rao Nadendla	సుబ్బయ్య	Subbaiah		
+1069	6	TZE0193318	రమాదేవి నాదెండ్ల	Ramadevi Nadendla	నాగేశ్వరరావు నాదెండ్ల	Nageswararao Nadendla		
+1070	6	TZE2060937	రమణమ్మ ఆర్లా	Ramanamma Arla	యోసోబు ఆర్లా	Yosobu Arla		
+1071	6	TZE2060945	లాజరు ఆర్లా	Lajaru Arla	బోడెయ్య ఆర్లా	Bodeiah Arla		
+1072	6	TZE0476051	ఆర్ల మోషే	Arla Moshe	యేసోబు	Yesobu		
+1073	6	TZE2277614	శాంసన్ ఆర్ల	Samson Arla	యేసోబు ఆర్ల	Yesobu Arla		
+1074	6	TZE1276360	బాబు ఆర్ల	Babu Arla	యేసెబు	Yesebu		
+1075	6	TZE2348480	చిన ఓబులేసు ఆర్ల	China Obulesu Arla	ముసలయ్య ఆర్ల	Musalaiah Arla		
+1076	6	TZE2347540	చిన గురవమ్మ ఆర్ల	China Guravamma Arla	చిన ఓబులేసు ఆర్ల	China Obulesu Arla		
+1077	6	TZE2060960	గురవమ్మ ఆర్ల	Guravamma Arla	పెద ఓబులేశు	Peda Obuleshu		
+1078	6	TZE0476184	వేలాంగిణి ఆర్ల	Velangini Arla	పెద ఓబులేసు	Peda Obulesu		
+1079	6	JNB1729029	మారిదాసు ఆర్ల	Maridasu Arla	పెద ఓబులెసు ఆర్లా	Peda Obulesu Arla		
+1080	6	TZE1521384	ప్రశాంతి అడుసుమల్లి	Prashanti Adusumalli	వెంకటరామయ్య అడుసుమల్లి	Venkataramaiah Adusumalli		
+1081	6	TZE2060994	సేమియేలూ ముంగర	Semiyelu Mungara	పిచ్చయ్య	Pichchaiah		
+1082	6	TZE0475905	శ్యామియేలు పీటర్ ముంగర	Shyamiyelu Pitar Mungara	యాకొబు	Yakobu		
+1083	6	TZE1647874	వేలంగాని ముంగర	Velangani Mungara	ప్రసాద్ ముంగర	Prasad Mungara		
+1084	6	TZE1645696	ప్రసాద్ ముంగర	Prasad Mungara	సమేలు ముంగర	Samelu Mungara		
+1085	6	TZE2061000	దేవమ్మా ముంగర	Devamma Mungara	సమ్యేలు	Samyelu		
+1086	6	TZE1552058	నాగ బూషణం శ్రీపతి	Naga Bushanam Shripati	నగేశ్ శ్రీపతి	Nagesh Shripati		
+1087	7	TZE1552066	అన్నమణి శ్రీపతి	Annamani Shripati	నాగబూషణం శ్రీపతి	Nagabushanam Shripati		
+1088	7	JNB0860940	మాణిక్యమ్మ చీపతి	Manikyamma Chipati	నగేశ్ చీపతి	Nagesh Chipati		
+1089	7	TZE0193334	నగేశ్ చీపతి	Nagesh Chipati	మాణిక్యమ్మ చీపతి	Manikyamma Chipati		
+1090	7	TZE1276386	రాజేశ్ శ్రీ పులి	Rajesh Shri Puli	మాణిక్యమ్మ	Manikyamma		
+1091	7	TZE0760744	దోరసానమ్మ జపాల	Dorasanamma Japala	రమేశ్	Ramesh		
+1092	7	TZE2390300	నితీష్ కుమార్ జంపాల	Nitish kumar Jampala	దొరసానమ్మ జంపాల	Dorasanamma Jampala		
+1093	7	TZE2061026	గురవమ్మ జంపాల	Guravamma Jampala	గోవిందయ్య	Govindaiah		
+1094	7	TZE2061034	రాజేంద్ర జంపాల	Rajendra Jampala	గోవిందయ్య	Govindaiah		
+1095	7	TZE2061018	రాజమ్మ జంపాల	Rajamma Jampala	రాజేంద్ర	Rajendra		
+1096	7	TZE2280154	జంపాల హాజరత్తమ్మ	Jampala Hajarathamma	మహేశ్	Mahesh		
+1097	7	TZE2277705	నిషాకుమారి జంపాల	Nishakumari Jampala	నాగరాజు జంపాల	Nagaraju Jampala		
+1098	7	TZE2277697	షాలిని జంపాల	Shalini Jampala	నాగరాజు జంపాల	Nagaraju Jampala		
+1099	7	TZE2061042	రహేలమ్మా జేంపాలా	Rahelamma Jempala	నాగయ్య జేంపాలా	Nagaiah Jempala		
+1100	7	TZE2061059	నాగరాజు జంపాల	Nagaraju Jampala	నాగయ్య	Nagaiah		
+1101	7	TZE0550434	సుమంతి జంపాల	Sumanti Jampala	నాగరాజు	Nagaraju		
+1102	7	JNB1732130	మెరీ సుజాతా జంపాల	Meri Sujata Jampala	చిరంజీవి జేంపాలా	Chiranjivi Jempala		
+1103	7	JNB1728070	మహేశ్ జంపాల	Mahesh Jampala	నాగయ్య జేంపాలా	Nagaiah Jempala		
+1104	7	TZE0475962	శిఖామణి జంపాల	Shikhamani Jampala	జంపాల రాజేంద్ర జంపాల	Jampala Rajendra Jampala		
+1105	7	JNB1732148	నాగమ్మ గంగిపోగు	Nagamma Gangipogu	యేసోబు గంగిపోగు	Yesobu Gangipogu		
+1106	7	TZE1668839	వెంగయ్య చెంచల	Vengaiah Chenchala	రాం మూర్తి చెంచల	Ram Murti Chenchala		
+1107	7	TZE0193383	రాంమూర్తి చెంచల	Rammurti Chenchala	కొండయ్య చెంచల	Kondaiah Chenchala		
+1108	7	TZE0196832	పద్మ చెంచల	Padma Chenchala	రామ్మూర్తి చెంచల	Rammurti Chenchala		
+1109	7	JNB1727973	రవి డీకాల	Ravi Dikala	ఓబులేసు డీకాల	Obulesu Dikala		
+1110	7	TZE2061109	జాన్ ముంగర	Jan Mungara	బోడెయ్య ముంగర	Bodeiah Mungara		
+1111	7	JNB2281756	ప్రేమమ్మ ముంగర	Premamma Mungara	జాన్ ముంగర	Jan Mungara		
+1112	7	TZE1556455	ముంగర ఇమాన్యూల్	Mungara Imanyul	ముంగర జాన్	Mungara Jan		
+1113	7	TZE1646397	రమేష్ నాదెండ్ల	Ramesh Nadendla	వెంకటస్వామి నాదెండ్ల	Venkataswami Nadendla		
+1114	7	TZE1703099	సౌజన్య నాదెళ్ల	Soujanya Nadella	చీనావేన్కటస్వామీ	Chinavenkataswamy		
+1115	7	TZE2061117	విశ్రంతమ్మ ముంగర	Vishramtamma Mungara	ప్రకాశం ముంగర	Prakasham Mungara		
+1116	7	TZE2061125	కాంతమ్మా పొదిలి	Kantamma Podili	పేరయ్య పొదిలి	Peraiah Podili		
+1117	7	TZE1276345	చిట్టి బాబు పొదిలి	Chitti Babu Podili	పేరయ్య	Peraiah		
+1118	7	TZE2061133	పేరమ్మ యడ్ల	Peramma Yadla	చిన వెలుగొండయ్య యడ్ల	China Velugondaiah Yadla		
+1119	7	JNB0861211	బేబి యడ్ల	Bebi Yadla	చిన వెలుగొండయ్య యడ్ల	China Velugondaiah Yadla		
+1120	7	JNB0861278	వనజకుమారి యడ్ల	Vanajakumari Yadla	చిన వెలుగొండయ్య యడ్ల	China Velugondaiah Yadla		
+1121	7	TZE0627570	దేవానందం బక్కా	Devanandam Bakka	నాగయ్య	Nagaiah		
+1122	7	TZE2061158	రమణమ్మ బక్కా	Ramanamma Bakka	దేవదానం బక్కా	Devadanam Bakka		
+1123	7	TZE0627745	దావీదు బక్కా	Davidu Bakka	దేవదానం	Devadanam		
+1124	7	TZE0627687	రమేష్ బక్కా	Ramesh Bakka	దేవదానం	Devadanam		
+1125	7	TZE1301514	సునీత కొత్తులూరి	Sunita Kothuluri	వంకటనర్సయ్య ఊరి	Vankatanarsaiah Uri		
+1126	7	TZE2061166	జాన్సన్ శేషం	Jansan Shesham	కృపయ్య శేషం	Krupaiah Shesham		
+1127	7	TZE0925917	రాజేంద్ర శేషం	Rajendra Shesham	కృపయ్య శేషం	Krupaiah Shesham		
+1128	7	TZE0925966	మారమ్మ శేషం	Maramma Shesham	రాజేంద్ర	Rajendra		
+1129	7	TZE0926055	జీవమ్మ ముంగర	Jivamma Mungara	దేవమ్మా	Devamma		
+1130	7	TZE2319192	కృపమ్మ శేషం	Krupamma Shesham	జాన్సన్ శేషం	Jansan Shesham		
+1131	7	JNB1732189	మరియమ్మ ముంగర	Mariyamma Mungara	జక్రయ్య	Jakraiah		
+1132	7	JNB1727981	జక్కరయ్య ముంగర	Jakkaraiah Mungara	పోలయ్య	Polaiah		
+1133	7	TZE1656636	ప్రతిభ గంగిపోగు	Pratibha Gangipogu	పెద్ద ఆరికైయా గంగిపోగు	Pedda Arikaiya Gangipogu		
+1134	7	JNB1729540	తిరిపలూ గంగిపోగు	Tiripalu Gangipogu	పుల్లయ్య గంగిపోగు	Pullaiah Gangipogu		
+1135	7	TZE2061174	రుతమ్మా గంగిపోగు	Rutamma Gangipogu	తిరుపాలు గంగిపోగు	Tirupalu Gangipogu		
+1136	7	JNB1729565	పెదారికియా గంగిపోగు	Pedarikiya Gangipogu	తిరిపాలు గంగిపోగు	Tiripalu Gangipogu		
+1137	7	TZE0675199	దాస్ గంగిపోగు	Das Gangipogu	తిరుపాలు	Thirupalu		
+1138	7	JNB0860874	ప్రభావతి గంగిపోగు	Prabhavati Gangipogu	పేదా అంకయ్య గంగిపోగు	Peda Ankaiah Gangipogu		
+1139	7	JNB1728047	చిన అరికయ్య గంగిపోగు	China Arikaiah Gangipogu	తిరిపాలు గంగిపోగు	Tiripalu Gangipogu		
+1140	7	TZE0627489	మాధవ గంగిపోగు	Madhava Gangipogu	తిరుపాలు	Thirupalu		
+1141	7	JNB1727999	ప్రసాద్ రావు బలభద్ర	Prasad Rao Balabhadra	చినగురవయ్య బలభద్ర	Chinaguravaiah Balabhadra		
+1142	7	JNB0861054	ప్రకాశ రావు బాల భద్ర	Prakasha Rao Bala Bhadra	చినగురవయ్య బాల భద్ర	Chinaguravaiah Bala Bhadra		
+1143	7	TZE0476259	వెలాంగిని బలభద్ర	Velangini Balabhadra	ప్రసాద్ రావు	Prasad Rao		
+1144	7	TZE2061182	దావీదు ముంగర	Davidu Mungara	చినవెంకయ్య	Chinavenkaiah		
+1145	7	TZE1517697	యోన ముంగర	Yona Mungara	ఆశీర్వాదం ముంగర	Ashirvadam Mungara		
+1146	7	TZE1498948	అఖిల్ ముంగర	Akhil Mungara	ఆశీర్వాదం ముంగర	Ashirvadam Mungara		
+1147	7	TZE1249201	సాయమ్మ ముంగర	Sayamma Mungara	చిన మాలకొండయ్య ముంగర	China Malakondaiah Mungara		
+1148	7	TZE1689900	మార్తమ్మ ముంగర	Martamma Mungara	చిన్నయ్య ముంగర	Chinnaiah Mungara		
+1149	7	TZE2061208	ఆశీర్వాదం ముంగర	Ashirvadam Mungara	చినమాలకొండయ్య	Chinamalakondaiah		
+1150	7	TZE0216341	యేసయ్య ముంగర	Yesaiah Mungara	చినమాలకొండయ్య	Chinamalakondaiah		
+1151	7	TZE0926097	ప్రేమమ్మ ముంగర	Premamma Mungara	అసిర్వదం	Asirvadam		
+1152	7	TZE0627554	వెంగమ్మ ముంగర	Vengamma Mungara	వెంకటయ్య	Venkataiah		
+1153	7	TZE0627778	వెంకటయ్య ముంగర	Venkataiah Mungara	చిన మాలకొండయ్య	China Malakondaiah		
+1154	7	TZE0862235	లక్ష్మయ్య శేషం	Lakshmaiah Shesham	జక్కరయ్య శేషం	Jakkaraiah Shesham		
+1155	7	TZE0862243	ఆశ శేషం	Asha Shesham	లక్ష్మయ్య శేషం	Lakshmaiah Shesham		
+1156	7	TZE2061232	జక్కరయ్య శేషం	Jakkaraiah Shesham	పెద్దయ్య శేషం	Peddaiah Shesham		
+1157	7	TZE2061216	దేవమ్మ శేషం	Devamma Shesham	జక్కరయ్య	Jakkaraiah		
+1158	7	TZE2061224	రాజు శేషం	Raju Shesham	జక్కరయ్య	Jakkaraiah		
+1159	7	TZE2324911	సాగర్ శేషం	Sagar Shesham	సురేష్ శేషం	Suresh Shesham		
+1160	7	TZE0476085	రాజమ్మ శేషం	Rajamma Shesham	సురేష్	Suresh		
+1161	7	JNB1728005	యేబెలు శేషం	Yebelu Shesham	జక్కరయ్య శేషం	Jakkaraiah Shesham		
+1162	7	TZE0196972	సురేష్ శేషం	Suresh Shesham	జక్కరయ్య	Jakkaraiah		
+1163	7	TZE1646520	తిరుపలు పొదిలి	Thirupalu Podili	వెంకటేష్ పొదిలి	Venkatesh Podili		
+1164	7	TZE1644871	సంగీత పొదిలి	Sangita Podili	సురేష్ పొదిలి	Suresh Podili		
+1165	7	TZE0475921	సుగుణమ్మ ముంగర	Sugunamma Mungara	చిన్నయ్య	Chinnaiah		
+1166	7	TZE0475939	దానమ్మ పొదిలి	Danamma Podili	తిరుపాలు	Thirupalu		
+1167	7	TZE0627505	విజయకుమారి పొదిలి	Vijayakumari Podili	వెంకటేసు	Venkatesu		
+1168	7	JNB1728039	వెంకటేశ్ పొదిలి	Venkatesh Podili	తిరిపాలు పొదిలి	Tiripalu Podili		
+1169	7	JNB1728013	ప్రభాకర్ పొదిలి	Prabhakar Podili	తిరిపాలు పొదిలి	Tiripalu Podili		
+1170	7	JNB1728021	సురేష్ పొదిలి	Suresh Podili	తిరిపాలు పొదిలి	Tiripalu Podili		
+1171	7	TZE0475996	బుజ్జిబాబు పొదిలి	Bujjibabu Podili	పీరయ్య	Piraiah		
+1172	7	JNB0860932	హేప్సిభా మందా	Hepsibha Manda	లజరు మందా	Lajaru Manda		
+1173	7	TZE1505346	నవీన్ ముంగర	Naveen Mungara	ఆంథోనీ ముంగర	Anthoni Mungara		
+1174	7	TZE2061240	ఆలిశమ్మా ముంగర	Alishamma Mungara	వెంగయ్య	Vengaiah		
+1175	7	JNB1729268	ఆంధోని ముంగర	Andhoni Mungara	వెంగయ్య ముంగర	Vengaiah Mungara		
+1176	7	TZE2061273	ఓబులేసూ ఆర్లా	Obulesu Arla	కాశయ్య ఆర్లా	Kashaiah Arla		
+1177	7	TZE2061265	సుశీలమ్మ ఆర్ల	Sushilamma Arla	ఓబులేసు ఆర్ల	Obulesu Arla		
+1178	7	TZE0627430	శాంసన్ ఆర్ల	Shansan Arla	ఓబులేసు	Obulesu		
+1179	7	TZE2396851	వెంకట రత్న కుమారి బత్తుల	Venkata Ratna Kumari Battula	సుబ్బ లక్ష్మయ్య్ బత్తుల	Subba Lakshmayy Battula		
+1180	7	TZE1691047	చిన్ననాగయ్య రావిళ్ల	Chinnanagaiah Ravilla	చెంచయ్య రావిళ్ల	Chenchaiah Ravilla		
+1181	7	TZE1691054	వెంకటమ్మ రావిళ్ల	Venkatamma Ravilla	చిన్న నాగయ్య రావిళ్ల	China Nagaiah Ravilla		
+1182	7	TZE2397016	మహేశ్ రావిళ్ల	Mahesh Ravilla	చిన్న నాగయ్య్ రావిళ్ల	Chinna Nagayy Ravilla		
+1183	7	TZE1691062	దుర్గ రావిళ్ల	Durga Ravilla	మహేశ్ రావిళ్ల	Mahesh Ravilla		
+1184	7	TZE2160463	రాజేశ్వరి రావిళ్ల	Rajeswari Ravilla	చెంచు రావు రావిళ్ల	Chenchu Rao Ravilla		
+1185	7	TZE0927152	రేణుక నాయుడు అడుసుమల్లి	Renuka Nayudu Adusumalli	వేంకట రామయ్య	Venkata Ramaiah		
+1186	7	TZE2378008	బతుల అజయ్ కుమరు	Battula Ajay Kumaru	బతుల నాగ లక్ష్మణ రావు నాగ లక్ష్మణ రావు	Battula Naga Lakshmana Rao Naga Lakshmana Rao		
+1187	7	JNB1729003	బలగురవయ్య వేముల	Balaguravaiah Vemula	వెంకటేష్ వేముల	Venkatesh Vemula		
+1188	7	TZE1059527	ఏడుకోందలు బత్తుల	Edukondalu Battula	వెంకట సుబ్బయ్య బత్తుల	Venkata Subbaiah Battula		
+1189	7	TZE1599166	నాగార్జున బత్తుల	Nagarjuna Battula	వెంకట సుబ్బయ్య బత్తుల	Venkata Subbaiah Battula		
+1190	7	TZE1641679	నాగరాజు బత్తుల	Nagaraju Battula	వెంకట సుబ్బయ్య బత్తుల	Venkata Subbaiah Battula		
+1191	7	TZE1703297	శ్రీ లక్ష్మి గుబ్బ	Sri Lakshmi Gubba	ఏస సీసుబ్బరాయడు గుబ్బ	Esa Sisubbarayadu Gubba		
+1192	7	TZE0549832	రాజమ్మ అనమనేని	Rajamma Anamaneni	శివరామయ్య	Sivaramaiah		
+1193	7	TZE1702950	లక్ష్మి నారాయణ గుబ్బ	Lakshmi Narayana Gubba	వెంకటేశ్వర్లు గుబ్బ	Venkateswarlu Gubba		
+1194	7	TZE1702976	సురేశ్ గుబ్బ	Suresh Gubba	వెంకటేశ్వర్లు గుబ్బ	Venkateswarlu Gubba		
+1195	7	TZE2329662	వెంకట కిశోర్ గుబ్బ	Venkata Kishor Gubba	వెంకటేశ్వర్లు గుబ్బ	Venkateswarlu Gubba		
+1196	7	TZE1702968	హరి ప్రసాద్ గుబ్బ	Hari Prasad Gubba	వెంకటేశ్వర్లు గుబ్బ	Venkateswarlu Gubba		
+1197	7	TZE0760769	జ్యోతి కొత్తులూరి	Jyothi Kothuluri	మల్లికార్జున	Mallikarjuna		
+1198	7	TZE2059707	హజరత్ యడవల్లి	Hajarat Yadavalli	నాసర్సాహెబ్ యడవల్లి	Nasarsaheb Yadavalli		
+1199	7	TZE2059699	మహ్బుబి యడవల్లి	Mahbubi Yadavalli	హజరత్ యడవల్లి	Hajarat Yadavalli		
+1200	7	TZE0923326	మొగలమ్మ వెలుతుర్ల	Mogalamma Veluturla	ఏమమసహేబ్	Emamasaheb		
+1201	7	JNB2279982	కుశీద వేలూతర్ల	Kushida Velutarla	అలీ వేలూతర్ల	Ali Velutarla		
+1202	7	TZE1382613	వేలూటుర్ల నాయబ రసూల్	Veluturla Nayaba Rasul	మొగాళమ్మ	Mogalamma		
+1203	7	JNB2280493	వెంకటేశ్వర్లు యడవల్లి	Venkateswarlu Yadavalli	వేంకట సుబ్బయ్య	Venkata Subbaiah		
+1204	7	TZE1384965	రియాజ్ యడవల్లి	Riyaj Yadavalli	హజరత్ యడవల్లి	Hajarat Yadavalli		
+1205	7	TZE2059715	ఖాజాబీ పఠాన్	Khajabi Pathan	భాషా పఠాన్	Bhasha Pathan		
+1206	7	TZE0549782	పెద నాయబ్ రసూల్ పఠాన్	Peda Nayab Rasul Pathan	భాషా పఠాన్	Bhasha Pathan		
+1207	7	JNB2280691	ముదామ్ రఫీ షేక్	Mudam Raphi Shaik	బికారీ షేక్	Bikari Shaik		
+1208	7	TZE0550012	చెంగలమ్మ నాగం	Chengalamma Nagam	పెద్దమస్తానయ్య	Peddamastanaiah		
+1209	7	TZE2059731	మౌలాలి పోలురి	Moulali Poluri	నాగూర్ మీరా పోలురి	Nagur Mira Poluri		
+1210	7	TZE2059723	మస్తాన్ బీపోలురి	Mastan Bipoluri	మౌలాలి పోలురి	Moulali Poluri		
+1211	7	JNB2280709	పెద నరసింహలు గువ్వల	Peda Narasinhalu Guvvala	నరసింహలు గువ్వల	Narasinhalu Guvvala		
+1212	7	TZE1384684	షాహిన కుటగుండ్ల	Shahina Kutagundla	మౌలాలి పోలురి	Moulali Poluri		
+1213	7	JNB1735018	నాగార్జున పునాటి	Nagarjuna Punati	రమణయ్య పునాటి	Ramanaiah Punati		
+1214	7	JNB2280717	సరోజా గువ్వల	Saroja Guvvala	పేద్ద నరసింహలు	Pedda Narasinhalu		
+1215	7	TZE1048413	పిచ్చమ్మ పునాటి	Pichchamma Punati	శ్రీనివాసులు పునాటి	Srinivasulu Punati		
+1216	7	TZE0550236	వెంకటయ్య వింజం	Venkataiah Vinjam	పెదసుబ్బారాయుడు	Pedasubbarayudu		
+1217	7	TZE2059764	ఖాజాబీ పొలిచర్ల	Khajabi Policharla	దుడూక సాహెబ్ పొలిచర్ల	Duduka Saheb Policharla		
+1218	7	TZE2329597	నాయాబ్ రసూల్ పోలిచెర్ల	Nayab Rasul Policherla	దూడ్ ఖాజ పీర్ సాహెబ్ పోలిచెర్ల	Dud Khaja Pir Saheb Policherla		
+1219	7	TZE2059772	మహబూబ భాషా పఠాన్	Mahabuba Bhasha Pathan	హుస్సేన్సాహెబ్ పఠాన్	Hussensaheb Pathan		
+1220	7	TZE2059756	నబిఅబీ పఠాన్	Nabiabi Pathan	మహబూబ్బాషా పఠాన్	Mahabubbasha Pathan		
+1221	7	TZE1509033	చిన నాయబ్ రసూల్ పొలిచర్ల	China Nayab Rasul Policharla	దుదు ఖాసాహెబ్ పొలిచర్ల	Dudu Khasaheb Policharla		
+1222	7	TZE0550392	మాల్యాద్రి ధనెంకుల	Malyadri Dhanenkula	కొండయ్య	Kondaiah		
+1223	7	TZE2059780	మీరాభీ తదుముదుపుల	Mirabhi Tadumudupula	మొహమ్ద సాహెబ్ తదుముదుపుల	Mohamda Saheb Tadumudupula		
+1224	7	TZE2059798	సయ్యద్ బాషా తదుముదుపుల	Syed Basha Tadumudupula	మొహమ్ద సాహెబ్ తదుముదుపుల	Mohamda Saheb Tadumudupula		
+1225	7	TZE0194969	మున్నీ తమ్ము దుడుపుల	Munni Tammu Dudupula	బాషా సయ్యద్ తమ్ము దుడుపుల	Basha Syed Tammu Dudupula		
+1226	7	TZE1500388	సయిద్ బాష తడమడుపులా	Sayid Basha Tadamadupula	మహమ్మద్ సాహెబ్ తడమడుపులా	Mahammad Saheb Tadamadupula		
+1227	7	TZE0760751	శ్రీకాంత్ బోలా	Srikanth Bola	శ్రీనివాసులు	Shrinivasulu		
+1228	7	TZE0550301	అన్నపూర్ణ పరిమికాశి	Annapurna Parimikashi	సత్యనారాయణ	Satyanarayana		
+1229	7	TZE2059806	చంద్రకళ బొల్లా	Chandrakala Bolla	శ్రీనివాసులు బొల్లా	Srinivasulu Bolla		
+1230	7	TZE0549857	నాయబ్ రసూల్ నాగం	Nayab Rasool Nagam	పెదమస్తానయ్య	Pedamastanaiah		
+1231	7	TZE0875989	శ్రీపతి మక్కాన	Shripati Makkana	సుబ్బారావు మక్కాన	Subbarao Makkana		
+1232	7	TZE0875963	శ్రీహరి మక్కాన	Shrihari Makkana	సుబ్బారావు మక్కాన	Subbarao Makkana		
+1233	7	TZE1048066	లక్ష్మీదేవి బొల్లా	Lakshmidevi Bolla	వెంకటేస్వర్లు బొల్లా	Venkateswarlu Bolla		
+1234	7	TZE1385012	స్రవంతి బొల్లా	Sravanti Bolla	శ్రీనివాసులు బొల్లా	Srinivasulu Bolla		
+1235	7	TZE2059830	పెద నాగూర్ వలి పఠాన్	Peda Nagur Vali Pathan	పెద్దఖాజరంతూ పఠాన్	Peddakhajarantu Pathan		
+1236	7	TZE1694033	ఫాతిమా పఠాన్	Phatima Pathan	నాగూర్ వలి పఠాన్	Nagur Vali Pathan		
+1237	7	TZE2059822	చిన్న నాగూర్ వలి పఠాన్	Chinna Nagur Vali Pathan	పెద్దఖాజరంతూ పఠాన్	Peddakhajarantu Pathan		
+1238	7	JNB1735026	మహబూబ్ బీపఠాన్	Mahabub Bipathan	చిన్ననాగూర్ వలి పఠాన్	Chinnanagur Vali Pathan		
+1239	7	TZE0550087	లక్ష్మీదేవి నాగం	Lakshmidevi Nagam	పెద నాయబ్ రసూల్	Peda Nayab Rasul		
+1240	7	TZE1384890	రుబీనా పఠాన్	Rubina Pathan	నాగూర్ వలి పఠాన్	Nagur Vali Pathan		
+1241	7	TZE2059855	ప్రసాద్ కుందురు	Prasad Kunduru	వెంకటసుబ్బయ్య కుందురు	Venkatasubbaiah Kunduru		
+1242	7	TZE2059848	రమణమ్మ కుందురు	Ramanamma Kunduru	ప్రసాద్ కుందురు	Prasad Kunduru		
+1243	7	TZE1384643	వెంకట కిరణ్ కుమార్ కుందురు	Venkata Kiran Kumar Kunduru	ప్రసాదు కుందురు	Prasadu Kunduru		
+1244	7	TZE1385145	సతీష్ కుందురు	Satish Kunduru	ప్రసాదు కుందురు	Prasadu Kunduru		
+1245	7	TZE2395168	వర లక్ష్మయ్య్ చెరుకూరి	Vara Lakshmayy Cherukuri	ప్రసాద్ చెరుకూరి	Prasad Cherukuri		
+1246	7	TZE1703263	లక్ష్మమ్మ పునాటి	Lakshmamma Punati	తిరుపాలు పునాటి	Tirupalu Punati		
+1247	7	TZE0923235	లింగమ్మ బల్లి	Lingamma Balli	నరసయ్య	Narasaiah		
+1248	7	TZE0953282	భాస్కర్ రావు పునాటి	Bhaskar Rao Punati	వెంకట రామయ్య	Venkata Ramaiah		
+1249	7	TZE1384742	అంజమ్మ పునాటి	Anjamma Punati	వెంకట్రామయ్య పునాటి	Venkatramaiah Punati		
+1250	7	TZE2059863	నాసర్ బీయడవల్లి	Nasar Biyadavalli	ఖాజవఅలి యడవల్లి	Khajavali Yadavalli		
+1251	7	TZE1155986	నాయబ రసూల్ అకుపఅలీ	Nayaba Rasul Akupali	హజరాత అకుపఅలీ	Hajarata Akupali		
+1252	7	TZE1384478	అజీమ ఆకుమల్లి	Ajima Akumalli	హజరత్ ఆకుమల్లి	Hajarat Akumalli		
+1253	7	JNB2281160	నాగూర్బీ యడవల్లి	Nagurbi Yadavalli	మస్తాన్ యడవల్లి	Mastan Yadavalli		
+1254	7	TZE0550079	వెంకట రావు దగ్గుపాటి	Venkata Rao Daggupati	రత్నయ్య	Ratnaiah		
+1255	7	TZE1382886	హబీబా యడవల్లి	Habiba Yadavalli	హజరత్ యడవల్లి	Hajarat Yadavalli		
+1256	7	TZE1382837	నారాయబ్ రసూల్ యడవల్లి	Narayab Rasul Yadavalli	మస్తాన్ యడవల్లి	Mastan Yadavalli		
+1257	7	TZE2059889	మీరావలీ యడవల్లి	Miravali Yadavalli	హుస్సేన్సాహెబ్ యడవల్లి	Hussensaheb Yadavalli		
+1258	7	TZE2059871	మస్తాన్ బీయడవల్లి	Mastan Biyadavalli	మీరావలీ యడవల్లి	Miravali Yadavalli		
+1259	7	TZE1384866	రహమాన్ యడవల్లి	Rahaman Yadavalli	నాగూర్ మీరావలి యడవల్లి	Nagur Miravali Yadavalli		
+1260	7	TZE2059939	సూర్యారావు జంపాల	Suryarao Jampala	అంకయ్య జంపాల	Ankaiah Jampala		
+1261	7	JNB2281178	శ్రీరాములు జంపాల	Sriramulu Jampala	అంకయ్య జంపాల	Ankaiah Jampala		
+1262	7	TZE2059905	సత్యవతి జంపాల	Sathyavathi Jampala	సూర్యరావ జంపాల	Suryarava Jampala		
+1263	7	TZE2059921	అంకయ్య జంపాల	Ankaiah Jampala	అంకయ్య జిమపాల	Ankaiah Jimapala		
+1264	7	TZE2059897	సుశీల జంపాల	Susila Jampala	శ్రీరాములు జంపాల	Sriramulu Jampala		
+1265	7	TZE2059913	హైమా రావు జంపాల	Haima Rao Jampala	అంకయ్య జంపాల	Ankaiah Jampala		
+1266	7	JNB2281186	లక్ష్మీదేవి జంపాల	Lakshmidevi Jampala	అంకయ్య జంపాల	Ankaiah Jampala		
+1267	7	JNB2281194	ఆదిలక్ష్మి జంపాల	Adilakshmi Jampala	హైమారావు జంపాల	Haimarao Jampala		
+1268	8	TZE0862128	నరేష్ జంపాల	Naresh Jampala	సూర్యరావు జంపాల	Suryarao Jampala		
+1269	8	TZE0862102	సందీప్ జంపాల	Sandip Jampala	శ్రీరాములు జంపాల	Sriramulu Jampala		
+1270	8	TZE1384361	సింధు జంపాల	Sindhu Jampala	హైమారావు జంపాల	Haimarao Jampala		
+1271	8	TZE2059954	అంకమ్మ నల్లపాటి	Ankamma Nallapati	వెంకట నరసయ్య నల్లపాటి	Venkata Narasaiah Nallapati	0	
+1272	8	TZE0626275	కృష్ణయ్య అనమనేని	Krishnaiah Anamaneni	నారాయణ	Narayana		
+1273	8	TZE0626259	ఆదిలక్ష్మి అనమనేని	Adilakshmi Anamaneni	కృష్ణయ్య	Krushnaiah		
+1274	8	TZE2059970	పుల్లయ్య నల్లపాటి	Pullaiah Nallapati	వెంకట నరసయ్య నల్లపాటి	Venkata Narasaiah Nallapati		
+1275	8	TZE2059947	అరుణ నల్లపాటి	Aruna Nallapati	పుల్లయ్య నల్లపాటి	Pullaiah Nallapati		
+1276	8	TZE2059962	తిరుపతయ్య నల్లపాటి	Tirupathaiah Nallapati	వెంకట నరసయ్య నల్లపాటి	Venkata Narasaiah Nallapati		
+1277	8	JNB2279990	చెన్న క్రిష్ణవేణి నల్లపాటి	Chenna Krishnaveni Nallapati	తిరుపతయ్య నల్లపాటి	Tirupathaiah Nallapati		
+1278	8	TZE0862110	రాధ కృష్ణ దుద్దుకూరి	Radha Krushna Duddukuri	శ్రీనివాసులు దుద్దుకూరి	Srinivasulu Duddukuri		
+1279	8	TZE2059988	రమణమ్మ నల్లపాటి	Ramanamma Nallapati	చెన్నారాయుడు నల్లపాటి	Chennarayudu Nallapati		
+1280	8	TZE1382860	మాధవి నల్లపాటి	Madhavi Nallapati	చెన్నారాయ్డు నల్లపాటి	Chennaraydu Nallapati		
+1281	8	TZE2060010	నరసయ్య పరిమి	Narasaiah Parimi	నాగయ్య పరిమి	Nagaiah Parimi		
+1282	8	TZE0550046	క్రిష్ణవేణి బల్లి	Krishnaveni Balli	ఓబులేసు	Obulesu		
+1283	8	JNB2280006	రత్నయ్య నల్లపాటి	Ratnaiah Nallapati	వోక్కయ్య నల్లపాటి	Vokkaiah Nallapati		
+1284	8	JNB2281244	రమణమ్మ నల్లపాటి	Ramanamma Nallapati	కృష్ణయ్య నల్లపాటి	Krishnaiah Nallapati		
+1285	8	TZE0861799	జశ్వంంత్ నల్లపాటి	Jaswamt Nallapati	కృష్ణయ్య నల్లపాటి	Krishnaiah Nallapati		
+1286	8	TZE0549634	లక్ష్మమ్మ కొత్తులూరి	Lakshmamma Kothuluri	పెదమాలకోండయ్య	Pedamalakondaiah		
+1287	8	JNB2280014	తిమ్మయ్య నల్లపాటి	Timmaiah Nallapati	బక్కయ్య నల్లపాటి	Bakkaiah Nallapati		
+1288	8	TZE2060028	చెన్నయ్య నల్లపాటి	Chennaiah Nallapati	తిమ్మయ్య నల్లపాటి	Timmaiah Nallapati		
+1289	8	JNB2280923	పద్మావతీ జంపాల	Padmavati Jampala	మాల్యాద్రి జంపాల	Malyadri Jampala		
+1290	8	TZE0861815	పద్మావతి బత్తల	Padmavathi Battala	మలకొండయ్య బత్తల	Malakondaiah Battala		
+1291	8	TZE0550285	చిననరసింహులు గువ్వల	ChinaNarasimhulu Guvvala	నడిపినరసింహులు	NadipiNarasimhulu		
+1292	8	TZE2329605	మాలకొండయ్య బత్తుల	Malakondaiah Battula	నాగయ్య బత్తుల	Nagaiah Battula		
+1293	8	TZE2060036	నారాయణమ్మ జంపాల	Narayanamma Jampala	వెంకట స్వామి జంపాల	Venkata swamy Jampala		
+1294	8	TZE0861831	సుబ్బయ్య జంపాల	Subbaiah Jampala	నాగయ్య జంపాల	Nagaiah Jampala		
+1295	8	TZE2060044	వెంకట స్వామి జంపాల	Venkata swamy Jampala	వెంకటసుబ్బయ్య జంపాల	Venkatasubbaiah Jampala		
+1296	8	TZE0952896	రమణయ్య అనమనేని	Ramanaiah Anamaneni	చిన వెంకట నరసయ్య	China Venkata Narasaiah		
+1297	8	TZE0952854	లక్ష్మి నారాయణ జంపాల	Lakshmi Narayana Jampala	అంకయ్య	Ankaiah		
+1298	8	TZE0861849	వెంకటేశ్వర్లు దగ్గుపాటి	Venkateswarlu Daggupati	వెంకటరామయ్య దగ్గుపాటి	Venkataramaiah Daggupati		
+1299	8	TZE2329613	నాగవేణి అనమనేని	Nagaveni Anamaneni	రమణయ్య్ అనమనేని	Ramanayy Anamaneni		
+1300	8	JNB2280022	నాగూర్ బాబు జంపాల	Nagur Babu Jampala	నాగేశ్వరరావు జంపాల	Nageswararao Jampala		
+1301	8	TZE0550038	నసీమా సయ్యద్	Nasima Syed	కమల్ సాహెబ్	Kamal Saheb		
+1302	8	TZE1703339	శిరీష జంపాల	Sirisha Jampala	వెంకటస్వామి జంపాల	Venkataswami Jampala		
+1303	8	TZE0953043	సరిత జంపాల	Sarita Jampala	వెంకట స్వామి	Venkata swamy		
+1304	8	JNB2280931	సత్యంం అనమనేని	Satyam Anamaneni	వేంకటస్వామీ అనమనేని	Venkataswamy Anamaneni		
+1305	8	JNB2280949	సుజాతా జంపాల	Sujata Jampala	రవీ జంపాల	Ravi Jampala		
+1306	8	TZE1384395	భార్గవి జంపాల	Bhargavi Jampala	వెంకటస్వామి జంపాల	Venkataswami Jampala		
+1307	8	TZE2060069	నాగయ్య జంపాల	Nagaiah Jampala	సుబ్బయ్య జంపాల	Subbaiah Jampala		
+1308	8	TZE2060051	తిరుపాలమ్మ జంపాల	Tirupalamma Jampala	నాగయ్య జంపాల	Nagaiah Jampala		
+1309	8	TZE0549758	ఓబులేసు బల్లీ	Obulesu Balli	ఓబయ్య	Obaiah		
+1310	8	TZE0952904	రాజమ్మ కొల్లూరి	Rajamma Kolluri	నరసింహ రావు	Narasinha Rao		
+1311	8	TZE0675025	శ్రీనివాసులు జంపాల	Srinivasulu Jampala	నాగయ్య జంపాల	Nagaiah Jampala		
+1312	8	JNB1735067	రవి జంపాల	Ravi Jampala	నాగయ్య జంపాల	Nagaiah Jampala		
+1313	8	TZE0923417	సీరిషా జంపాల	Sirisha Jampala	సుబ్బయ్య	Subbaiah		
+1314	8	TZE0861872	హాబీమునిసా కూటగ్గుల	Habimunisa Kutaggula	షరీఫ్ కూటగ్గుల	Shariph Kutaggula		
+1315	8	TZE2060077	పద్మావతి కొండ	Padmavathi Konda	శ్రీనివాసులు కొండ	Srinivasulu Konda		
+1316	8	TZE0862185	నారాయణ అనమనేని	Narayana Anamaneni	నాగయ్య అనమనేని	Nagaiah Anamaneni		
+1317	8	TZE1155937	రతమ్మ అనమనేని	Ratamma Anamaneni	నారాయణ అనమనేని	Narayana Anamaneni		
+1318	8	JNB2280360	రవి కుమార్ అనమనేని	Ravi Kumar Anamaneni	కృష్ణయ్య అనమనేని	Krishnaiah Anamaneni		
+1319	8	TZE2060085	లక్ష్మమ్మ జంపాల	Lakshmamma Jampala	ముసలయ్య జంపాల	Musalaiah Jampala	0	
+1320	8	TZE0953142	లక్ష్మమ్మ జంపాల	Lakshmamma Jampala	రమణయ్య	Ramanaiah		
+1321	8	JNB2280055	సుబ్బమ్మ దుద్దుకూరి	Subbamma Duddukuri	శ్రీనివాసులు దుద్దుకూరి	Srinivasulu Duddukuri		
+1322	8	TZE1385053	రవి కుమార్ దుద్దుకూరి	Ravi Kumar Duddukuri	శ్రీనివాసులు దుద్దుకూరి	Srinivasulu Duddukuri		
+1323	8	TZE0549949	వెంకటేశ్వర్లు అనమనేని	Venkateswarlu Anamaneni	వెంకటపతి	Venkatapati		
+1324	8	TZE1588961	రాజేశ్వరి జంపాల	Rajeswari Jampala	శ్రీనివాస్ జంపాల	Shrinivas Jampala		
+1325	8	JNB2280378	తిరుపతయ్య మోతుకూరి	Tirupathaiah Motukuri	సుబ్బారావు మోతుకూరి	Subbarao Motukuri		
+1326	8	TZE2060119	వెంకటమ్మ జంపాల	Venkatamma Jampala	మాలకొండయ్య జంపాల	Malakondaiah Jampala		
+1327	8	JNB2281277	సుబ్బారావ జంపాల	Subbarava Jampala	మాలకొండయ్య జంపాల	Malakondaiah Jampala		
+1328	8	TZE2060101	తిరుప తమ్మ జంపాల	Tirupa Tamma Jampala	సుబ్బారావు జంపాల	Subbarao Jampala		
+1329	8	JNB0860767	శ్రీనివాసులు జంపాల	Srinivasulu Jampala	మాలకొండయ్య జంపాల	Malakondaiah Jampala		
+1330	8	TZE2060127	తిరుపాలు చెరుకూరి	Tirupalu Cherukuri	వెంకాట్రామయ్య చెరుకూరి	Venkatramaiah Cherukuri	0	
+1331	8	TZE2060143	లక్ష్మమ్మ చెరుకూరి	Lakshmamma Cherukuri	రామయ్య చెరుకూరి	Ramaiah Cherukuri		
+1332	8	TZE2060150	ప్రసాద్ చెరుకూరి	Prasad Cherukuri	రామయ్య చెరుకూరి	Ramaiah Cherukuri		
+1333	8	TZE2060135	రత్నమ్మ చెరుకూరి	Rathnamma Cherukuri	ప్రసాద్ చెరుకూరి	Prasad Cherukuri		
+1334	8	TZE1702984	లక్ష్మమ్మ చెక్క	Lakshmamma Chekka	చిన్నయ్య చెక్క	Chinnaiah Chekka		
+1335	8	TZE2060184	తిమ్మారావు చెక్క	Timmarao Chekka	చిన్నయ్య చెక్క	Chinnaiah Chekka		
+1336	8	TZE2060168	భాగ్యమ్మ చెక్క	Bhagyamma Chekka	తిమర్ చెక్క	Timar Chekka		
+1337	8	JNB1735638	నాగరత్నమ్మ చక్కా	Nagaratnamma Chakka	ప్రసాద్ చెక్క	Prasad Chekka		
+1338	8	TZE0549840	వరలక్ష్మమ్మ కొత్తులూరి	Varalakshmamma Kothuluri	మహదేవ	Mahadeva		
+1339	8	TZE0194985	సుజాత చెక్క	Sujata Chekka	త్రిలోక బాబు చెక్క	Triloka Babu Chekka		
+1340	8	TZE0549576	అక్కమ్మ చెక్క	Akkamma Chekka	తిమయ్య చెక్క	Timaiah Chekka	0	
+1341	8	TZE0549956	తిమ్మలక్ష్మయ్య చెక్క	Timmalakshmaiah Chekka	తిమ్మయ్య చెక్క	Timmaiah Chekka		
+1342	8	TZE2060200	లక్ష్మీదేవి చెక్క	Lakshmidevi Chekka	తిమయ్య చెక్క	Timaiah Chekka		
+1343	8	TZE2060192	రత్నమ్మ చెక్క	Rathnamma Chekka	తిమలక్ష్మయ్య చెక్క	Timalakshmaiah Chekka		
+1344	8	TZE1513639	మురళి చెక్కా	Murali Chekka	తిమ్మయ్య చెక్కా	Timmaiah Chekka		
+1345	8	TZE1702992	స్వాతి చెక్క	Swathi Chekka	తిమ్మయ్య చెక్క	Timmaiah Chekka		
+1346	8	TZE1513621	చైతన్య చెక్కా	Chaithanya Chekka	తిమ్మా రావు చెక్కా	Timma Rao Chekka		
+1347	8	TZE1703016	లక్ష్మి చెక్క	Lakshmi Chekka	తిమ్మ లక్ష్మయ్య చెక్క	Timma Lakshmaiah Chekka		
+1348	8	TZE1702935	దివ్య చెక్కా	Divya Chekka	రాజేంద్ర చెక్కా	Rajendra Chekka		
+1349	8	TZE2329670	గణేశ్ చెక్క	Ganesh Chekka	తిమ్మలక్ష్మమ్మ చెక్క	Timmalakshmamma Chekka		
+1350	8	JNB2280766	సురేంద్ర కొండ	Surendra Konda	శ్రీనివాసులు	Shrinivasulu		
+1351	8	TZE1276246	స్రవంతి చక్కా	Sravanti Chakka	తిమయ్య	Timaiah		
+1352	8	TZE2329381	మనీష చెక్క	Manisha Chekka	మురళి చెక్క	Murali Chekka		
+1353	8	TZE1088096	శారధ గుర్రం	Sharadha Gurram	రసూల్ గుర్రం	Rasul Gurram		
+1354	8	TZE1572494	వెంగమ్మ చెక్క	Vengamma Chekka	నారయ్య చెక్క	Naraiah Chekka	0	
+1355	8	TZE2060218	రాజేంద్ర చెక్క	Rajendra Chekka	తిమయ్య చెక్క	Timaiah Chekka		
+1356	8	TZE1702943	లక్ష్మి శివాజి కొత్తులూరి	Lakshmi Shivaji Kothuluri	మాలకొండయ్య కొత్తులూరి	Malakondaiah Kothuluri		
+1357	8	TZE2060259	నరసయ్య కొత్తులూరి	Narasaiah Kothuluri	రామయ్య కొత్తులూరి	Ramaiah Kothuluri		
+1358	8	TZE2060234	నరసమ్మ కొత్తులూరి	Narasamma Kothuluri	నరసయ్య కొత్తులూరి	Narasaiah Kothuluri		
+1359	8	TZE2060242	మాలకొండయ్య కొత్తులూరి	Malakondaiah Kothuluri	నరసయ్య కొత్తులూరి	Narasaiah Kothuluri		
+1360	8	JNB2281350	మహలక్ష్మమ్మ కొత్తులూరి	Mahalakshmamma Kothuluri	మాలకొండయ్య కొత్తులూరి	Malakondaiah Kothuluri		
+1361	8	JNB2281343	మహదేవ కొత్తులూరి	Mahadeva Kothuluri	నరసయ్య కొత్తులూరి	Narasaiah Kothuluri		
+1362	8	TZE1554112	సంధ్యా రాణి చక్కా	Sandhya Rani Chakka	శ్రీ రాములు చక్కా	Shri Ramulu Chakka		
+1363	8	TZE1552934	లక్ష్మణ్ యక్కంటి	Lakshman Yakkanti	తిరుపతయ్య యక్కంటి	Tirupathaiah Yakkanti		
+1364	8	TZE1550813	రమ్య యక్కంటి	Ramya Yakkanti	తిరుపతయ్య యక్కంటి	Tirupathaiah Yakkanti		
+1365	8	TZE1513647	సతీష్ చెక్కా	Satish Chekka	రాజేంద్ర చెక్కా	Rajendra Chekka		
+1366	8	TZE0549808	కోటయ్య పూసల	Kotaiah Pusala	రామయ్య పూసల	Ramaiah Pusala		
+1367	8	JNB2281384	కోటేశ్వరరావు పూసల	Koteswararao Pusala	కోటయ్య పూసల	Kotaiah Pusala		
+1368	8	TZE1513654	రాంబాబు కొత్తులూరి	Rambabu Kothuluri	మాల్యాద్రి కొత్తులూరి	Malyadri Kothuluri		
+1369	8	TZE1513613	మోహన్ కృష్ణ కొత్తులూరి	Mohan Krushna Kothuluri	మాల్యాద్రి కొత్తులూరి	Malyadri Kothuluri		
+1370	8	TZE1551753	మదన్ మోహన్ చక్కా	Madan Mohan Chakka	తిమ్మ రావు చక్కా	Timma Rao Chakka		
+1371	8	JNB2280527	షాహీదా సయ్యద్	Shahida Syed	రహీమ	Rahima		
+1372	8	TZE0195180	తిమలక్ష్మమ్మ కొత్తులూరి	Timalakshmamma Kothuluri	చిన్నమాలకోందయ్య కొత్తులూరి	Chinnamalakondaiah Kothuluri		
+1373	8	TZE2060267	మహేశ్ కొత్తులూరి	Mahesh Kothuluri	చిన్నమాలకోందయ్య కొత్తులూరి	Chinnamalakondaiah Kothuluri		
+1374	8	JNB2281400	నారాయణమ్మ కొత్తులూరి	Narayanamma Kothuluri	మహేశ్ కొత్తులూరి	Mahesh Kothuluri		
+1375	8	JNB2280550	మీరాబీ ఆకుమల్లి	Mirabi Akumalli	హజరత్ ఆకుమల్లి	Hajarat Akumalli		
+1376	8	JNB2280790	జనార్దన నల్లపాటి	Janardana Nallapati	కృష్ణయ్య	Krushnaiah		
+1377	8	TZE0195040	మాల్యాద్రి కొత్తులూరి	Malyadri Kothuluri	పెద్దమాలకొండయ్య కొత్తులూరి	Peddamalakondaiah Kothuluri		
+1378	8	JNB2281426	వెంకట నరసయ్య కొత్తులూరి	Venkata Narasaiah Kothuluri	పెదమాలకొండయ్య కొత్తులూరి	Pedamalakondaiah Kothuluri		
+1379	8	TZE0195024	లక్ష్మీదేవి కొత్తులూరి	Lakshmidevi Kothuluri	మాల్యాద్రి కొత్తులూరి	Malyadri Kothuluri		
+1380	8	TZE1382670	కొతులూరి మహేశ్వరి	Kotuluri Maheswari	మల్యాద్రి	Malyadri		
+1381	8	JNB2281442	వెంకటసుబ్బయ్య యడవల్లి	Venkatasubbaiah Yadavalli	రామయ్య యడవల్లి	Ramaiah Yadavalli		
+1382	8	JNB2281459	అనంతలక్ష్మమ్మ యడవల్లి	Anantalakshmamma Yadavalli	వెంకటసుబ్బయ్య యడవల్లి	Venkatasubbaiah Yadavalli		
+1383	8	TZE0861906	రవి కుమార్ యడవల్లి	Ravi Kumar Yadavalli	వెంకటసుబ్బయ్య యడవల్లి	Venkatasubbaiah Yadavalli		
+1384	8	TZE0862086	ప్రవీణ్ కుమార్ యడవల్లి	Praveen Kumar Yadavalli	వెంకట సుబ్బయ్య యడవల్లి	Venkata Subbaiah Yadavalli		
+1385	8	JNB2280543	హజరత్ ఆకుమల్లి	Hajarat Akumalli	హజరత్	Hajarat		
+1386	8	JNB2280063	రత్నమ్మ దగ్గుపాటి	Rathnamma Daggupati	వెంకటేశ్వర్లు దగ్గుపాటి	Venkateswarlu Daggupati		
+1387	8	JNB2280071	తిరుపతయ్య దగ్గుపాటి	Tirupathaiah Daggupati	వెంకటేశ్వర్లు దగ్గుపాటి	Venkateswarlu Daggupati		
+1388	8	TZE0861914	సుప్రజ జంపాల	Supraja Jampala	సుబ్బారావు జంపాల	Subbarao Jampala		
+1389	8	TZE1155945	రవి కుమార్ దగ్గుపాటి	Ravi Kumar Daggupati	రతమ్మ దగ్గుపాటి	Ratamma Daggupati		
+1390	8	TZE0675033	చిన్న మలక్ష్మయ్య మోతుకూరి	Chinna Malakshmaiah Motukuri	పిచ్చయ్య	Pichchaiah		
+1391	8	JNB2280600	సుధీర్ జంపాల	Sudhir Jampala	శ్రీరాములు జంపాల	Sriramulu Jampala		
+1392	8	TZE0194787	వెంకటసుబ్బయ్య యడవల్లి	Venkatasubbaiah Yadavalli	సుబ్బయ్య యడవల్లి	Subbaiah Yadavalli	0	
+1393	8	JNB2280089	రమణయ్య దగ్గుపాటి	Ramanaiah Daggupati	వెంకాట్రామయ్య దగ్గుపాటి	Venkatramaiah Daggupati		
+1394	8	TZE0637298	నారాయణ దగ్గుపాటి	Narayana Daggupati	వెంకట రామయ్య దగ్గుపాటి	Venkata Ramaiah Daggupati		
+1395	8	TZE2060283	కొండమ్మ దగ్గుపాటి	Kondamma Daggupati	రమణయ్య దగ్గుపాటి	Ramanaiah Daggupati		
+1396	8	TZE2060275	సుశీల దగ్గుపాటి	Susila Daggupati	నారాయణ దగ్గుపాటి	Narayana Daggupati		
+1397	8	TZE0550277	చినసుబ్బమ్మ గువ్వల	Chinasubbamma Guvvala	చిన నరసింహులు	China Narasimhulu		
+1398	8	TZE1047282	వెంకట రవితేజ దగ్గుపాటి	Venkata Raviteja Daggupati	వెంకట నారాయణ దగ్గుపాటి	Venkata Narayana Daggupati		
+1399	8	TZE1382639	దగ్గుపాటి మౌనిక	Daggupati Mounika	నారాయణ	Narayana		
+1400	8	JNB2280469	రమణమ్మ ఆళురీ	Ramanamma Aluri	వేంకట సుబ్బమ్మా దగ్గుపాటి	Venkata Subbamma Daggupati		
+1401	8	JNB2280451	బసమ్మ దగ్గుపాటి	Basamma Daggupati	నరసింహలు దగ్గుపాటి	Narasinhalu Daggupati		
+1402	8	TZE0675041	అచ్చమ్మ దగ్గుపాటి	Achchamma Daggupati	వెంకాటరమణయ్య దగ్గుపాటి	Venkataramanaiah Daggupati		
+1403	8	JNB1735679	విజైలక్ష్మి మోతుకూరి	Vijailakshmi Motukuri	సుబ్బయ్య మోతుకూరి	Subbaiah Motukuri		
+1404	8	TZE0646133	మాబు ఖాన్ పఠాన్	Mabu Khan Pathan	ఇస్మాయిల్ ఖాన్	Ismayil Khan	0	
+1405	8	TZE0923458	ఖాదర బీసయ్యద్	Khadara BiSyed	నాయబ్ రసూల్	Nayab Rasul		
+1406	8	TZE0923441	ఖాజా రంతుల్ల షేక్	Khaja Rantulla Shaik	బడేసాహేబ	Badesaheba	0	
+1407	8	TZE0675066	ఫాతిమాబీ సయ్యద్	Phatimabi Syed	వలి సయ్యద్	Vali Syed		
+1408	8	TZE0626291	కరీమా షేక్	Karima Shaik	ఇమాం సాహెబ్ షేక్	Imam Saheb Shaik		
+1409	8	JNB2280097	నాయబ్ రసూల్ సయ్యద్	Nayab Rasool Syed	బుడే సాహెబ్ సయ్యద్	Bude Saheb Syed		
+1410	8	TZE1382902	వలి సయ్యద్	Vali Syed	మహబూబ్ సుభాని సయ్యద్	Mahabub Subhani Syed		
+1411	8	JNB2280592	సుల్తాన్ బీషేక్	Sultan BiShaik	మౌలాలి షేక్	Moulali Shaik		
+1412	8	TZE0549733	ఖాజాబీ సయ్యద్	Khajabi Syed	పాశ్యాసాహేబ్	Pashyasaheb	0	
+1413	8	TZE2060291	మౌలా బీసయ్యద్	Moula BiSyed	ఖాసిం సయ్యద్	Khasim Syed		
+1414	8	TZE0626267	వహీద సయ్యద్	Vahida Syed	షఫి	Shaphi		
+1415	8	TZE1143346	మౌలాలి సయ్యద్	Moulali Syed	ఖాసిం సయ్యద్	Khasim Syed		
+1416	8	JNB2281483	ఖాసిం సయ్యద్	Khasim Syed	పాచ్ఛ సాహెబ్ సయ్యద్	Pachchha Saheb Syed		
+1417	8	TZE2060309	రహీం సయ్యద్	Raheem Syed	పాచ్చ హుస్సేన్ సయ్యద్	Pachcha Hussen Syed		
+1418	8	TZE0626317	రియాజ్ కుటగుండ్ల	Riyaj Kutagundla	హాజీమొలన్	Hajimolan		
+1419	8	TZE1543180	షబ్బీర్ సయ్యద్	Shabbir Syed	షఫి సయ్యద్	Shaphi Syed		
+1420	8	TZE1143353	అసీఫ స్య్యడ్డ	Asipha Siahdda	కశెం యడ్డ	Kashem Yadda		
+1421	8	TZE2377000	సయ్యద్ మెహతాబ్	Syed Mehatab	సయ్యద్ పచ్చ హుసేన్	Syed Pachcha Husen		
+1422	8	JNB2280568	మీరమ్మ అగ్నిగుండాల	Miramma Agnigundala	పీరూ సాహేబ్ అగ్నిగుండాల	Piru Saheb Agnigundala		
+1423	8	TZE0196501	మహబూబ్ ఉన్నిషా సయ్యద్	Mahabub Unnisha Syed	మౌలాలి సయ్యద్	Moulali Syed		
+1424	8	TZE1249128	అబ్దుల్ సయ్యద్	Abdul Syed	మహబూబ్ సుబహాని	Mahabub Subahani		
+1425	8	TZE1543818	పాచాహూసేన్ సయ్యద్	Pachahusen Syed	షఫీ సయ్యద్	Shaphi Syed		
+1426	8	TZE2417251	తిరుపతయ్య్ గుర్రం	Tirupatayy Gurram	పిచ్చయ్య్ గుర్రం	Pichchayy Gurram		
+1427	8	TZE0923268	గౌసియా సయ్యద్	Gousiya Syed	బాషా	Basha		
+1428	8	TZE0862094	కరిముల్లా సయ్యద్	Karimulla Syed	బాషా సయ్యద్	Basha Syed		
+1429	8	TZE1155952	షరిఫ్ సైయద	Shariph Saiyada	మహబూబ్ బాషా సైయద	Mahabub Basha Saiyada		
+1430	8	JNB2280915	యాశిన్ షేక్	Yashin Shaik	ఖాజారాంతుల్లా షేక్	Khajarantulla Shaik		
+1431	8	TZE1483841	వెంకట లక్ష్మయ్య బత్తుల	Venkata Lakshmaiah Battula	పెద్ద సుబ్బ లక్ష్మయ్య బత్తుల	Pedda Subba Lakshmaiah Battula		
+1432	8	TZE2401321	శివ శంకర్ బత్తుల	Shiva Shankar Battula	బాల లక్ష్మయ్య్ బత్తుల	Bala Lakshmayy Battula		
+1433	8	TZE2396927	అరుణ్ కుమార్ వేముల	Arun Kumar Vemula	శీనయ్య్ వేముల	Shinayy Vemula		
+1434	8	TZE2396737	విజయ్ కిరణ్ వేముల	Vijay Kiran Vemula	ఏడుకొండలు వేముల	Edukondalu Vemula		
+1435	8	TZE2396729	సుజీత్ కుమార్ వేముల	Sujit Kumar Vemula	వెంకట రమణ వేముల	Venkata Ramana Vemula		
+1436	8	TZE2396745	వెంకట త్రిష వేముల	Venkata Trisha Vemula	వెంకట రమణ వేముల	Venkata Ramana Vemula		
+1437	8	TZE2402311	వెంకట త్రిష వేముల	Venkata Trisha Vemula	వెంకట రమణ వేముల	Venkata Ramana Vemula		
+1438	8	TZE2403889	బాల లక్ష్మయ్య్ బత్తుల	Bala Lakshmayy Battula	పిచ్చయ్య్ బత్తుల	Pichchayy Battula		
+1439	8	TZE1456532	వినోద్ రావిళ్ల	Vinod Ravilla	మల్లికార్జున రావిళ్ల	Mallikarjuna Ravilla		
+1440	8	TZE1395284	రోజా బత్తుల	Roja Battula	పెద్ద అంకయ్య బత్తుల	Pedda Ankaiah Battula		
+1441	8	TZE1575646	భాస్కర్ బత్తుల	Bhaskar Battula	మహలక్ష్మయ్య బత్తుల	Mahalakshmaiah Battula		
+1442	8	TZE2392157	చార్మిక శ్రి బత్తుల	Charmika Shri Battula	బత్తుల వెంకటేశ్వర్లు	Battula Venkateswarlu		
+1443	8	TZE2392140	విజయ్ కుమార్ డేరంగుల	Vijay Kumar Derangula	పెద మాలకొండయ్య్ డేరంగుల	Peda Malakondayy Derangula		
+1444	8	TZE2392272	బత్తుల రిషిక బత్తుల	Battula Rishika Battula	బత్తుల వెంకటేశ్వర్లు	Battula Venkateswarlu		
+1445	8	TZE2252013	మనోహర్ డేరంగుల	Manohar Derangula	కొండల రావు డేరంగుల	Kondala Rao Derangula		
+1446	8	TZE2402022	శివ శంకర్ బత్తుల	Shiva Shankar Battula	బాల లక్ష్మయ్య్ బత్తుల	Bala Lakshmayy Battula		
+1447	8	TZE1380971	బత్తుల సుధాకర్	Battula Sudhakar	సుబ్బారావు	Subbaravu		
+1448	8	TZE2392264	వెంకట దత్తు బండారు	Venkata Dattu Bandaru	వెకనట రత్నంం బండారు	Vekanata Ratnam Bandaru		
+1449	9	TZE2411601	కొండమ్మ బత్తుల	Kondamma Battula	పెద సుబ్బ లక్షయ్య్ బత్తుల	Peda Subba Lakshayy Battula		
+1450	9	JNB1727056	రమణయ్య ఇర్ల	Ramanaiah Irla	వెంకట రామయ్య ఇర్ల	Venkata Ramaiah Irla		
+1451	9	TZE2392249	శ్రీమన్నారాయణ బండారు	Shrimannarayana Bandaru	వెంకటరత్నంం బండారు	Venkataratnam Bandaru		
+1452	9	TZE2398154	ప్రియాంక వల్లెపు	Priyanka Vallepu	వెంకట రమణయ్య్ వేముల	Venkata Ramanayy Vemula		
+1453	9	TZE1381169	రాగీ రాములు	Ragi Ramulu	మాధవ రావు	Madhava Rao		
+1454	9	TZE1381201	రాగీ లక్ష్మి దేవి	Ragi Lakshmi Devi	రాములు	Ramulu		
+1455	9	TZE1381227	రాగీ వరలక్ష్మి	Ragi Varalakshmi	ప్రసాద్	Prasad		
+1456	9	TZE1591395	గ్రేస్ మేరి ఆర్ల	Gres Meri Arla	మోషె ఆర్ల	Moshe Arla		
+1457	9	TZE1609700	సుగుణమ్మ ముంగర	Sugunamma Mungara	ఏసు ముంగర	Esu Mungara		
+1458	9	TZE1589845	అమృత ముంగర	Amrutha Mungara	ఏసు ముంగర	Esu Mungara		
+1459	9	TZE1540327	ప్రవీణ్ కుమార్ యడవల్లి	Praveen Kumar Yadavalli	వెంకట సుబ్బయ్య యడవల్లి	Venkata Subbaiah Yadavalli		
+1460	9	TZE2060317	మీరాబీ త్రోవగుంట్ల	Mirabi Trovaguntla	పెద మస్తాన్ త్రోవగుంట్ల	Peda Mastan Trovaguntla		
+1461	9	TZE0861898	నాయబ్ రసూల్ త్రోవగుంట్ల	Nayab Rasool Trovaguntla	పెద మస్తాన్ త్రోవగుంట్ల	Peda Mastan Trovaguntla		
+1462	9	TZE0760710	చిన్న నాయబీరసుల్ త్రోవగుంట్ల	Chinna Nayabirasul Trovaguntla	పేద్దమస్తాన్	Peddamastan		
+1463	9	TZE0861880	హబీబా త్ర్రోవగుంట్ల	Habiba Trrovaguntla	నాయబ్ రసూల్ త్ర్రోవగుంట్ల	Nayab Rasool Trrovaguntla		
+1464	9	TZE0760728	బీబ్ జాన్ త్రోవగుంట్ల	Bib Jan Trovaguntla	చిన్న నాయబ రసూల	Chinna Nayaba Rasula		
+1465	9	TZE0782805	రిజ్వన షేక్	Rijvana Shaik	ఖాజా రహీమన్ షేక్	Khaja Rahiman Shaik		
+1466	9	JNB2280907	షకీర కూటగుండ్ల	Shakira Kutagundla	ఖాజా రహంతుల్ల కూటగుండ్ల	Khaja Rahantulla Kutagundla		
+1467	9	JNB2280881	వేంకట లక్ష్మీ పూసల	Venkata Lakshmi Pusala	కోటేశ్వరరావు పూసల	Koteswararao Pusala		
+1468	9	TZE1703347	వెంకటమ్మ జంపాల	Venkatamma Jampala	మాలకొండయ్య జంపాల	Malakondaiah Jampala		
+1469	9	JNB1735844	వెంకటనారాయాణ జంపాల	Venkatanarayana Jampala	మాలకొండయ్య జంపాల	Malakondaiah Jampala		
+1470	9	JNB1735695	సుభాషినీ జంపాల	Subhashini Jampala	వెంకటనారాయాణ జంపాల	Venkatanarayana Jampala		
+1471	9	TZE1382654	దూద్దూ కురీ గణేశ్	Duddu Kuri Ganesh	వెంకటేస్వర్లు	Venkateswarlu		
+1472	9	TZE2179497	శ్రీ లక్ష్మి దుర్గ భవనీ దూదదుకురీ	Shri Lakshmi Durga Bhavani Dudadukuri	గణేశ్ దూదదుకురీ	Ganesh Dudadukuri		
+1473	9	JNB2280394	హరి కృష్ణ జంపాల	Hari Krushna Jampala	సూర్యరావు జంపాల	Suryarao Jampala		
+1474	9	TZE0549824	రసూల్ షేక్	Rasul Bi Shaik	మహబూబ్ సాహెబ్	Mahabub Saheb		
+1475	9	TZE0923425	రసూలేబీ శేక	Rasulebi Shaika	మహబూబ్ బాషా	Mahabub Basha		
+1476	9	TZE0550269	వెంకటసుబ్బమ్మ యడవల్లి	Venkatasubbamma Yadavalli	వెంకటసుబ్బయ్య	Venkatasubbaiah		
+1477	9	TZE0675082	గౌస్బాషా షేక్	Gousbasha Shaik	మహబూబ్ సాహేబ్	Mahabub Saheb		
+1478	9	TZE0550004	షరీఫా షేక్	Sharipha Shaik	గౌస్బాషా	Gousbasha		
+1479	9	TZE0953191	నాసరబీ షేక్	Nasarabi Shaik	నాయబరసూల్	Nayabarasul		
+1480	9	TZE0877894	మహ్మద్ షేక్	Mahmad Shaik	ఖాజా రంతుల్లా షేక్	Khaja Rantulla Shaik		
+1481	9	TZE0953175	అబ్దుల్ రజాక్ షేక్	Abdul Rajak Shaik	గౌస్ బాషా షేక్	Gous Basha Shaik		
+1482	9	JNB2280824	హుసైన్బీ కూటగుండ్ల	Husainbi Kutagundla	ఖసీమ సాహేబ	Khasima Saheba		
+1483	9	JNB2280832	ఖాజామోహిద్దీన కూటగుండ్ల	Khajamohiddina Kutagundla	ఖసీమ సాహేబ	Khasima Saheba		
+1484	9	TZE1384932	ఆయేష షేక్	Ayesha Shaik	గౌస్ బాషా షేక్	Gous Basha Shaik		
+1485	9	JNB2280808	రమేశ్ బాబు చెనికల	Ramesh Babu Chenikala	రామాంజనేయులు	Ramanjaneyulu		
+1486	9	TZE0550111	ఆషాబీ త్రోవగుంట్ల	Ashabi Trovaguntla	చినమౌలాలి	Chinamoulali		
+1487	9	TZE1048256	వెంకటేస్వర్లు జంపాల	Venkateswarlu Jampala	తిరుపాలు జంపాల	Tirupalu Jampala		
+1488	9	JNB2280634	షాహీన షేక్	Shahina Shaik	ఖాజా మస్తాన్ షేక్	Khaja Mastan Shaik		
+1489	9	TZE0626325	వెంకటేస్వర్లు దగ్గుపాటి	Venkateswarlu Daggupati	చినమాలకొండయ్య	Chinamalakondaiah		
+1490	9	TZE0923284	కిరణ్ కర్లపూడి	Kiran Karlapudi	నరసింహలు	Narasinhalu		
+1491	9	TZE0550152	లక్ష్మమ్మ యడవల్లి	Lakshmamma Yadavalli	వెంకటసుబ్బమ్మ	Venkatasubbamma		
+1492	9	TZE0675090	మహ్డేవయ్య కర్లపుటి	Mahdevaiah Karlaputi	మాలకొండయ్య కర్లపుటి	Malakondaiah Karlaputi		
+1493	9	TZE2060341	నరసింహలు కర్లపూడి	Narasinhalu Karlapudi	మాలకొండయ్య కర్లపూడి	Malakondaiah Karlapudi		
+1494	9	JNB2281517	రాజేశ్వరీ కర్లపూడి	Rajeswari Karlapudi	మహా దేవయ్య కర్లపూడి	Maha Devaiah Karlapudi		
+1495	9	TZE2060333	విజయమ్మ కర్లపుటి	Vijayamma Karlaputi	నరసింహలు కర్లపుటి	Narasinhalu Karlaputi		
+1496	9	TZE1249102	భారతి కర్లపుటి	Bharathi Karlaputi	మహాదేవైయా కర్లపుటి	Mahadevaiya Karlaputi		
+1497	9	JNB1735992	సుబ్బమ్మ గువ్వ ల	Subbamma Guvva La	నరసింహులు గువ్వ ల	Narasimhulu Guvva La		
+1498	9	TZE0923185	వేంకట ప్రసాద దగ్గుపాటి	Venkata Prasada Daggupati	వేంకటేశ్వర్లు	Venkateswarlu		
+1499	9	TZE0923292	నాగ రతనమ్మ ధానేకుల	Naga Ratanamma Dhanekula	వేంగయ్య	Vengaiah		
+1500	9	JNB2281046	రాజేశ్వరీ మనుకొండు	Rajeswari Manukondu	శివ ప్రసాద మనుకొండు	Shiva Prasada Manukondu		
+1501	9	JNB2281053	సుబ్బారత్నమ్మా చెక్కా	Subbaratnamma Chekka	రాజేంద్ర చెక్కా	Rajendra Chekka		
+1502	9	JNB2281038	హజరత్ యడవల్లి	Hajarat Yadavalli	మస్తాన	Mastana		
+1503	9	TZE1500784	నవీన్ కుమార్ మనుకొండు	Naveen Kumar Manukondu	శివ ప్రసాద్ రావు మనుకొండు	Shiva Prasad Rao Manukondu		
+1504	9	TZE2160422	తరంగిణి దగ్గుపాటి	Tarangini Daggupati	శ్రీధర్ దగ్గుపాటి	Shridhar Daggupati		
+1505	9	TZE0195735	వెంకటసుబ్బయ్య దగ్గుపాటి	Venkatasubbaiah Daggupati	వెంకటాత్ నం దగ్గుపాటి	Venkatat Nam Daggupati		
+1506	9	TZE2060648	సుబ్బమ్మ దగ్గుపాటి	Subbamma Daggupati	వెంకటేశ్వర్లు దగ్గుపాటి	Venkateswarlu Daggupati		
+1507	9	TZE2060630	రామసుబ్బమ్మ దగ్గుపాటి	Ramasubbamma Daggupati	వెంకటసుబ్బయ్య దగ్గుపాటి	Venkatasubbaiah Daggupati		
+1508	9	JNB2281533	నాగమణి దగ్గుపాటి	Nagamani Daggupati	వెంకాటరావ దగ్గుపాటి	Venkatarava Daggupati		
+1509	9	TZE0861922	రవి కుమార్ దగ్గుపాటి	Ravi Kumar Daggupati	వెంకట సుబ్బయ్య దగ్గుపాటి	Venkata Subbaiah Daggupati		
+1510	9	TZE1384767	శ్రీనివాసులు దగ్గుపాటి	Srinivasulu Daggupati	వెంకట సుబ్బయ్య దగ్గుపాటి	Venkata Subbaiah Daggupati		
+1511	9	JNB2280485	శ్రీధర దగ్గుపాటి	Shridhara Daggupati	వెంకటేశ్వర్లు దగ్గుపాటి	Venkateswarlu Daggupati		
+1512	9	TZE0923201	చేన్చునాగైయా మోతుకూరి	Chenchunagaiya Motukuri	సూబ్బా రావు	Subba Rao		
+1513	9	JNB1735273	వెంకటయ్య రాపల్లి	Venkataiah Rapalli	వెంకటయ్య రాపల్లి	Venkataiah Rapalli		
+1514	9	TZE0861724	విజయమ్మా రాళ్లపల్లి	Vijayamma Rallapalli	వెంకటయ్య రాళ్లపల్లి	Venkataiah Rallapalli		
+1515	9	TZE0861732	శ్రీకాంత్ రాళ్లపల్లి	Srikanth Rallapalli	వెంకటయ్య రాళ్లపల్లి	Venkataiah Rallapalli		
+1516	9	TZE0862136	వంశీ కృష్ణ రాపల్లి	Vanshi Krushna Rapalli	వెంకటయ్య రాపల్లి	Venkataiah Rapalli		
+1517	9	TZE2060655	రామలమ్మ రాపల్లి	Ramalamma Rapalli	వెంకాట్రామయ్య రాపల్లి	Venkatramaiah Rapalli		
+1518	9	TZE0861757	జెహీరాబీ కూటాగుండ్ల	Jehirabi Kutagundla	ఖజారహంతుల్లా కూటాగుండ్ల	Khajarahantulla Kutagundla		
+1519	9	TZE1382910	చెన్న కేశవులు రాపల్లి	Chenna Keshavulu Rapalli	వెంకట రామయ్య రాపల్లి	Venkata Ramaiah Rapalli		
+1520	9	JNB2280428	ఇంతియాజ్ కూటగుండ్ల	Intiyaj Kutagundla	ఖాజామోహిద్దీన	Khajamohiddina		
+1521	9	TZE0861765	ఖజారహంతుల్లా కూటాగుండ్ల	Khajarahantulla Kutagundla	పెద పీరా షాహెబ్ కూటాగుండ్ల	Peda Pira Shaheb Kutagundla		
+1522	9	TZE0550350	షేక్ మహమ్మద్ రఫి	Shaik Mahammad Raphi	ఖజ రహాంతుల్లా	Khaja Rahantulla		
+1523	9	JNB2280899	షేక్ బీబీజన్	Shaik Bibijan	మహమ్మద్ రఫి	Mahammad Raphi		
+1524	9	TZE1382993	షేక్ జమీల	Shaik Jamila	యశీన్	Yashin		
+1525	9	TZE0549998	సుబ్బలక్ష్మమ్మ బల్లీ	Subbalakshmamma Balli	ఓబయ్య బల్లీ	Obaiah Balli		
+1526	9	JNB2281541	సురేష్ బల్లీ	Suresh Balli	ఓబులేసు బల్లీ	Obulesu Balli		
+1527	9	TZE1155929	మోహన్ యానం	Mohan Yanam	మంగమ్మ యానం	Mangamma Yanam		
+1528	9	TZE0861716	చంద్రశేఖర్ యన్నంం	Chandrasekhar Yannam	మలకొండయ్య యన్నంం	Malakondaiah Yannam		
+1529	9	JNB2281558	మాలకొండయ్య వెన్నం	Malakondaiah Vennam	వేలుగోన్డైయా వెన్నం	Velugondaiya Vennam		
+1530	9	TZE1382696	ఎన్నా ఎం ఆదిలక్ష్మి	Enna En Adilakshmi	మాలకొండయ్య	Malakondaiah		
+1531	9	TZE0875906	చిన్నీ క్రిష్టయ్య బల్లి	Chinni Krishtaiah Balli	నరసయ్య బల్లి	Narasaiah Balli		
+1532	9	TZE0875864	లక్ష్మీదేవి బల్లి	Lakshmidevi Balli	చేన్నక్రిష్టనయ్య బల్లి	Chennakrishtanaiah Balli		
+1533	9	TZE0861690	జయ లక్ష్మీ రాపల్లి	Jaya Lakshmi Rapalli	నాగేశ్వరరావు రాపల్లి	Nageswararao Rapalli		
+1534	9	TZE1249136	పెద్ద నరసింహులు గువ్వల	Pedda Narasimhulu Guvvala	నరసింహులు గువ్వల	Narasimhulu Guvvala		
+1535	9	JNB2280584	మౌలాలి షేక్	Moulali Shaik	పెద మౌలాలి	Peda Moulali		
+1536	9	JNB2280154	నరసింహులు రాపల్లి	Narasimhulu Rapalli	తిరుపాలు రాపల్లి	Tirupalu Rapalli		
+1537	9	JNB1735984	నరసింహులు గువ్వ ల	Narasimhulu Guvva La	తిరుపాలు గువ్వ ల	Thirupalu Guvva La		
+1538	9	TZE1249060	సిద్దయ్య గువ్వల	Siddaiah Guvvala	నరసింహులు గువ్వల	Narasimhulu Guvvala		
+1539	9	JNB2281061	మల్లికార్జున కోతులూరీ	Mallikarjuna Kotuluri	నరసయ్య కోతులూరీ	Narasaiah Kotuluri		
+1540	9	TZE1248989	రమణమ్మ గువ్వల	Ramanamma Guvvala	యాదుకోందలు గువ్వల	Yadukondalu Guvvala		
+1541	9	TZE1249086	అల్లూరయ్య గువ్వల	Alluraiah Guvvala	నరసింహులు గువ్వల	Narasimhulu Guvvala		
+1542	9	TZE1249078	పద్మ గువ్వల	Padma Guvvala	సిద్దయ్య గువ్వల	Siddaiah Guvvala		
+1543	9	TZE2060663	మాలకొండమ్మ రాపల్లి	Malakondamma Rapalli	పుల్లయ్య రాపల్లి	Pullaiah Rapalli		
+1544	9	TZE1543529	సుశీల స్వర్ణ	Susila Swarna	చెన్నకేశవులు స్వర్ణ	Chennakeshavulu Swarna		
+1545	9	XMH1997485	నాగలక్ష్మి వేముల	Nagalakshmi Vemula	నివాస్ వేముల	Nivas Vemula		
+1546	9	TZE2449478	పివెంకటేశ్వర్లు	Pivenkateswarlu	పునాటి తిరుమల నాయుడు	Punati Tirumala Nayudu		
+1547	9	TZE1381003	ఆర్ల విజయ కుమార్	Arla Vijaya Kumar	యేసోబు	Yesobu		
+1548	9	TZE1525856	అనుష బక్కా	Anusha Bakka	వందనం బక్కా	Vandanam Bakka		
+1549	9	TZE1525088	అనిల్ కుమార్ బక్కా	Anil Kumar Bakka	వందనం బక్కా	Vandanam Bakka		
+1550	9	TZE1504521	వందనం బక్కా	Vandanam Bakka	అనిల్ కుమార్ బక్కా	Anil Kumar Bakka		
+1551	9	TZE1505189	మార్తమ్మ బక్కా	Martamma Bakka	వందనం బక్కా	Vandanam Bakka		
+1552	9	TZE1482306	రాధ మందా	Radha Manda	లాజరు మందా	Lajaru Manda		
+1553	9	TZE1276378	పరిసుధమ్మ శగిలీ	Parisudhamma Shagili	సురేష్	Suresh		
+1554	9	TZE1048587	సుందరం గంగిపోగు	Sundaram Gangipogu	పుల్లయ్య గంగిపోగు	Pullaiah Gangipogu		
+1555	9	TZE1645944	అజిత్ ముంగర	Ajit Mungara	ప్రకాశం ముంగర	Prakasham Mungara		
+1556	9	TZE1395318	బాబు ముంగర	Babu Mungara	ప్రకాశం ముంగర	Prakasham Mungara		
+1557	9	TZE1378686	వెలంగణి ముంగర	Velangani Mungara	ప్రకాశం ముంగర	Prakasham Mungara		
+1558	9	TZE2330975	హఫీజా షేక్	Haphija Shaik	కరిమా షేక్	Karima Shaik		
+1559	9	JNB2281574	ఖాతూన్బీ షేక్	Khatunbi Shaik	ఖాజా హుస్సేన్ షేక్	Khaja Hussen Shaik		
+1560	9	JNB2281582	ఖాజా మస్తాన్ షేక్	Khaja Mastan Shaik	ఖాజాహుసేన్ షేక్	Khajahusen Shaik		
+1561	9	TZE1382738	షేక్ ముదం శాఈ నాబేగం	Shaik Mudam Shai Nabegam	ఖాజా మస్తాన్	Khaja Mastan		
+1562	9	TZE1703024	అనంత లక్ష్మమ్మ అనమనేని	Ananta Lakshmamma Anamaneni	తిరుపాలు అనమనేని	Tirupalu Anamaneni		
+1563	9	TZE1655257	వెంకటేశ్వర్లు అనమనేని	Venkateswarlu Anamaneni	వెంగయ్య అనమనేని	Vengaiah Anamaneni		
+1564	9	TZE1703305	సావిత్రి అనమనేని	Savitri Anamaneni	వెంకటేశ్వర్లు అనమనేని	Venkateswarlu Anamaneni		
+1565	9	TZE1643618	చిన్నబాబు గువ్వల	Chinnababu Guvvala	రేందొ నరసింహులు గువ్వల	Rendo Narasimhulu Guvvala		
+1566	9	TZE0861773	షబ్బీర్ సయ్యద్	Shabbir Syed	కమల్ షాహెబ్ సయ్యద్	Kamal Shaheb Syed		
+1567	9	TZE0195792	తిరుపాలు అనమనేని	Tirupalu Anamaneni	వంగయ్య అనమనేని	Vangaiah Anamaneni		
+1568	9	JNB2280204	ఖాజా హుస్సైన్ షేక్ ముదాం	Khaja Hussain Shaik Mudam	మీరా సాహెబ్ షేక్ ముదాం	Mira Saheb Shaik Mudam		
+1569	9	JNB2280220	కరీమా సయ్యద్	Karima Syed	కమల్సాహెబ్ సయ్యద్	Kamalsaheb Syed		
+1570	9	TZE0923334	వేంగయ్య ఏరిగినేని	Vengaiah Erigineni	సుబ్బయ్య	Subbaiah		
+1571	9	TZE1590157	సోనియ ఇరాగినేనీ	Soniya Iragineni	వెంగయ్య ఇరిజినేనీ	Vengaiah Irijineni		
+1572	9	TZE0195834	రమేష్ అనమనేని	Ramesh Anamaneni	వెంకటస్వామి అనమనేని	Venkataswami Anamaneni		
+1573	9	JNB1735349	ఆదిలక్ష్మమ్మ ఈరిగనేని	Adilakshmamma Iriganeni	వెంకటస్వామి అనమనేని	Venkataswami Anamaneni		
+1574	9	TZE0195156	గీత ధనేఎంకులా	Gita Dhaneenkula	మాల్యాద్రి ధనేఎంకులా	Malyadri Dhaneenkula		
+1575	9	TZE1703289	లోకేశ్ దనెంకుల	Lokesh Danenkula	నరసింహ రావు దనెంకుల	Narasinha Rao Danenkula		
+1576	9	TZE2060689	నరసింహులు ధనెంకుల	Narasimhulu Dhanenkula	కొండయ్య ధనెంకుల	Kondaiah Dhanenkula		
+1577	9	JNB1735729	లక్ష్మినారాయణమ్మ ధనెంకుల	Lakshminarayanamma Dhanenkula	నరసింహులు ధనెంకుల	Narasimhulu Dhanenkula		
+1578	9	TZE1384411	మాధురి ధనెంకుల	Madhuri Dhanenkula	నరసింహ రావు ధనెంకుల	Narasinha Rao Dhanenkula		
+1579	9	TZE1155978	నాగ శ్రావాణి నాగం	Naga Shravani Nagam	చిన్న నాయబ రసూల్ నాగం	Chinna Nayaba Rasul Nagam		
+1580	9	TZE0196352	చిన నాయబరసూల్ నాగం	China Nayabarasul Nagam	పెద మస్తాన్ నాగం	Peda Mastan Nagam		
+1581	9	TZE2449452	నాదెళ్ళ రాహుల్ చౌదరి	Nadella Rahul Choudari	నాదెళ్ళ కృష్ణయ్య	Nadella Krushnaiah		
+1582	9	TZE0195768	రత్నమ్మ జంపాల	Rathnamma Jampala	నాగయ్య జంపాల	Nagaiah Jampala		
+1583	9	TZE0195248	మాల్యాద్రి జంపాల	Malyadri Jampala	నాగయ్య జంపాల	Nagaiah Jampala		
+1584	9	JNB1735380	సుజాత జంపాల	Sujata Jampala	సుబ్బారావు జంపాల	Subbarao Jampala		
+1585	9	TZE2449460	మద్దినేని బ్రామని	Maddineni Bramani	అడుసుమల్లి పులేంద్ర	Adusumalli Pulendra		
+1586	9	JNB1735398	విజయామ్మ అన్మనేని	Vijayamma Anmaneni	పెదవెంకటేశ్వర్లు అనమనేని	Pedavenkateswarlu Anamaneni		
+1587	9	TZE0550376	మహలక్ష్మమ్మ వింజం	Mahalakshmamma Vinjam	వెంకటయ్య	Venkataiah		
+1588	9	JNB2281608	రాజమ్మ పరిమి	Rajamma Parimi	వెంకటేశ్వర్లు పరిమి	Venkateswarlu Parimi		
+1589	9	TZE0549881	వెంకటలక్ష్మమ్మ పరిమి	Venkatalakshmamma Parimi	శ్రీరాములు పరిమి	Sriramulu Parimi		
+1590	9	JNB2280972	బల రామకృష్ణ పరిమి	Bala Ramakrushna Parimi	శ్రీరాములు పరిమి	Sriramulu Parimi		
+1591	9	TZE2329373	లక్ష్మి చైతన్య పరిమి	Lakshmi Chaitanya Parimi	బలరామకృష్ణ పరిమి	Balaramakrushna Parimi		
+1592	9	TZE0550129	చిన్నక్క పూసల	Chinnakka Pusala	కోటయ్య	Kotaiah		
+1593	9	TZE0923342	వెంకట రత్నంం అనమనేని	Venkata Ratnam Anamaneni	చిన వేంకట సుబ్బయ్య	China Venkata Subbaiah		
+1594	9	TZE0923359	సరోజన అనమనేని	Sarojana Anamaneni	వెంకటరత్నంం	Venkataratnam		
+1595	9	TZE2060697	చినమ్మ అనమనేని	Chinamma Anamaneni	చినవెంకాట్రామయ్య అనమనేని	Chinavenkatramaiah Anamaneni		
+1596	9	TZE1384452	తేజ అశ్విని అనమనేని	Teja Aswini Anamaneni	శివయ్య అనమనేని	Shivaiah Anamaneni		
+1597	9	TZE1703008	అనిల్ చౌదరి అనమనేని	Anil Choudari Anamaneni	శ్రీనివాసులు అనమనేని	Srinivasulu Anamaneni		
+1598	9	TZE0550384	సుబ్బమ్మ మోతుకూరి	Subbamma Motukuri	చెంచునాగయ్య	Chenchunagaiah		
+1599	9	TZE1382761	అనమనేని శ్రీ రాములు	Anamaneni Sri Ramulu	పెద వెంకట నరసయ్య	Peda Venkata Narasaiah		
+1600	9	TZE2060705	రాజేశ్వరి అనమనేని	Rajeswari Anamaneni	శ్రీరాములు అనమనేని	Sriramulu Anamaneni		
+1601	9	JNB2280444	తులశమ్మ అనమనేని	Tulashamma Anamaneni	ప్రకాశ రావు అనమనేని	Prakasha Rao Anamaneni		
+1602	9	JNB2280840	అనితా అనమనేని	Anita Anamaneni	రమేష్ అనమనేని	Ramesh Anamaneni		
+1603	9	TZE1703412	అభిలాశ్ అనమనేని	Abhilash Anamaneni	శ్రీరామలు అనమనేని	Shriramalu Anamaneni		
+1604	9	TZE0861930	ప్రకాశం అనమనేని	Prakasham Anamaneni	నారాయణ అనమనేని	Narayana Anamaneni		
+1605	9	TZE1382936	శివయ్య అనమనేని	Shivaiah Anamaneni	నారాయణ అనమనేని	Narayana Anamaneni		
+1606	9	JNB1735943	నడిపమ్మ గువ్వల	Nadipamma Guvvala	పెద నరసింహులు గువ్వల	Peda Narasimhulu Guvvala		
+1607	9	JNB2280956	రమేష్ బాబు	Ramesh Babu	నాగయ్య జంపాల	Nagaiah Jampala		
+1608	9	TZE1382969	సంధ్య అనమనేని	Sandhya Anamaneni	కృష్ణయ్య అనమనేని	Krishnaiah Anamaneni		
+1609	9	TZE2060713	గురవమ్మ అనమనేని	Guravamma Anamaneni	నాగయ్య అనమనేని	Nagaiah Anamaneni		
+1610	9	TZE0196485	కుమారి అనమనేని	Kumari Anamaneni	మహ్నరావ అనమనేని	Mahnarava Anamaneni		
+1611	9	TZE0553354	జయమ్మ చెరుకూరి	Jayamma Cherukuri	వెంకట్ రావు	Venkat Rao		
+1612	9	TZE0877910	ముదం రఫీ షేక్	Mudam Raphi Shaik	మహమద్ సాహెబ్ షేక్	Mahamad Saheb Shaik		
+1613	9	TZE0877902	ముదం ఫాతిమా షేక్	Mudam Phatima Shaik	రఫీ షేక్	Raphi Shaik		
+1614	9	TZE0877928	ముదం జమాయ షేక్	Mudam Jamaya Shaik	ముదం ఖాజా మస్తాన్ షేక్	Mudam Khaja Mastan Shaik		
+1615	9	TZE1678978	ఖాజా రహమత్ కలాం షేక్ ముదాం	Khaja Rahamat Kalam Shaik Mudam	మహబూబ్ సాహెబ్ షేక్ ముదాం	Mahabub Saheb Shaik Mudam		
+1616	9	JNB2281020	షంషాద్ సయ్యద్	Shanshad Syed	ఖాసీం సయ్యద్	Khasim Syed		
+1617	9	TZE1382795	షేక్ ముదం మహబూబ్ బాషా	Shaik Mudam Mahabub Basha	మహబూబ్ సాహెబ్	Mahabub Saheb		
+1618	9	TZE0550244	ఖాదీరా సయ్యద్	Khadira Syed	చినమౌలాలి	Chinamoulali		
+1619	9	TZE1382746	బత్తుల నాగేశ్వరరావు	Battula Nageswararao	నాగయ్య	Nagaiah		
+1620	9	JNB1736057	మహేంద్రబాబు బత్తుల	Mahendrababu Battula	మాలకొండయ్య బత్తుల	Malakondaiah Battula		
+1621	9	JNB2280857	మధుశ్రీ బల్లి	Madhushri Balli	ఓబులేసు బల్లి	Obulesu Balli		
+1622	9	TZE0760686	చిన్న మస్తానయ్య నాగం	Chinna Mastanaiah Nagam	చంగయ్య	Changaiah		
+1623	9	TZE0760702	నాగమ్మ నాగం	Nagamma Nagam	తెలియదు	Unknown		
+1624	9	TZE0760694	నారాయణ నాగం	Narayana Nagam	చిన్నమస్తానయ్య	Chinnamastanaiah		
+1625	9	JNB1736040	భాగ్యలక్ష్మి నాగం	Bhagyalakshmi Nagam	నారాయణ నాగం	Narayana Nagam		
+1626	9	TZE0861948	షమీర్ బాష షేక్	Shamir Basha Shaik	రహిమాన్ కూటాగుండ్ల	Rahiman Kutagundla		
+1627	9	TZE0862078	నజీర్ బాష కూటాగుండ్ల	Najir Basha Kutagundla	రహిమాన్ కూటాగుండ్ల	Rahiman Kutagundla		
+1628	9	TZE2060739	రహిమాన్ కూటాగుండ్ల	Rahiman Kutagundla	పెద్ద పీరుసాహెబ్ కూటాగుండ్ల	Pedda Pirusaheb Kutagundla		
+1629	9	TZE2060721	బీబిజాన్ కూటాగుండ్ల	Bibijan Kutagundla	రహీమన్ కుటగుండ్ల	Rahiman Kutagundla		
+1630	10	TZE0861955	వెంకట అర్ద్రి అనమనేని	Venkata Ardri Anamaneni	తిరుపాలు అనమనేని	Tirupalu Anamaneni		
+1631	10	TZE2060747	అంజమ్మ చెనికల	Anjamma Chenikala	అనంతయ్య చెనికల	Anantaiah Chenikala		
+1632	10	JNB2281004	శ్రీనివాసులు దగ్గుపాటి	Srinivasulu Daggupati	వేంకట సుబ్బయ్య దగ్గుపాటి	Venkata Subbaiah Daggupati		
+1633	10	TZE0861963	అపర్ణ చెనికల	Aparna Chenikala	వీరంజేనేయులు చెనికల	Viranjeneyulu Chenikala		
+1634	10	JNB1735489	వీరా ఆంజనేయులు చెనికల	vira Anjaneyulu Chenikala	అనంతయ్య చెనికల	Anantaiah Chenikala		
+1635	10	TZE2160430	నాగెంద్ర బాబు మోతుకూరి	Nagendra Babu Motukuri	సుబ్బరాయుడు మోతుకూరి	Subbarayudu Motukuri		
+1636	10	TZE0861971	తిరుపతమ్మ మోతుకూరి	Tirupathamma Motukuri	సుబ్బరాయుడు మోతుకూరి	Subbarayudu Motukuri		
+1637	10	TZE2060762	రామాంజనేయులు చెనికల	Ramanjaneyulu Chenikala	అనంతయ్య చెనికల	Anantaiah Chenikala		
+1638	10	TZE2060754	నారాయణమ్మ చెనికల	Narayanamma Chenikala	రామాంజనేయులు చెనికల	Ramanjaneyulu Chenikala		
+1639	10	TZE1382753	చెనికల శిరీష	Chenikala Shirisha	రామాంజనేయులు	Ramanjaneyulu		
+1640	10	TZE0861989	చిన్నమ్మా బొల్లా	Chinnamma Bolla	వెంకటేశ్వర్లు బొల్లా	Venkateswarlu Bolla		
+1641	10	TZE0626341	వెంకట రమణయ్య దగ్గుపాటి	Venkata Ramanaiah Daggupati	చిన మాలకొండయ్య	China Malakondaiah		
+1642	10	TZE0637264	రాజేశ్వరి జంపాల	Rajeswari Jampala	రవీంద్ర	Ravindra		
+1643	10	TZE0675140	కొండమ్మ చెనికల	Kondamma Chenikala	వీరభద్రయ్య చెనికల	Virabhadraiah Chenikala		
+1644	10	JNB2281012	ఆరీఫ్ సయ్యద్	Ariph Syed	ఖసీమ	Khasima		
+1645	10	TZE0862003	శ్రీరాములు జక్కా	Sriramulu Jakka	తిమయ్య జక్కా	Timaiah Jakka		
+1646	10	TZE0862011	పద్మ బొల్లా	Padma Bolla	ప్రసాద్ బొల్లా	Prasad Bolla		
+1647	10	TZE0862029	ప్రసాద్ బొల్లా	Prasad Bolla	వెంకటేశ్వర్లు బొల్లా	Venkateswarlu Bolla		
+1648	10	TZE2060770	బశీర్బీ షేక్	Bashirbi Shaik	అబ్దుల్ ఖాదర్ షేక్	Abdul Khadar Shaik		
+1649	10	JNB2281665	ఇమామ్ జాఫర్ షేక్	Imam Japhar Shaik	అబ్దుల్ ఖాదర్ షేక్	Abdul Khadar Shaik		
+1650	10	JNB1736008	శౌకత అలీ షేక్	Shoukata Ali Shaik	అబ్దుల్ ఖాదర్	Abdul Khadar		
+1651	10	TZE2349256	షేక్ అర్శియ	Shaik Arshiya	షేక్ ఇమామ్ జఫర్	Shaik Imam Japhar		
+1652	10	TZE2329639	అర్శియ షేక్	Arshiya Shaik	ఇమామ్జఫర్ షేక్	Imamjaphar Shaik		
+1653	10	TZE0194696	హాజ్ మలాన్ కుటగుండ్ల	Haj Malan Kutagundla	మౌలాసాహెబ్ కుటగుండ్ల	Moulasaheb Kutagundla		
+1654	10	TZE0750125	మహ్బుభి కూటాగుండ్ల	Mahbubhi Kutagundla	హాజీమాలంగ కూటాగుండ్ల	Hajimalanga Kutagundla		
+1655	10	TZE0194720	శరీఫ షేక్ కుటగుండ్ల	Sharipha Shaik Kutagundla	హాజీమాలంగ కుటగుండ్ల	Hajimalanga Kutagundla		
+1656	10	JNB2281673	బాజి కూటాగుండ్ల	Baji Kutagundla	హాజీమౌలానా కూటాగుండ్ల	Hajimoulana Kutagundla		
+1657	10	JNB1735505	నసీమా కుటగుంట్ల శేక	Nasima Kutaguntla Shaika	బాజీ శేక	Baji Shaika		
+1658	10	TZE0862060	తిరుపతమ్మ చోక్క	Tirupathamma Chokka	శ్రీరాములు చోక్క	Sriramulu Chokka		
+1659	10	JNB1735513	మస్తాన్ బీపఠాన్	Mastan Bipathan	మహబూబ ఖాన్ పఠాన్	Mahabuba Khan Pathan		
+1660	10	TZE1703057	మాచర్ల ఖజ మస్తాన్ షేక్	Macharla Khaja Mastan Shaik	మహబూబ్ సాహెబ్ షేక్	Mahabub Saheb Shaik		
+1661	10	TZE1703040	మాచర్ల దిల్శాద్ షేక్	Macharla Dilshad Shaik	మాచర్ల ఖజ మస్తాన్ షేక్	Macharla Khaja Mastan Shaik		
+1662	10	TZE1643311	ఏడుకొండలు గువ్వల	Edukondalu Guvvala	నరసింహలు గువ్వల	Narasinhalu Guvvala		
+1663	10	TZE0393348	రామూలామ్మ	Ramulamma	వెంకటేశ్వర్లు	Venkateswarlu		
+1664	10	TZE1384809	మోహన్ రావు దగ్గుపాటి	Mohan Rao Daggupati	చిన మాలకొండయ్య దగ్గుపాటి	China Malakondaiah Daggupati		
+1665	10	TZE2060788	నారాయణమ్మ దగ్గుపాటి	Narayanamma Daggupati	వెంకాటరమణయ్య దగ్గుపాటి	Venkataramanaiah Daggupati		
+1666	10	TZE0750133	వెంకట నారాయణ దగ్గుపాటి	Venkata Narayana Daggupati	మాలకొండయ్య దగ్గుపాటి	Malakondaiah Daggupati		
+1667	10	JNB2280725	రమేశ దగ్గుపాటి	Ramesha Daggupati	వేంకట రామయ్య దగ్గుపాటి	Venkata Ramaiah Daggupati		
+1668	10	TZE1276196	షబనా షిక్ మాచర్ల	Shabana Shik Macharla	ఖాజి మస్తాన్ షిక్ మాచర్ల	Khaji Mastan Shik Macharla		
+1669	10	TZE0875880	భారతి యరుమందల	Bharathi Yarumandala	సాంబయ్య యరుమందల	Sambaiah Yarumandala		
+1670	10	TZE0953225	రావనయ్య దగ్గుపాటి	Ravanaiah Daggupati	పెద మాలకొండయ్య	Peda Malakondaiah		
+1671	10	TZE0953258	సాంబయ్య యలమందల	Sambaiah Yalamandala	పెద కోటయ్య	Peda Kotaiah		
+1672	10	TZE0953233	లక్ష్మీదేవి దగ్గుపాటి	Lakshmi Devi Daggupati	రమణయ్య	Ramanaiah		
+1673	10	TZE1527662	వెంకటేశ్వర్లు దగ్గుపాటి	Venkateswarlu Daggupati	నరసింహులు దగ్గుపాటి	Narasimhulu Daggupati		
+1674	10	TZE2060796	నర్శిమ్హులు దగ్గుపాటి	Narshimhulu Daggupati	పెదమాలకొండయ్య దగ్గుపాటి	Pedamalakondaiah Daggupati		
+1675	10	TZE1276212	వెంకట రావు ధగుపాటి	Venkata Rao Dhagupati	నారంశిహులు ధగుపాటి	Naranshihulu Dhagupati		
+1676	10	TZE0195636	శారద దగ్గుపాటి	Sharada Daggupati	వెంకట రామయ్య దగ్గుపాటి	Venkata Ramaiah Daggupati		
+1677	10	JNB2280733	అనూష నల్లపాటి	Anusha Nallapati	చేన్నయ్య	Chennaiah		
+1678	10	TZE2447407	షేక్ శైరొజ్	Shaik Shairoj	షేక్ మహమ్మద్ రఫి	Shaik Mahammad Raphi		
+1679	10	JNB2280337	సలీం షేక్	Salim shaik	ఖాజవల్లి షేక్	Khajavalli Shaik		
+1680	10	TZE0195131	సంజీవమ్మ ధనెంకుల	Sanjivamma Dhanenkula	మాలకొండయ్య ధనెంకుల	Malakondaiah Dhanenkula		
+1681	10	TZE0194878	నాగమ్మ ధనెంకుల	Nagamma Dhanenkula	కొండయ్య	Kondaiah		
+1682	10	TZE0196279	వెంగమ్మ చెనికల	Vengamma Chenikala	వీరాంజనేయులు చెనికల	Viranjaneyulu Chenikala		
+1683	10	TZE2447399	షేక్ మహమ్మద్ అశ్రఫ్	Shaik Mahammad Ashraph	బాబావలి షేక్	Babavali Shaik		
+1684	10	TZE1540335	వెంకట మహేశ్ నల్లపాటి	Venkata Mahesh Nallapati	పుల్లయ్య నల్లపాటి	Pullaiah Nallapati		
+1685	10	TZE2448926	ఇర్ల రాకేష్	Irla Rakesh	ఇర్ల రమణయ్య	Irla Ramanaiah		
+1686	10	TZE1543453	శ్రావణి దగ్గుపాటి	Sravani Daggupati	శ్రీనివాసులు దగ్గుపాటి	Srinivasulu Daggupati		
+1687	10	TZE2382281	మౌనిక బత్తుల	Mounika Battula	అంకబాబు బత్తుల	Ankababu Battula		
+1688	10	TZE1671247	నస్రూల సయ్యద్	Nasrula Syed	కమల్ సాహెబ్ సయ్యద్	Kamal Saheb Syed		
+1689	10	TZE1647247	ఇస్మాయిల్ సయ్యద్	Ismayil Syed	నాయబ్ రసూల్ సయ్యద్	Nayab Rasool Syed		
+1690	10	TZE2449445	పునాటి హర్షవర్ధన్	Punati Harshavardhan	పునాటి వెంకట రత్నంం	Punati Venkata Ratnam		
+1691	10	TZE1703123	శ్రీదేవి మోతుకూరి	Sridevi Motukuri	చిన లక్ష్మయ్య మోతుకూరి	China Lakshmaiah Motukuri		
+1692	10	TZE1647163	నరెంద్ర కర్లపూడి	Narendra Karlapudi	మహాదేవయ్యా కర్లపూడి	Mahadevaiah Karlapudi		
+1693	10	TZE1491166	ఆఫ్రీన్ సయ్యద్	Aphrin Syed	ఆరీఫ్	Ariph		
+1694	10	TZE0393363	సుబ్బమ్మ దగ్గుపాటి	Subbamma Daggupati	వెంకట చినమాలకొండయ్య దగ్గుపాటి	Venkata Chinamalakondaiah Daggupati		
+1695	10	TZE0195172	మహాలక్ష్మమ్మ బత్తల	Mahalakshmamma Battala	నాగేశ్వరరావు బత్తల	Nageswararao Battala		
+1696	10	TZE2317246	మధు సుధన్ డేరంగుల	Madhu Sudhan Derangula	చిన మాలకొండయ్య డేరంగుల	China Malakondaiah Derangula		
+1697	10	TZE2390540	నాగపుష్ప జంపాల	Nagapushpa Jampala	హీమరావ జంపాల	Himarava Jampala		
+1698	10	TZE2395143	శివ కుమార్ జంపాల	Shiva Kumar Jampala	హైమ రావు జంపాల	Haima Rao Jampala		
+1699	10	TZE2390557	ప్రవళిక జంపాల	Pravalika Jampala	అంకయ్య జంపాల	Ankaiah Jampala		
+1700	10	TZE2395150	చాందిని జంపాల	Chandini Jampala	సుధీర్ జంపాల	Sudhir Jampala		
+1701	10	TZE1540293	కావ్య అనమనేని	Kavya Anamaneni	రమణయ్య అనమనేని	Ramanaiah Anamaneni		
+1702	10	TZE1690049	చిన్నమ్మ అనమనేని	Chinnamma Anamaneni	రామయ్య అనమనేని	Ramaiah Anamaneni		
+1703	10	TZE2330959	కిశోర్ అనమనేని	Kishore Anamaneni	శివయ్య అనమనేని	Shivaiah Anamaneni		
+1704	10	TZE1690973	నాగమ్మ అనమనేని	Nagamma Anamaneni	కొండయ్య రావిళ్ల	Kondaiah Ravilla		
+1705	10	TZE0195867	బాబావలి షేక్	Babavali Shaik	దస్తగిరి సాహెబ్ షేక్	Dastagiri Saheb Shaik		
+1706	10	TZE0195917	హబీబా షేక్	Habiba Shaik	బాబా వలి షేక్	Baba Vali Shaik		
+1707	10	TZE1512672	వెంకట నారాయణ పెండ్యాల	Venkata Narayana Pendyala	వెంకటేశ్వర్లు పెండ్యాల	Venkateswarlu Pendyala		
+1708	10	TZE1156380	జయమ్మ కోట	Jayamma Kota	వీరరగవయ్య కోట	Viraragavaiah Kota		
+1709	10	TZE0751412	ఆనంద్ కోట	Anand Kota	విరరాగవయ్య	Viraragavaiah		
+1710	10	TZE0877175	గురువర్ధనం కోట	Guruvardhanam Kota	ఆనంద్ కోట	Anand Kota		
+1711	10	TZE1380823	హరి చందన కోట	Hari Chandana Kota	ఆనంద్ కోట	Anand Kota		
+1712	10	TZE1009654	పుల్లయ్య ఆవుల	Pullaiah Avula	వెంగమ్మ ఆవుల	Vengamma Avula		
+1713	10	TZE1380955	నాగలక్ష్మి శ్రీరాం	Nagalakshmi Shriram	నాగేశ్వర రావు	Nageswara Rao		
+1714	10	TZE2392215	షేక్ కుటగుండ్ల ఆఫ్రీన్	Shaik Kutagundla Aphrin	షేక్ కుటగుండ్ల బాజి	Shaik Kutagundla Baji		
+1715	10	TZE2153351	విజయ లక్ష్మి ఇర్ల	Vijaya Lakshmi Irla	రమణయ్య ఇర్ల	Ramanaiah Irla		
+1716	10	TZE2153369	లక్ష్మి గుర్రం	Lakshmi Gurram	సుబ్బరావు గుర్రం	Subbarao Gurram		
+1717	10	TZE0877027	చంటి పాపులురీ	Chanti Papuluri	కోటయ్య పాములురి	Kotaiah Pamuluri		
+1718	10	TZE1381136	పావులూరి యేసమ్మ	Pavuluri Yesamma	చంటి	Chanti		
+1719	10	TZE2424190	నవ్యశ్రి శింగారపు	Navyashri Shingarapu	వెంటకేట్స్వార్లు గుర్రం	Ventaketswarlu Gurram		
+1720	10	TZE1546654	తిరుమల నాయుడు పునాటి	Tirumala Nayudu Punati	వెంకట రామయ్య పునాటి	Venkata Ramaiah Punati		
+1721	10	TZE1546662	భారతి పునాటి	Bharathi Punati	తిరుమల నాయుడు పునాటి	Tirumala Nayudu Punati		
+1722	10	TZE2421758	భాస్కర్ గంగిపోగు	Bhaskar Gangipogu	జక్కరయ్య్ గంగిపోగు	Jakkarayy Gangipogu		
+1723	10	TZE2402584	తనుజ దగ్గుపాటి	Tanuja Daggupati	వెంకట్ రావు దగ్గుపాటి	Venkat Rao Daggupati		
+1724	10	TZE2386399	శ్రావణి బత్తుల	Sravani Battula	రవి బత్తుల	Ravi Battula		
+1725	10	TZE0862615	సూరిబాబు బండారు	Suribabu Bandaru	చిన్న అంకయ్య బండారు	Chinna Ankaiah Bandaru		
+1726	10	TZE2382117	శ్రావణి బండారు	Sravani Bandaru	సూరి బాబు బండారు	Suri Babu Bandaru		
+1727	10	TZE2424208	సహాయ్అమ్మ గంగిపోగు	Sahayamma Gangipogu	భాస్కర్ గంగిపోగు	Bhaskar Gangipogu		
+1728	10	TZE2422509	రవి ఆర్	Ravi Ar	రత్నంం ఆర్	Ratnam Ar		
+1729	10	TZE1551928	వెంకట శివ సాయి కుమార్ దానం	Venkata Shiva Sayi Kumar Danam	రామకోటేశ్వర రావు దానం	Ramakoteswara Rao Danam		
+1730	10	TZE2424216	మేరి గంగిపోగు	Meri Gangipogu	భాస్కర్ గంగిపోగు	Bhaskar Gangipogu		
+1731	10	TZE2421774	మెర్సి శ్రీపతి	Mersi Shripati	నాగేశ్వర రావు శ్రీపతి	Nageswara Rao Shripati		
+1732	10	TZE1667823	చిన గురవయ్య బలబద్ర	China Guravaiah Balabadra	నారయ్య బలబద్ర	Naraiah Balabadra		
+1733	10	TZE1667831	కృపమ్మ బలబద్ర	Krupamma Balabadra	చిన గురవయ్య బలబద్ర	China Guravaiah Balabadra		
+1734	10	TZE2376085	మాల ఆర్	Mala Ar	బల్లె రాం మోహన్	Balle Ram Mohan		
+1735	10	TZE2329282	కుమారి దగ్గుపాటి	Kumari Daggupati	రాంప్రసాద్ దగ్గుపాటి	Ramprasad Daggupati		
+1736	10	TZE1513985	జ్యోత్య్న రావిళ్ల	Jyotyna Ravilla	చెంచు లక్షమయ్య రావిళ్ల	Chenchu Lakshamaiah Ravilla		
+1737	10	TZE1697176	యడవల్లి కృషీద్	Yadavalli Krushid	యడవల్లి మీరావలి	Yadavalli Miravali		
+1738	10	TZE1513951	సురెఖ రావిళ్ల	Surekha Ravilla	క్నేన్చూ లక్షమయ్య రావిళ్ల	Knenchu Lakshamaiah Ravilla		
+1739	10	TZE1644798	బాలగురవమ్మ నుసుకు	Balaguravamma Nusuku	నాగయ్య నుసుకు	Nagaiah Nusuku		
+1740	10	TZE1648179	అంకమ్మ ఇండ్ల	Ankamma Indla	నాగార్జున ఇండ్ల	Nagarjuna Indla		
+1741	10	TZE1513969	ప్రత్యుష రావిళ్ల	Pratyusha Ravilla	చెంచు లక్షమయ్య రావిళ్ల	Chenchu Lakshamaiah Ravilla		
+1742	10	TZE1703107	మంగమ్మ మిరియం	Mangamma Miriyam	గురవయ్య మిరియం	Guravaiah Miriyam		
+1743	10	TZE1691484	బలరాజు వేముల	Balaraju Vemula	బల గురవయ్య వేముల	Bala Guravaiah Vemula		
+1744	10	TZE1667799	రాంప్రసాద్ దగ్గుపాటి	Ramprasad Daggupati	వెంకటరామయ్య దగ్గుపాటి	Venkataramaiah Daggupati		
+1745	10	TZE1703115	వెంకటమ్మ రావిళ్ల	Venkatamma Ravilla	నాగయ్య రావిళ్ల	Nagaiah Ravilla		
+1746	10	TZE1380682	నవీన్ బొల్లా	Naveen Bolla	వెంకట నారాయణ బొల్లా	Venkata Narayana Bolla		
+1747	10	TZE1691492	టేస్జసవానీ వేముల	Tesjasavani Vemula	బలరాజు వేముల	Balaraju Vemula		
+1748	10	TZE1668862	శివనాగేంద్ర బత్తుల	Shivanagendra Battula	నాగేశ్వర్ రావు బత్తుల	Nageswar Rao Battula		
+1749	10	TZE1667948	చంద్ర మౌనిక చెనికల	Chandra Mounika Chenikala	వీర భద్రయ్య చెనికల	Vira Bhadraiah Chenikala		
+1750	10	TZE0875930	శ్రీనివాసులు పునాటి	Srinivasulu Punati	పాపయ్య పునాటి	Papaiah Punati		
+1751	10	TZE2329647	హఫీజ షేక్	Haphija Shaik	ఇమామజఫర్ షేక్	Imamajaphar Shaik		
+1752	10	TZE2164283	మాచర్ల జవీద్ షేక్	Macharla Javid Shaik	మాచర్ల ఖజ మస్తాన్ షేక్	Macharla Khaja Mastan Shaik		
+1753	10	TZE2330207	అనమనేని వెంకట రోహిత్ కుమార్	Anamaneni Venkata Rohit Kumar	అనమనేని రమేశ్	Anamaneni Ramesh		
+1754	10	TZE0862441	ప్రసన్న దేవరకొండ	Prasanna Devarakonda	ప్రసాద్ దేవరకొండ	Prasad Devarakonda		
+1755	10	TZE0862474	వెంకట నారాయణ అడుసుమల్లి	Venkata Narayana Adusumalli	వెంకటేశ్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli		
+1756	10	TZE0862490	వెంకటఅర్డృ అడుసుమల్లి	Venkatardru Adusumalli	వెంకట రామయ్య అడుసుమల్లి	Venkata Ramaiah Adusumalli		
+1757	10	TZE1703131	వెంకట ఝన్సీ అడుసుమల్లి	Venkata Jhansi Adusumalli	వైఫ్	Vaiph		
+1758	10	TZE0862508	ఆది లక్ష్మీ అడుసుమల్లి	Adi Lakshmi Adusumalli	తిరుపతయ్య అడుసుమల్లి	Tirupathaiah Adusumalli		
+1759	10	TZE0862623	రమేష్ దేవరకొండ	Ramesh Devarakonda	రమణయ్య దేవరకొండ	Ramanaiah Devarakonda		
+1760	10	TZE0862631	కిరణ్ అడుసుమల్లి	Kiran Adusumalli	వేంకట స్వామీ అడుసుమల్లి	Venkata swamy Adusumalli		
+1761	10	TZE0862565	సంపూర్ణమ్మ గంగీ పోగు	Sampurnamma Gangi Pogu	జక్కరయ్య గంగీ పోగు	Jakkaraiah Gangi Pogu		
+1762	10	TZE1509124	వెంకటమ్మ గంగిపోగు	Venkatamma Gangipogu	పెద గురవయ్య గంగిపోగు	Peda Guravaiah Gangipogu		
+1763	10	TZE0862573	జక్కరయ్య గంగిపోగు	Jakkaraiah Gangipogu	పెద గురవయ్య గంగిపోగు	Peda Guravaiah Gangipogu		
+1764	10	TZE0862581	వెంకటర్రరత్నంం అడుసుమల్లి	Venkatarraratnam Adusumalli	వెంకటేశ్వర్లు అడుసుమల్లి	Venkateswarlu Adusumalli		
+1765	10	TZE1553361	హరిత అడుసుమల్లి	Harita Adusumalli	వెంకట రత్నంం అడుసుమల్లి	Venkata Ratnam Adusumalli		
+1766	10	TZE1505999	లావణ్య అడుసుమల్లి	Lavanya Adusumalli	రమేష్ అడుసుమల్లి	Ramesh Adusumalli		
+1767	10	TZE2153377	రమణమ్మ రావిళ్ల	Ramanamma Ravilla	వెంకట సుబ్బయ్య చుండ్రు	Venkata Subbaiah Chundru		
+1768	10	TZE1687078	శంకరయ్య పపులురీ	Shankaraiah Papuluri	కొటయ్య పపులురీ	Kotaiah Papuluri		
+1769	10	TZE2375236	పచ్చవ వివేక్ చౌదరి	Pachchava Vivek Choudari	భూమయ్య పచ్చవ	Bhumaiah Pachchava		
+1770	10	TZE2396901	త్రిష బత్తుల	Trisha Battula	వెంకటరమణయ్య బత్తుల	Venkataramanaiah Battula		
+1771	10	RYT1729060	వసంత్ కుమార్ క్రాకుటూరు	Vasant Kumar Krakuturu	పుష్పాంంజలి క్రాకుటూరు	Pushpamjali Krakuturu		
+1772	10	TZE2325256	నీతీశ్ పులివర్తి	Nitish Pulivarthi	వెంకట నరసయ్య పులివర్తి	Venkata Narasaiah Pulivarthi		
+1773	10	TZE2325959	మౌనిష్ రావిళ్ల	Mounish Ravilla	చిన మాలకొండయ్య్	China Malakondayy		
+1774	10	TZE2274694	కళావతి పొదిలి	Kalavathi Podili	యేసయ్య పొదిలి	Yesaiah Podili		
+1775	10	TZE2268936	ఆఫ్రీన్ షేక్	Aphrin Shaik	మౌలాలి షేక్	Moulali Shaik		
+1776	10	TZE1570159	జ్యోతి బత్తుల	Jyothi Battula	లక్ష్మయ్య బత్తుల	Lakshmaiah Battula		
+1777	10	TZE1569797	నాగ సంజ్యా బత్తుల	Naga Sanjya Battula	లక్ష్మణరావు బత్తుల	Lakshmanarao Battula		
+1778	10	JNB0861096	మాలకొండయ్య రావిళ్ల	Malakondaiah Ravilla	నాగయ్య రావిళ్ల	Nagaiah Ravilla		
+1779	10	TZE1700558	వెంకయ్య అడుసుమల్లి	Venkaiah Adusumalli	తిరుపాలు అడుసుమల్లి	Tirupalu Adusumalli		
+1780	10	TZE1654482	ఆంజనేయులు బత్తుల	Anjaneyulu Battula	చిన్న సుబ్బ లక్ష్మయ్య బత్తుల	Chinna Subba Lakshmaiah Battula		
+1781	10	TZE1700574	శ్రీలతా నాదెళ్ల	Shrilata Nadella	నాగేశ్వర్ రావు నాదెళ్ల	Nageswar Rao Nadella		
+1782	10	TZE2242717	నాదెళ్ల హరిబాబు నాదెళ్ల	Nadella Haribabu Nadella	నాదెళ్ల రమణయ్య నాదెళ్ల	Nadella Ramanaiah Nadella		
+1783	10	TZE1551852	రవితేజ కామినేని	Raviteja Kamineni	ఎరుకలయ్య కామినేని	Erukalaiah Kamineni		
+1784	10	TZE2330215	ఏరిగానైని శిల్ప	Eriganaini Shilpa	వెంగయ్య్	Vengayy		
+1785	10	TZE0760736	నారాయణ నలపేటీ	Narayana Nalapeti	చేన్నా రాయడూ	Chenna Rayadu		
+1786	10	TZE1527654	వెంకట రత్నమ్మ బల్లి	Venkata Ratnamma Balli	కల్యాణ చక్రవర్తి బల్లి	Kalyana Chakravarti Balli		
+1787	10	TZE2329654	మహమ్మద్ తౌఫీక్ షేక్	Mahammad Touphik Shaik	బాబావలి షేక్	Babavali Shaik		
+1788	10	TZE1657238	లక్ష్మి అనమనేని	Lakshmi Anamaneni	వెంకటాద్రి అనమనేని	Venkatadri Anamaneni		
+1789	10	TZE1642479	పెద్దసుబ్బమ్మ గువ్వల	Peddasubbamma Guvvala	వెంకటేశ్వర్లు గువ్వల	Venkateswarlu Guvvala		
+1790	10	TZE1697135	దగ్గుపాటి వెంకట రవి	Daggupati Venkata Ravi	దగ్గుపాటి వెంకటేశ్వర్లు	Daggupati Venkateswarlu		
+1791	10	TZE2338606	సొనిమ యడవల్లి	Sonima Yadavalli	రియాజ్ యడవల్లి	Riyaj Yadavalli		
+1792	10	TZE2246080	వెంకట రమణరావు అడుసుమల్లి	Venkata Ramanarao Adusumalli	పద్మ శ్రీ అడుసుమల్లి	Padma Shri Adusumalli		
+1793	10	TZE2424778	దానియేలు శేషం	Daniyelu Shesham	రాజు శేషం	Raju Shesham		
+1794	10	TZE0194530	శ్రీనివాసులు దుడ్ఢుకూరు	Srinivasulu Duddhukuru	లక్ష్మయ్య దుడ్ఢు కురూ	Lakshmaiah Duddhu Kuru		
+1795	10	TZE0195230	కరి మున్నీషా షేక్ ముధామ్	Kari Munnisha Shaik Mudham	మహబూబ్ బాషా షేక్ ముధామ్	Mahabub Basha Shaik Mudham		
+1796	10	TZE1605534	అరుణ బత్తుల	Aruna Battula	మాధవ రావు బత్తుల	Madhava Rao Battula		
+1797	10	TZE0194753	నారాయణమ్మ నల్లపాటి	Narayanamma Nallapati	చెన్నారాయుడు నల్లపాటి	Chennarayudu Nallapati		
+1798	10	TZE2448918	ఇర్ల ఏడుకొండలు	Irla Edukondalu	ఇర్ల వెంకటేశ్వర్లు	Irla Venkateswarlu		
+1799	10	TZE2449429	సయ్యద్ అశ్మి	Syed Ashmi	సయ్యద్ చిన్న మౌలాలి	Syed Chinna Moulali		
+1800	10	TZE2449437	సయ్యద్ అఫ్రోజ్	Syed Aphroj	సయ్యద్ చిన మౌలాలి	Syed China Moulali		
+1801	10	TZE2449502	అనమనేని సాయి కృష్ణ	Anamaneni Sayi Krushna	అనమనేని ప్రకాశం	Anamaneni Prakasham		
+1802	10	TZE2392223	నితిన్ వేముల	Nitin Vemula	పద్మ వేముల	Padma Vemula		
+1803	10	TZE1088328	పులేంద్ర అడుసుమల్లి	Pulendra Adusumalli	పిచ్చయ్య అడుసుమల్లి	Pichchaiah Adusumalli		
+1804	10	TZE1491174	వేణుగొపాల్ దాగుపతీ	Venugopal Dagupati	వెంకటరమణయ్య దగ్గుపాటి	Venkataramanaiah Daggupati		
+1805	10	TZE2396950	నవ్య శ్రి వేముల	Navya Shri Vemula	పద్మ వేముల	Padma Vemula		
+1806	10	TZE1042613	కిరణ్ కుమార్ అడుసుమల్లి	Kiran Kumar Adusumalli	సిద్దయ్య అడుసుమల్లి	Siddaiah Adusumalli		
+1807	10	TZE1491182	శిరీష అడుసుమల్లి	Sirisha Adusumalli	వెంకటరామయ్య అడుసుమల్లి	Venkataramaiah Adusumalli		
+1808	10	TZE1491190	కృష్ణవెణి అడుసుమల్లి	Krushnaveni Adusumalli	వెంకటరామయ్య అడుసుమల్లి	Venkataramaiah Adusumalli		
+1809	10	TZE1633247	పర్వీన్ షేక్	Parvin Shaik	షమీర్ బాష షేక్	Shamir Basha Shaik		
+1810	10	TZE2441905	వేముల శ్రీహర్షిని	Vemula Shriharshini	వేముల మాధవరావు	Vemula Madhavaravu		
+1811	10	TZE2449585	అడుసుమల్లి వెంకట లావణ్య	Adusumalli Venkata Lavanya	అడుసుమల్లి వెంకట రవి	Adusumalli Venkata Ravi		
+1812	10	TZE2451979	జంపాల విజయ్	Jampala Vijay	రాధాకృష్ణ	Radhakrushna		
+1813	10	TZE2452027	ఇండ్ల అంజమ్మ	Indla Anjamma	ఇండ్ల ప్రసాద్	Indla Prasad		
+1814	10	TZE2452035	ఇండ్ల ప్రసాద్	Indla Prasad	అల్లూరయ్య	Alluraiah		
+1815	10	TZE2453470	అడుసుమల్లి జగతి	Adusumalli Jagati	అడుసుమల్లి వెంకటస్వామి	Adusumalli Venkataswamy		
+1816	10	TZE2453488	అడుసుమల్లి జాగృతి	Adusumalli Jagruti	అడుసుమల్లి వెంకటస్వామి	Adusumalli Venkataswamy		
+1817	10	TZE1599042	మంజుషా అడుసుమల్లి	Manjusha Adusumalli	రత్నయ్య అడుసుమల్లి	Ratnaiah Adusumalli		

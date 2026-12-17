@@ -1,0 +1,165 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Noto Sans", system-ui, sans-serif;
+  --font-te: "Noto Sans Telugu", "Noto Sans", system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --background: #f6f3ea;
+  --foreground: #0c2340;
+  --nav-offset: 5.25rem;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--foreground);
+  background-color: var(--background);
+  min-height: 100vh;
+}
+
+.font-te {
+  font-family: var(--font-te);
+}
+
+@layer components {
+  .glass-nav {
+    @apply rounded-2xl border shadow-[0_12px_40px_-8px_rgba(12,35,64,0.22)] backdrop-saturate-150;
+    -webkit-backdrop-filter: blur(20px) saturate(1.4);
+  }
+
+  /* At top of page over navy hero — lighter frosted bar */
+  .glass-nav-hero {
+    @apply border-white/30 bg-white/40 backdrop-blur-xl;
+    box-shadow:
+      0 12px 40px -8px rgba(12, 35, 64, 0.35),
+      inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  }
+
+  /* After scroll — stronger frosted bar so hero text does not bleed through */
+  .glass-nav-scrolled {
+    @apply border-white/70 bg-white/90 backdrop-blur-3xl;
+    box-shadow:
+      0 16px 48px -12px rgba(12, 35, 64, 0.28),
+      inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  }
+
+  .glass-nav-date {
+    @apply border-b border-white/20 bg-village-navy/90 backdrop-blur-md;
+  }
+
+  .glass-nav-scrolled .glass-nav-date {
+    @apply bg-village-navy/95;
+  }
+
+  .glass-panel {
+    @apply border border-white/50 bg-white/50 shadow-card backdrop-blur-xl backdrop-saturate-150;
+    -webkit-backdrop-filter: blur(16px) saturate(1.3);
+  }
+
+  .glass-pill {
+    @apply inline-flex items-center rounded-full border border-white/40 bg-white/50 px-3 py-1 text-xs font-medium text-village-navy/80 shadow-sm backdrop-blur-md;
+  }
+
+  .glass-pill-invert {
+    @apply inline-flex items-center rounded-full border border-white/25 bg-white/15 px-3 py-1 text-xs font-medium text-white/95 backdrop-blur-md;
+  }
+
+  .page-shell {
+    @apply mx-auto max-w-6xl px-4 pb-28 pt-[var(--nav-offset)] sm:pb-10;
+  }
+
+  .card {
+    @apply glass-panel rounded-2xl;
+  }
+
+  .card-pad {
+    @apply p-5 sm:p-6;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center rounded-full px-5 py-2.5 text-sm font-semibold transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-village-gold;
+  }
+
+  .btn-primary {
+    @apply btn border border-village-gold/40 bg-village-gold/90 text-village-navy-deep shadow-sm backdrop-blur-sm hover:bg-village-gold-light hover:shadow-md;
+  }
+
+  .btn-secondary {
+    @apply btn border-2 border-white/60 bg-white/40 text-village-navy backdrop-blur-md hover:border-village-gold/50 hover:bg-white/60;
+  }
+
+  .btn-ghost {
+    @apply btn text-village-navy/80 hover:bg-white/40;
+  }
+
+  .btn-navy {
+    @apply btn border border-white/20 bg-village-navy/90 text-white backdrop-blur-sm hover:bg-village-navy-mid;
+  }
+
+  .pill {
+    @apply glass-pill;
+  }
+
+  .pill-gold {
+    @apply glass-pill border-village-gold/45 bg-village-gold/20 text-village-navy;
+  }
+
+  .section-title {
+    @apply font-display text-xl font-semibold text-village-navy sm:text-2xl;
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-white/50 bg-white/50 px-4 py-2.5 text-village-navy placeholder:text-village-navy/40 shadow-inner backdrop-blur-sm transition focus:border-village-gold/60 focus:bg-white/80 focus:outline-none focus:ring-2 focus:ring-village-gold/25;
+  }
+
+  .data-table-wrap {
+    @apply overflow-x-auto rounded-2xl border border-white/50 bg-white/45 shadow-card backdrop-blur-xl backdrop-saturate-150;
+  }
+
+  .data-table {
+    @apply w-full text-left text-sm;
+  }
+
+  .data-table thead tr {
+    @apply border-b-2 border-white/40 text-village-navy/60;
+  }
+
+  .data-table th {
+    @apply py-3 pr-4 font-semibold uppercase tracking-wide text-xs;
+  }
+
+  .data-table tbody tr {
+    @apply border-b border-white/30 transition hover:bg-white/30;
+  }
+
+  .data-table td {
+    @apply py-3 pr-4 text-village-navy/90;
+  }
+
+  .hero-full-bleed {
+    @apply relative left-1/2 right-1/2 -mx-[50vw] w-screen max-w-none;
+    margin-top: calc(-1 * var(--nav-offset));
+  }
+
+  .hero-topo {
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='400' viewBox='0 0 800 400'%3E%3Cpath fill='none' stroke='%23ffffff' stroke-opacity='0.06' d='M0 200 Q200 120 400 200 T800 200'/%3E%3Cpath fill='none' stroke='%23ffffff' stroke-opacity='0.04' d='M0 260 Q200 180 400 260 T800 260'/%3E%3Cpath fill='none' stroke='%23c9a84c' stroke-opacity='0.07' d='M0 320 Q250 240 500 300 T800 320'/%3E%3C/svg%3E"),
+      linear-gradient(to bottom right, #071525, #0c2340 45%, #153a5e);
+  }
+
+  .content-below-hero {
+    @apply relative z-[1];
+  }
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  top: 0;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.3;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%230c2340' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}

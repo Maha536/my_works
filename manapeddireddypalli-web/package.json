@@ -1,0 +1,49 @@
+{
+  "name": "manapeddireddypalli-web",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/dev-prepare.mjs && next dev",
+    "dev:clean": "node -e \"try{require('fs').rmSync('.next',{recursive:true,force:true})}catch(e){}\" && npm run dev",
+    "dev:turbo": "node scripts/dev-prepare.mjs && next dev --turbopack",
+    "build": "prisma generate && next build && node scripts/mark-production-build.mjs",
+    "start": "next start",
+    "lint": "next lint",
+    "db:push": "prisma db push",
+    "db:generate": "prisma generate",
+    "db:sync": "prisma db push && prisma generate && node scripts/check-prisma.mjs",
+    "db:check": "node scripts/check-prisma.mjs",
+    "db:seed": "npx -y tsx prisma/seed.ts",
+    "postinstall": "prisma generate && node scripts/check-prisma.mjs"
+  },
+  "prisma": {
+    "seed": "npx tsx prisma/seed.ts"
+  },
+  "dependencies": {
+    "@auth/prisma-adapter": "^2.11.3",
+    "@prisma/client": "6.19.1",
+    "next": "15.1.0",
+    "next-auth": "^5.0.0-beta.25",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "web-push": "^4.0.0",
+    "zod": "^4.6.7",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/web-push": "^3.6.4",
+    "postcss": "^8",
+    "prisma": "6.19.1",
+    "tailwindcss": "^3.4.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "eslint": "^9",
+    "eslint-config-next": "15.1.0"
+  }
+}

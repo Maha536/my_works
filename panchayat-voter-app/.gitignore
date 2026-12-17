@@ -1,0 +1,9 @@
+node_modules
+.expo
+dist
+android
+tools/build
+tools/voters.json
+tools/__pycache__
+assets/roll.sqlite
+*.bak

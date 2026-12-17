@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="360" viewBox="0 0 560 360" role="img" aria-label="Bhogi">
+  <defs>
+    <linearGradient id="bg-bhogimantasvg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071525"/>
+      <stop offset="55%" stop-color="#0c2340"/>
+      <stop offset="100%" stop-color="#153a5e"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="360" fill="url(#bg-bhogimantasvg)"/>
+  <path d="M0 250 Q200 200 400 240 T560 260" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2"/>
+  <g transform="translate(310,70)">
+      <ellipse cx="100" cy="160" rx="70" ry="18" fill="#000" fill-opacity="0.35"/>
+      <path d="M60 160 Q100 40 140 160 Z" fill="#f97316" fill-opacity="0.25" stroke="#fbbf24" stroke-width="2"/>
+      <path d="M75 140 Q85 80 95 120 Q100 60 105 120 Q115 80 125 140" fill="none" stroke="#fde68a" stroke-width="3" stroke-linecap="round"/>
+      <path d="M90 100 Q100 50 110 95" fill="none" stroke="#fff" stroke-opacity="0.6" stroke-width="2"/>
+      <circle cx="88" cy="75" r="4" fill="#fde68a"/><circle cx="108" cy="65" r="3" fill="#fbbf24"/>
+    </g>
+  <text x="36" y="300" fill="#f97316" font-family="Georgia,serif" font-size="38" font-weight="600">Bhogi</text>
+  <text x="36" y="328" fill="#ffffff" fill-opacity="0.5" font-family="system-ui,sans-serif" font-size="14">Sankranthi Sambaralu · Peddireddipalle</text>
+</svg>
